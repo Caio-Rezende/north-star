@@ -65,10 +65,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Willowbrook Hamlet",
     "title_pt": "Vila de Salgueiral (Willowbrook)",
-    "text_en": "Willowbrook Hamlet & West-Gate Fence Capture pending · Wave 7 · Settlement Upgrade CROWNLANDS HAMLET · FIRST HUB Willowbrook Hamlet A warm timber-and-cobble frontier village just beyond the east gap road. Right beside its west gate still stands the sturdy wooden fence Old-pa mended for free — everyone in Willowbrook remembers his honey and quiet kindness. Inside town, two rival traditions compete for Willowbrook's future: the arcane Magic Guild and the practical Ironwrights. Roads & Connections: Connected west to North Star Homestead, north-east along the ridge trail to Pinecrest Outpost, and onward by royal road to Kingsmead. Notable People: Watchman Bram (Armory), Kael (Smithy), Vesper (Clockwork Inventor), Nora (Merchant), Clara, Archmage Lyra & Forgemaster Torin.",
-    "text_pt": "Vila de Salgueiral & Cerca Oeste Captura pendente · Wave 7 · Settlement Upgrade VILA DA COROA · PRIMEIRO CENTRO Vila de Salgueiral (Willowbrook) Uma acolhedora vila fronteiriça logo após a estrada da passagem leste. Ao lado do portão oeste ainda está de pé a cerca que o Vovô consertou de graça — todos em Salgueiral lembram do seu mel e generosidade. Na praça, duas tradições disputam o apoio local: a Guilda Mágica e os Ferreiros (Ironwrights). Estradas & Conexões: Liga-se a oeste ao Sítio North Star, a nordeste pela trilha da serra ao Posto Pinheiral e adiante pela estrada real até Coroado. Pessoas Notáveis: Vigia Bram (Armaria), Kael (Forja), Vesper (Inventora), Nora (Mercadora), Clara, Arquimaga Lyra & Mestre-Ferreiro Torin.",
-    "snippet_en": "Willowbrook Hamlet & West-Gate Fence Capture pending · Wave 7 · Settlement Upgrade CROWNLANDS HAMLET · FIRST HUB Willowbrook Hamlet A warm timber…",
-    "snippet_pt": "Vila de Salgueiral & Cerca Oeste Captura pendente · Wave 7 · Settlement Upgrade VILA DA COROA · PRIMEIRO CENTRO Vila de Salgueiral (Willowbrook) …"
+    "text_en": "▶ GIF CROWNLANDS HAMLET · FIRST HUB Willowbrook Hamlet A warm timber-and-cobble frontier village just beyond the east gap road. Right beside its west gate still stands the sturdy wooden fence Old-pa mended for free — everyone in Willowbrook remembers his honey and quiet kindness. Inside town, two rival traditions compete for Willowbrook's future: the arcane Magic Guild and the practical Ironwrights.",
+    "text_pt": "▶ GIF VILA DA COROA · PRIMEIRO CENTRO Vila de Salgueiral (Willowbrook) Uma acolhedora vila fronteiriça logo após a estrada da passagem leste. Ao lado do portão oeste ainda está de pé a cerca que o Vovô consertou de graça — todos em Salgueiral lembram do seu mel e generosidade. Na praça, duas tradições disputam o apoio local: a Guilda Mágica e os Ferreiros (Ironwrights).",
+    "snippet_en": "▶ GIF CROWNLANDS HAMLET · FIRST HUB Willowbrook Hamlet A warm timber-and-cobble frontier village just beyond the east gap road. Right beside its …",
+    "snippet_pt": "▶ GIF VILA DA COROA · PRIMEIRO CENTRO Vila de Salgueiral (Willowbrook) Uma acolhedora vila fronteiriça logo após a estrada da passagem leste. Ao …"
   },
   {
     "section_id": "world",
@@ -93,10 +93,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Pinecrest Outpost & Greyhollow Waystation",
     "title_pt": "Posto Pinheiral & Estação Greyhollow",
-    "text_en": "Pinecrest Outpost & Greyhollow Waystation Capture pending · Wave 7 · Outpost Upgrade CROWNLANDS FRONTIER · WAYSTATION Pinecrest Outpost & Greyhollow Waystation Built where pine-clad hills rise toward higher stone ridges, Pinecrest guards travelers and caravans heading toward Kingsmead. Just beyond its palisade sits the old Greyhollow waystation — and on the north-east ridge, an ominous patch of grey ash hints at why wild beasts have been fleeing toward the valley. Roads & Connections: Bridges Willowbrook Hamlet and Kingsmead; hosts the nearby Sword Dojo (Master Kenso) and a regional crypt. Notable People: Master Kenso (Sword Dojo), Rowan & Brann, innkeepers, and midday caravan guards.",
-    "text_pt": "Posto Pinheiral & Estação Greyhollow Captura pendente · Wave 7 · Outpost Upgrade FRONTEIRA DA COROA · ENTREPOSTO Posto Pinheiral & Estação Greyhollow Construído onde colinas de pinheiros sobem rumo às serras, Pinheiral protege viajantes e caravanas a caminho de Coroado. Junto à paliçada fica a antiga estação Greyhollow — e na crista nordeste, uma mancha de cinzas revela por que as feras têm fugido para o vale. Estradas & Conexões: Conecta Salgueiral a Coroado; abriga nas proximidades o Dojo da Espada (Mestre Kenso) e uma cripta regional. Pessoas Notáveis: Mestre Kenso (Dojo da Espada), Rowan & Brann, estalajadeiros e guardas das caravanas do meio-dia.",
-    "snippet_en": "Pinecrest Outpost & Greyhollow Waystation Capture pending · Wave 7 · Outpost Upgrade CROWNLANDS FRONTIER · WAYSTATION Pinecrest Outpost & Greyhol…",
-    "snippet_pt": "Posto Pinheiral & Estação Greyhollow Captura pendente · Wave 7 · Outpost Upgrade FRONTEIRA DA COROA · ENTREPOSTO Posto Pinheiral & Estação Greyho…"
+    "text_en": "▶ GIF CROWNLANDS FRONTIER · WAYSTATION Pinecrest Outpost & Greyhollow Waystation Built where pine-clad hills rise toward higher stone ridges, Pinecrest guards travelers and caravans heading toward Kingsmead. Just beyond its palisade sits the old Greyhollow waystation — and on the north-east ridge, an ominous patch of grey ash hints at why wild beasts have been fleeing toward the valley.",
+    "text_pt": "▶ GIF FRONTEIRA DA COROA · ENTREPOSTO Posto Pinheiral & Estação Greyhollow Construído onde colinas de pinheiros sobem rumo às serras, Pinheiral protege viajantes e caravanas a caminho de Coroado. Junto à paliçada fica a antiga estação Greyhollow — e na crista nordeste, uma mancha de cinzas revela por que as feras têm fugido para o vale.",
+    "snippet_en": "▶ GIF CROWNLANDS FRONTIER · WAYSTATION Pinecrest Outpost & Greyhollow Waystation Built where pine-clad hills rise toward higher stone ridges, Pin…",
+    "snippet_pt": "▶ GIF FRONTEIRA DA COROA · ENTREPOSTO Posto Pinheiral & Estação Greyhollow Construído onde colinas de pinheiros sobem rumo às serras, Pinheiral p…"
   },
   {
     "section_id": "world",
@@ -107,10 +107,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Kingsmead",
     "title_pt": "Coroado (Kingsmead)",
-    "text_en": "Kingsmead Royal Citadel Capture pending · Wave 7 · Capital Upgrade CROWNLANDS CAPITAL · ROYAL SEAT Kingsmead Walled heart of the Crownlands, where market banners flutter beside stone battlements and bustling inns stay lit all night. King Aldric still remembers the days before the old borders slammed shut — and his Royal Writ is the key that opens diplomatic gates into the wider macro-regions. Roads & Connections: Hub of the royal road network radiating ~1 km outward to Valenhold (east), Sunspire (south-west), and Frostwatch (north-west); near Mosskeep Crypt. Notable People: King Aldric, Princess Elowen, royal quartermasters, quest-board heralds, and caravan masters.",
-    "text_pt": "Cidadela Real de Coroado (Kingsmead) Captura pendente · Wave 7 · Capital Upgrade CAPITAL DA COROA · TRONO REAL Coroado (Kingsmead) Coração murado das Terras da Coroa, onde estandartes tremulam junto às muralhas e estalagens ficam acesas a noite inteira. O Rei Aldric ainda recorda os tempos anteriores às antigas fronteiras — e seu Salvo-Conduto Real abre os portões diplomáticos para as macrorregiões exteriores. Estradas & Conexões: Centro da malha viária real que irradia ~1 km até Valenhold (leste), Soláris (sudoeste) e Geada-Forte (noroeste); próximo à Cripta Mosskeep. Pessoas Notáveis: Rei Aldric, Princesa Elowen, intendentes reais, arautos do mural de missões e mestres de caravana.",
-    "snippet_en": "Kingsmead Royal Citadel Capture pending · Wave 7 · Capital Upgrade CROWNLANDS CAPITAL · ROYAL SEAT Kingsmead Walled heart of the Crownlands, wher…",
-    "snippet_pt": "Cidadela Real de Coroado (Kingsmead) Captura pendente · Wave 7 · Capital Upgrade CAPITAL DA COROA · TRONO REAL Coroado (Kingsmead) Coração murado…"
+    "text_en": "▶ GIF CROWNLANDS CAPITAL · ROYAL SEAT Kingsmead Walled heart of the Crownlands, where market banners flutter beside stone battlements and bustling inns stay lit all night. King Aldric still remembers the days before the old borders slammed shut — and his Royal Writ is the key that opens diplomatic gates into the wider macro-regions.",
+    "text_pt": "▶ GIF CAPITAL DA COROA · TRONO REAL Coroado (Kingsmead) Coração murado das Terras da Coroa, onde estandartes tremulam junto às muralhas e estalagens ficam acesas a noite inteira. O Rei Aldric ainda recorda os tempos anteriores às antigas fronteiras — e seu Salvo-Conduto Real abre os portões diplomáticos para as macrorregiões exteriores.",
+    "snippet_en": "▶ GIF CROWNLANDS CAPITAL · ROYAL SEAT Kingsmead Walled heart of the Crownlands, where market banners flutter beside stone battlements and bustlin…",
+    "snippet_pt": "▶ GIF CAPITAL DA COROA · TRONO REAL Coroado (Kingsmead) Coração murado das Terras da Coroa, onde estandartes tremulam junto às muralhas e estalag…"
   },
   {
     "section_id": "world",
@@ -121,10 +121,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Valenhold & Ironwatch Outpost",
     "title_pt": "Valenhold & Posto Vigia-Férrea",
-    "text_en": "Valenhold (Eastern Arid Ridge Capital) Capture pending · Wave 7 · Outer Capital Upgrade EASTERN MACRO-REGION · ARID RIDGE Valenhold & Ironwatch Outpost Carved atop wind-scoured granite tablelands rich in iron and gold seams, Valenhold commands the eastern highland passes. Travelers approaching from the Crownlands pass Ironwatch Outpost and the cliffside Archery Range, while highland lakes below teem with Highland Char. Roads & Connections: Eastern royal road via Ironwatch Outpost (Archery Range · Master Lyra); its domain holds regional enclave gates and a highland crypt. Notable People: Ruling Lord of Valenhold, Valenhold Quartermaster, Master Lyra (Archery Range), and ridge caravans.",
-    "text_pt": "Valenhold (Capital Leste das Serras) Captura pendente · Wave 7 · Outer Capital Upgrade MACRORREGIÃO LESTE · SERRA ÁRIDA Valenhold & Posto Vigia-Férrea Erguida sobre platôs de granito varridos pelo vento e ricos em veios de ferro e ouro, Valenhold governa os passos do leste. Quem chega pela estrada passa pelo Posto Vigia-Férrea e pelo Campo de Arquearia, enquanto lagos serranos abrigam a Truta-da-Serra. Estradas & Conexões: Estrada real leste via Posto Vigia-Férrea (Campo de Arquearia · Mestra Lyra); seu domínio guarda portais de enclave e cripta regional. Pessoas Notáveis: Lorde Governante de Valenhold, Intendente de Valenhold, Mestra Lyra (Arquearia) e caravanas da serra.",
-    "snippet_en": "Valenhold (Eastern Arid Ridge Capital) Capture pending · Wave 7 · Outer Capital Upgrade EASTERN MACRO-REGION · ARID RIDGE Valenhold & Ironwatch O…",
-    "snippet_pt": "Valenhold (Capital Leste das Serras) Captura pendente · Wave 7 · Outer Capital Upgrade MACRORREGIÃO LESTE · SERRA ÁRIDA Valenhold & Posto Vigia-F…"
+    "text_en": "▶ GIF EASTERN MACRO-REGION · ARID RIDGE Valenhold & Ironwatch Outpost Carved atop wind-scoured granite tablelands rich in iron and gold seams, Valenhold commands the eastern highland passes. Travelers approaching from the Crownlands pass Ironwatch Outpost and the cliffside Archery Range, while highland lakes below teem with Highland Char.",
+    "text_pt": "▶ GIF MACRORREGIÃO LESTE · SERRA ÁRIDA Valenhold & Posto Vigia-Férrea Erguida sobre platôs de granito varridos pelo vento e ricos em veios de ferro e ouro, Valenhold governa os passos do leste. Quem chega pela estrada passa pelo Posto Vigia-Férrea e pelo Campo de Arquearia, enquanto lagos serranos abrigam a Truta-da-Serra.",
+    "snippet_en": "▶ GIF EASTERN MACRO-REGION · ARID RIDGE Valenhold & Ironwatch Outpost Carved atop wind-scoured granite tablelands rich in iron and gold seams, Va…",
+    "snippet_pt": "▶ GIF MACRORREGIÃO LESTE · SERRA ÁRIDA Valenhold & Posto Vigia-Férrea Erguida sobre platôs de granito varridos pelo vento e ricos em veios de fer…"
   },
   {
     "section_id": "world",
@@ -135,10 +135,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Sunspire & Sunwatch Outpost",
     "title_pt": "Soláris (Sunspire) & Posto Vigia-Solar",
-    "text_en": "Sunspire (South-West River Meadow Capital) Capture pending · Wave 7 · Outer Capital Upgrade SOUTH-WEST MACRO-REGION · RIVER MEADOW Sunspire & Sunwatch Outpost Set amid golden river-meadows fragrant with Sunleaf herbs, orchard apples, and golden pears, Sunspire thrives on agriculture, waterwheels, and brisk bazaar trade. Its approaches are watched by Sunwatch Outpost and the plum-bannered Staff Sanctum, while Sun Koi flash beneath its stone bridges. Roads & Connections: South-western road via Sunwatch Outpost (Staff Sanctum · Master Veyra); domain includes enclave gates and a meadow crypt. Notable People: Ruling Lord of Sunspire, Sunspire Merchant, Master Veyra (Staff Sanctum), and river traders.",
-    "text_pt": "Soláris / Sunspire (Capital Sudoeste) Captura pendente · Wave 7 · Outer Capital Upgrade MACRORREGIÃO SUDOESTE · PRADO FLUVIAL Soláris (Sunspire) & Posto Vigia-Solar Cercada por prados dourados repletos de ervas folha-solar, maçãs e peras douradas, Soláris prospera com moinhos e comércio vibrante. Seus acessos são guardados pelo Posto Vigia-Solar e pelo Santuário do Cajado, enquanto Carpas-Solares brilham sob suas pontes. Estradas & Conexões: Estrada sudoeste via Posto Vigia-Solar (Santuário do Cajado · Mestra Veyra); domínio inclui portais de enclave e cripta. Pessoas Notáveis: Lorde Governante de Soláris, Mercador de Soláris, Mestra Veyra (Santuário do Cajado) e comerciantes fluviais.",
-    "snippet_en": "Sunspire (South-West River Meadow Capital) Capture pending · Wave 7 · Outer Capital Upgrade SOUTH-WEST MACRO-REGION · RIVER MEADOW Sunspire & Sun…",
-    "snippet_pt": "Soláris / Sunspire (Capital Sudoeste) Captura pendente · Wave 7 · Outer Capital Upgrade MACRORREGIÃO SUDOESTE · PRADO FLUVIAL Soláris (Sunspire) …"
+    "text_en": "▶ GIF SOUTH-WEST MACRO-REGION · RIVER MEADOW Sunspire & Sunwatch Outpost Set amid golden river-meadows fragrant with Sunleaf herbs, orchard apples, and golden pears, Sunspire thrives on agriculture, waterwheels, and brisk bazaar trade. Its approaches are watched by Sunwatch Outpost and the plum-bannered Staff Sanctum, while Sun Koi flash beneath its stone bridges.",
+    "text_pt": "▶ GIF MACRORREGIÃO SUDOESTE · PRADO FLUVIAL Soláris (Sunspire) & Posto Vigia-Solar Cercada por prados dourados repletos de ervas folha-solar, maçãs e peras douradas, Soláris prospera com moinhos e comércio vibrante. Seus acessos são guardados pelo Posto Vigia-Solar e pelo Santuário do Cajado, enquanto Carpas-Solares brilham sob suas pontes.",
+    "snippet_en": "▶ GIF SOUTH-WEST MACRO-REGION · RIVER MEADOW Sunspire & Sunwatch Outpost Set amid golden river-meadows fragrant with Sunleaf herbs, orchard apple…",
+    "snippet_pt": "▶ GIF MACRORREGIÃO SUDOESTE · PRADO FLUVIAL Soláris (Sunspire) & Posto Vigia-Solar Cercada por prados dourados repletos de ervas folha-solar, maç…"
   },
   {
     "section_id": "world",
@@ -149,10 +149,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Frostwatch & Frostgate Outpost",
     "title_pt": "Geada-Forte (Frostwatch) & Portão-Gélido",
-    "text_en": "Frostwatch (North-West Deep Forest Capital) Capture pending · Wave 7 · Outer Capital Upgrade NORTH-WEST MACRO-REGION · DEEP FOREST Frostwatch & Frostgate Outpost Lantern-lit timber ramparts stand against crisp northern winds beneath towering old-growth pines. Frostwatch outfitters trade heavy furs and seasoned timber, Frost Salmon run in its cold rivers, and the thunderous blows of Hammer Hall echo beside Frostgate Outpost. Roads & Connections: North-western road via Frostgate Outpost (Hammer Hall · Master Torin); domain includes enclave gates and a deep-wood crypt. Notable People: Ruling Lord of Frostwatch, Frostwatch Outfitter, Master Torin (Hammer Hall), and northern rangers.",
-    "text_pt": "Geada-Forte / Frostwatch (Capital Noroeste) Captura pendente · Wave 7 · Outer Capital Upgrade MACRORREGIÃO NOROESTE · FLORESTA PROFUNDA Geada-Forte (Frostwatch) & Portão-Gélido Muralhas iluminadas por lanternas resistem aos ventos frios sob pinheiros ancestrais. Os armadores de Geada-Forte negociam peles espessas e madeira curada, Salmões-da-Geada nadam em seus rios frios e os golpes do Salão do Martelo ecoam junto ao Portão-Gélido. Estradas & Conexões: Estrada noroeste via Posto Portão-Gélido (Salão do Martelo · Mestre Torin); domínio inclui portais de enclave e cripta florestal. Pessoas Notáveis: Lorde Governante de Geada-Forte, Armador de Geada-Forte, Mestre Torin (Salão do Martelo) e patrulheiros do norte.",
-    "snippet_en": "Frostwatch (North-West Deep Forest Capital) Capture pending · Wave 7 · Outer Capital Upgrade NORTH-WEST MACRO-REGION · DEEP FOREST Frostwatch & F…",
-    "snippet_pt": "Geada-Forte / Frostwatch (Capital Noroeste) Captura pendente · Wave 7 · Outer Capital Upgrade MACRORREGIÃO NOROESTE · FLORESTA PROFUNDA Geada-For…"
+    "text_en": "▶ GIF NORTH-WEST MACRO-REGION · DEEP FOREST Frostwatch & Frostgate Outpost Lantern-lit timber ramparts stand against crisp northern winds beneath towering old-growth pines. Frostwatch outfitters trade heavy furs and seasoned timber, Frost Salmon run in its cold rivers, and the thunderous blows of Hammer Hall echo beside Frostgate Outpost.",
+    "text_pt": "▶ GIF MACRORREGIÃO NOROESTE · FLORESTA PROFUNDA Geada-Forte (Frostwatch) & Portão-Gélido Muralhas iluminadas por lanternas resistem aos ventos frios sob pinheiros ancestrais. Os armadores de Geada-Forte negociam peles espessas e madeira curada, Salmões-da-Geada nadam em seus rios frios e os golpes do Salão do Martelo ecoam junto ao Portão-Gélido.",
+    "snippet_en": "▶ GIF NORTH-WEST MACRO-REGION · DEEP FOREST Frostwatch & Frostgate Outpost Lantern-lit timber ramparts stand against crisp northern winds beneath…",
+    "snippet_pt": "▶ GIF MACRORREGIÃO NOROESTE · FLORESTA PROFUNDA Geada-Forte (Frostwatch) & Portão-Gélido Muralhas iluminadas por lanternas resistem aos ventos fr…"
   },
   {
     "section_id": "world",
@@ -163,10 +163,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Silverleaf Glade (Elves)",
     "title_pt": "Bosque Prateado · Silverleaf Glade (Elfos)",
-    "text_en": "Silverleaf Glade Living Tree Arch Capture pending · Wave 7 · Hidden Realm Upgrade HIDDEN REALM · UNBROKEN CANOPY Silverleaf Glade (Elves) Hidden behind a twisted emerald-gold Living Tree Arch inside dense four-sided forest, Silverleaf Glade closed its borders out of grief generations ago. Beneath starlit boughs, ward-weavers guard ancient forest craft while younger wardens debate whether isolation can truly hold back the creeping ash. Roads & Connections: Reached via Living Tree Arch portals in deep forest and outer capital domains. Notable People: Warden Ithriel, Elven Wayfinder, Sylvan Enchanter, and Sylva's kin.",
-    "text_pt": "Arco Vivo do Bosque Prateado Captura pendente · Wave 7 · Hidden Realm Upgrade REINO OCULTO · COPA FECHADA Bosque Prateado · Silverleaf Glade (Elfos) Oculto atrás de um Arco Vivo de Árvore Esmeralda no coração da mata fechada, o Bosque Prateado trancou suas fronteiras há gerações. Sob copas estreladas, tecelões guardam encantos antigos enquanto jovens guardiões questionam se o isolamento pode deter as cinzas. Estradas & Conexões: Acessado por Portais de Árvore Viva na floresta densa e nos domínios das capitais. Pessoas Notáveis: Guardiã Ithriel, Guia Élfico, Encantador Silvano e o povo de Sylva.",
-    "snippet_en": "Silverleaf Glade Living Tree Arch Capture pending · Wave 7 · Hidden Realm Upgrade HIDDEN REALM · UNBROKEN CANOPY Silverleaf Glade (Elves) Hidden …",
-    "snippet_pt": "Arco Vivo do Bosque Prateado Captura pendente · Wave 7 · Hidden Realm Upgrade REINO OCULTO · COPA FECHADA Bosque Prateado · Silverleaf Glade (Elf…"
+    "text_en": "▶ GIF HIDDEN REALM · UNBROKEN CANOPY Silverleaf Glade (Elves) Hidden behind a twisted emerald-gold Living Tree Arch inside dense four-sided forest, Silverleaf Glade closed its borders out of grief generations ago. Beneath starlit boughs, ward-weavers guard ancient forest craft while younger wardens debate whether isolation can truly hold back the creeping ash.",
+    "text_pt": "▶ GIF REINO OCULTO · COPA FECHADA Bosque Prateado · Silverleaf Glade (Elfos) Oculto atrás de um Arco Vivo de Árvore Esmeralda no coração da mata fechada, o Bosque Prateado trancou suas fronteiras há gerações. Sob copas estreladas, tecelões guardam encantos antigos enquanto jovens guardiões questionam se o isolamento pode deter as cinzas.",
+    "snippet_en": "▶ GIF HIDDEN REALM · UNBROKEN CANOPY Silverleaf Glade (Elves) Hidden behind a twisted emerald-gold Living Tree Arch inside dense four-sided fores…",
+    "snippet_pt": "▶ GIF REINO OCULTO · COPA FECHADA Bosque Prateado · Silverleaf Glade (Elfos) Oculto atrás de um Arco Vivo de Árvore Esmeralda no coração da mata …"
   },
   {
     "section_id": "world",
@@ -177,10 +177,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Ironpeak Hold (Dwarves)",
     "title_pt": "Pico-de-Ferro · Ironpeak Hold (Anões)",
-    "text_en": "Ironpeak Hold Runed Mountain Gate Capture pending · Wave 7 · Hidden Realm Upgrade HIDDEN REALM · RUNED GRANITE PEAKS Ironpeak Hold (Dwarves) Beyond twin lava braziers and a Runed Granite Gate inside ore-veined peaks lies the great subterranean forge-city where Master Hjalm once hammered relics for the North Star company. Only Ironpeak's Runesmiths still preserve the secrets to temper Masterwork Lv.4–5 weapons and Lv.3 armors. Roads & Connections: Reached via Runed Granite Gates in arid ore ridges and outer capital domains. Notable People: Dwarven Runesmith, Brokk, and apprentices of Master Hjalm's lineage.",
-    "text_pt": "Portão Rúnico de Pico-de-Ferro Captura pendente · Wave 7 · Hidden Realm Upgrade REINO OCULTO · PICOS RÚNICOS Pico-de-Ferro · Ironpeak Hold (Anões) Além de braseiros gêmeos e de um Portão Rúnico de Granito nas montanhas de minério fica a cidade-forja subterrânea onde Mestre Hjalm forjou relíquias para a Companhia North Star. Apenas os Forjadores Rúnicos de Pico-de-Ferro dominam armas Nv.4–5 e armaduras Nv.3. Estradas & Conexões: Acessado por Portões Rúnicos de Granito em serras de minério e nos domínios das capitais. Pessoas Notáveis: Forjador Rúnico Anão, Brokk e aprendizes da linhagem de Mestre Hjalm.",
-    "snippet_en": "Ironpeak Hold Runed Mountain Gate Capture pending · Wave 7 · Hidden Realm Upgrade HIDDEN REALM · RUNED GRANITE PEAKS Ironpeak Hold (Dwarves) Beyo…",
-    "snippet_pt": "Portão Rúnico de Pico-de-Ferro Captura pendente · Wave 7 · Hidden Realm Upgrade REINO OCULTO · PICOS RÚNICOS Pico-de-Ferro · Ironpeak Hold (Anões…"
+    "text_en": "▶ GIF HIDDEN REALM · RUNED GRANITE PEAKS Ironpeak Hold (Dwarves) Beyond twin lava braziers and a Runed Granite Gate inside ore-veined peaks lies the great subterranean forge-city where Master Hjalm once hammered relics for the North Star company. Only Ironpeak's Runesmiths still preserve the secrets to temper Masterwork Lv.4–5 weapons and Lv.3 armors.",
+    "text_pt": "▶ GIF REINO OCULTO · PICOS RÚNICOS Pico-de-Ferro · Ironpeak Hold (Anões) Além de braseiros gêmeos e de um Portão Rúnico de Granito nas montanhas de minério fica a cidade-forja subterrânea onde Mestre Hjalm forjou relíquias para a Companhia North Star. Apenas os Forjadores Rúnicos de Pico-de-Ferro dominam armas Nv.4–5 e armaduras Nv.3.",
+    "snippet_en": "▶ GIF HIDDEN REALM · RUNED GRANITE PEAKS Ironpeak Hold (Dwarves) Beyond twin lava braziers and a Runed Granite Gate inside ore-veined peaks lies …",
+    "snippet_pt": "▶ GIF REINO OCULTO · PICOS RÚNICOS Pico-de-Ferro · Ironpeak Hold (Anões) Além de braseiros gêmeos e de um Portão Rúnico de Granito nas montanhas …"
   },
   {
     "section_id": "world",
@@ -191,10 +191,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Gearwhistle Hollow (Gnomes)",
     "title_pt": "Toca Engrenapito · Gearwhistle Hollow (Gnomos)",
-    "text_en": "Gearwhistle Hollow Waterwheel Burrow Capture pending · Wave 7 · Hidden Realm Upgrade HIDDEN REALM · WATERWHEEL BURROW Gearwhistle Hollow (Gnomes) Tucked beside a rushing meadow river where herbs and golden pears grow wild, a mossy waterwheel door opens into brass-lit workshops humming with gears, lenses, and alchemical stills. Though half of their old beacon lens-craft was lost when borders closed, their clockwork gadgets remain unmatched. Roads & Connections: Reached via Mossy Waterwheel Burrows in river meadows and outer capital domains. Notable People: Fennick Cogsworth, Pip, Chief Tinker, and the Gadget Peddler.",
-    "text_pt": "Toca com Roda d'Água de Engrenapito Captura pendente · Wave 7 · Hidden Realm Upgrade REINO OCULTO · TOCA MECÂNICA Toca Engrenapito · Gearwhistle Hollow (Gnomos) Junto a um rio de prado onde crescem ervas e peras douradas, uma porta com roda d'água abre oficinas iluminadas por latão, engrenagens, lentes e alambiques. Mesmo após o fechamento das fronteiras, suas engenhocas continuam inigualáveis. Estradas & Conexões: Acessado por Tocas com Roda d'Água em prados fluviais e nos domínios das capitais. Pessoas Notáveis: Fennick Cogsworth, Pip, Mestre Engenhoqueiro e o Mercador de Engenhocas.",
-    "snippet_en": "Gearwhistle Hollow Waterwheel Burrow Capture pending · Wave 7 · Hidden Realm Upgrade HIDDEN REALM · WATERWHEEL BURROW Gearwhistle Hollow (Gnomes)…",
-    "snippet_pt": "Toca com Roda d'Água de Engrenapito Captura pendente · Wave 7 · Hidden Realm Upgrade REINO OCULTO · TOCA MECÂNICA Toca Engrenapito · Gearwhistle …"
+    "text_en": "▶ GIF HIDDEN REALM · WATERWHEEL BURROW Gearwhistle Hollow (Gnomes) Tucked beside a rushing meadow river where herbs and golden pears grow wild, a mossy waterwheel door opens into brass-lit workshops humming with gears, lenses, and alchemical stills. Though half of their old beacon lens-craft was lost when borders closed, their clockwork gadgets remain unmatched.",
+    "text_pt": "▶ GIF REINO OCULTO · TOCA MECÂNICA Toca Engrenapito · Gearwhistle Hollow (Gnomos) Junto a um rio de prado onde crescem ervas e peras douradas, uma porta com roda d'água abre oficinas iluminadas por latão, engrenagens, lentes e alambiques. Mesmo após o fechamento das fronteiras, suas engenhocas continuam inigualáveis.",
+    "snippet_en": "▶ GIF HIDDEN REALM · WATERWHEEL BURROW Gearwhistle Hollow (Gnomes) Tucked beside a rushing meadow river where herbs and golden pears grow wild, a…",
+    "snippet_pt": "▶ GIF REINO OCULTO · TOCA MECÂNICA Toca Engrenapito · Gearwhistle Hollow (Gnomos) Junto a um rio de prado onde crescem ervas e peras douradas, um…"
   },
   {
     "section_id": "world",
@@ -331,10 +331,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Mira",
     "title_pt": "Mira",
-    "text_en": "Mira — Pathfinder Ranger Capture pending · Wave 2 · npc.mira_ranger CORE COMPANION · WILLOWBROOK RANGER Mira Home: East Forest Road / Willowbrook Hamlet A sharp-eyed scout wearing an asymmetric forest capelet and pheasant-feather hat. Ambushed by wolves on the East Road while tracking word of her older brother Rowan, Mira becomes your first ally — equally capable of flanking beasts in your Squad, tending the Homestead stall, or keeping Valley Watch. Companion Arc (Chapters 2–3 Spoiler) Reveal Chapters 2–3: Reunites with her brother Rowan after his rescue near Pinecrest, shifting from trying to prove him wrong to realizing neither has to walk alone — culminating in a world-shaping choice over who leads the Pathfinders.",
-    "text_pt": "Mira — Patrulheira Desbravadora Captura pendente · Wave 2 · npc.mira_ranger COMPANHEIRA · PATRULHEIRA DE SALGUEIRAL Mira Origem: Estrada Leste / Vila de Salgueiral Batedora de olhar afiado com capa florestal assimétrica e chapéu com pena de faisão. Emboscada por lobos na Estrada Leste enquanto buscava notícias do irmão Rowan, Mira torna-se sua primeira aliada — pronta para lutar no Esquadrão, cuidar da barraca ou vigiar o vale. Arco Pessoal (Spoiler Capítulos 2–3) Revelar Capítulos 2–3: Reencontra o irmão Rowan após o resgate em Pinheiral, superando antigas rivalidades até uma decisão que define quem liderará os Desbravadores.",
-    "snippet_en": "Mira — Pathfinder Ranger Capture pending · Wave 2 · npc.mira_ranger CORE COMPANION · WILLOWBROOK RANGER Mira Home: East Forest Road / Willowbrook…",
-    "snippet_pt": "Mira — Patrulheira Desbravadora Captura pendente · Wave 2 · npc.mira_ranger COMPANHEIRA · PATRULHEIRA DE SALGUEIRAL Mira Origem: Estrada Leste / …"
+    "text_en": "▶ GIF CORE COMPANION · WILLOWBROOK RANGER Mira Home: East Forest Road / Willowbrook Hamlet A sharp-eyed scout wearing an asymmetric forest capelet and pheasant-feather hat. Ambushed by wolves on the East Road while tracking word of her older brother Rowan, Mira becomes your first ally — equally capable of flanking beasts in your Squad, tending the Homestead stall, or keeping Valley Watch.",
+    "text_pt": "▶ GIF COMPANHEIRA · PATRULHEIRA DE SALGUEIRAL Mira Origem: Estrada Leste / Vila de Salgueiral Batedora de olhar afiado com capa florestal assimétrica e chapéu com pena de faisão. Emboscada por lobos na Estrada Leste enquanto buscava notícias do irmão Rowan, Mira torna-se sua primeira aliada — pronta para lutar no Esquadrão, cuidar da barraca ou vigiar o vale.",
+    "snippet_en": "▶ GIF CORE COMPANION · WILLOWBROOK RANGER Mira Home: East Forest Road / Willowbrook Hamlet A sharp-eyed scout wearing an asymmetric forest capele…",
+    "snippet_pt": "▶ GIF COMPANHEIRA · PATRULHEIRA DE SALGUEIRAL Mira Origem: Estrada Leste / Vila de Salgueiral Batedora de olhar afiado com capa florestal assimét…"
   },
   {
     "section_id": "story",
@@ -345,10 +345,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Borin",
     "title_pt": "Borin",
-    "text_en": "Borin — Heirloom Smith-Fighter Capture pending · Wave 2 · npc.borin_companion CORE COMPANION · SMITH-FIGHTER Borin Home: Willowbrook Hamlet / Ironpeak Lineage Broad-shouldered and practical in a fur-trimmed mantle and amber scarf, Borin carries his father's cracked war-hammer — an heirloom originally forged in Ironpeak Hold. He hits hard on the front line, hauls heavy timber and stone effortlessly, and dreams of earning his own maker's mark. Companion Arc (Chapters 2–3 Spoiler) Reveal Chapters 2–3: Confronts his rival Kesk (whose crew became the renegade dwarves selling steel to the enemy), discovers Master Hjalm forged his father's hammer, and helps forge the Starforge Lens in Act IV while choosing whose maker's mark his masterwork bears.",
-    "text_pt": "Borin — Guerreiro-Ferreiro Captura pendente · Wave 2 · npc.borin_companion COMPANHEIRO · GUERREIRO-FERREIRO Borin Origem: Vila de Salgueiral / Linhagem de Pico-de-Ferro Robusto e prático com manto debruado de pele e cachecol âmbar, Borin carrega o martelo rachado do pai — uma relíquia originalmente forjada em Pico-de-Ferro. Domina a linha de frente, coleta madeira e pedra pesada e sonha em conquistar sua própria marca de ferreiro. Arco Pessoal (Spoiler Capítulos 2–3) Revelar Capítulos 2–3: Enfrenta o rival Kesk (ligado aos anões renegados), descobre que Mestre Hjalm forjou o martelo de seu pai e ajuda a criar a Lente Forja-Estelar no Ato IV.",
-    "snippet_en": "Borin — Heirloom Smith-Fighter Capture pending · Wave 2 · npc.borin_companion CORE COMPANION · SMITH-FIGHTER Borin Home: Willowbrook Hamlet / Iro…",
-    "snippet_pt": "Borin — Guerreiro-Ferreiro Captura pendente · Wave 2 · npc.borin_companion COMPANHEIRO · GUERREIRO-FERREIRO Borin Origem: Vila de Salgueiral / Li…"
+    "text_en": "▶ GIF CORE COMPANION · SMITH-FIGHTER Borin Home: Willowbrook Hamlet / Ironpeak Lineage Broad-shouldered and practical in a fur-trimmed mantle and amber scarf, Borin carries his father's cracked war-hammer — an heirloom originally forged in Ironpeak Hold. He hits hard on the front line, hauls heavy timber and stone effortlessly, and dreams of earning his own maker's mark.",
+    "text_pt": "▶ GIF COMPANHEIRO · GUERREIRO-FERREIRO Borin Origem: Vila de Salgueiral / Linhagem de Pico-de-Ferro Robusto e prático com manto debruado de pele e cachecol âmbar, Borin carrega o martelo rachado do pai — uma relíquia originalmente forjada em Pico-de-Ferro. Domina a linha de frente, coleta madeira e pedra pesada e sonha em conquistar sua própria marca de ferreiro.",
+    "snippet_en": "▶ GIF CORE COMPANION · SMITH-FIGHTER Borin Home: Willowbrook Hamlet / Ironpeak Lineage Broad-shouldered and practical in a fur-trimmed mantle and…",
+    "snippet_pt": "▶ GIF COMPANHEIRO · GUERREIRO-FERREIRO Borin Origem: Vila de Salgueiral / Linhagem de Pico-de-Ferro Robusto e prático com manto debruado de pele …"
   },
   {
     "section_id": "story",
@@ -359,10 +359,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Sylva",
     "title_pt": "Sylva",
-    "text_en": "Sylva — Exiled Silverleaf Warden Capture pending · Wave 2 · npc.druid_elder CORE COMPANION · EXILED WARDEN Sylva Home: Silverleaf Glade Crowned with branching stag antlers woven with emerald blossoms and carrying a gnarled spore-orb staff, Sylva left Silverleaf Glade because its elders forbade the old shadow-warding lore. She believes closed borders only starve the forest while the ash creeps closer. Companion Arc (Chapters 2–3 Spoiler) Reveal Chapters 2–3: Argues before Warden Ithriel and the Glade council during the Act III crisis to reopen the elven alliance, then binds a great shadow ward — leaving you to help decide whether shadow-warding is taught openly or kept guarded.",
-    "text_pt": "Sylva — Guardiã Exilada do Bosque Captura pendente · Wave 2 · npc.druid_elder COMPANHEIRA · GUARDIÃ EXILADA Sylva Origem: Bosque Prateado (Silverleaf Glade) Coroada com galhadas entrelaçadas por flores esmeralda e portando um cajado ancestral, Sylva deixou o Bosque Prateado quando os anciãos proibiram os antigos encantos contra a sombra. Ela acredita que fronteiras fechadas apenas enfraquecem os povos diante das cinzas. Arco Pessoal (Spoiler Capítulos 2–3) Revelar Capítulos 2–3: Defende a aliança diante da Guardiã Ithriel e do conselho élfico no Ato III e tece uma grande proteção contra as sombras para a marcha final.",
-    "snippet_en": "Sylva — Exiled Silverleaf Warden Capture pending · Wave 2 · npc.druid_elder CORE COMPANION · EXILED WARDEN Sylva Home: Silverleaf Glade Crowned w…",
-    "snippet_pt": "Sylva — Guardiã Exilada do Bosque Captura pendente · Wave 2 · npc.druid_elder COMPANHEIRA · GUARDIÃ EXILADA Sylva Origem: Bosque Prateado (Silver…"
+    "text_en": "▶ GIF CORE COMPANION · EXILED WARDEN Sylva Home: Silverleaf Glade Crowned with branching stag antlers woven with emerald blossoms and carrying a gnarled spore-orb staff, Sylva left Silverleaf Glade because its elders forbade the old shadow-warding lore. She believes closed borders only starve the forest while the ash creeps closer.",
+    "text_pt": "▶ GIF COMPANHEIRA · GUARDIÃ EXILADA Sylva Origem: Bosque Prateado (Silverleaf Glade) Coroada com galhadas entrelaçadas por flores esmeralda e portando um cajado ancestral, Sylva deixou o Bosque Prateado quando os anciãos proibiram os antigos encantos contra a sombra. Ela acredita que fronteiras fechadas apenas enfraquecem os povos diante das cinzas.",
+    "snippet_en": "▶ GIF CORE COMPANION · EXILED WARDEN Sylva Home: Silverleaf Glade Crowned with branching stag antlers woven with emerald blossoms and carrying a …",
+    "snippet_pt": "▶ GIF COMPANHEIRA · GUARDIÃ EXILADA Sylva Origem: Bosque Prateado (Silverleaf Glade) Coroada com galhadas entrelaçadas por flores esmeralda e por…"
   },
   {
     "section_id": "story",
@@ -373,10 +373,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Bram, Kael, Vesper & Guild Envoys",
     "title_pt": "Bram, Kael, Vesper & Emissários das Guildas",
-    "text_en": "Willowbrook Masters — Bram, Kael & Vesper Capture pending · Wave 2 · Bram, Kael & Vesper WILLOWBROOK HAMLET · CRAFT & GUILDS Bram, Kael, Vesper & Guild Envoys Home: Willowbrook Hamlet Willowbrook's backbone: Watchman Bram runs the Armory and remembers Old-pa mending the west fence; soot-streaked Kael tempers iron and steel up to Weapons Lv.3 / Armor Lv.2; brass-goggled Vesper barters clockwork curios; Nora tends market stock; and Archmage Lyra (Magic Guild) debates Forgemaster Torin (Ironwrights) over how best to fortify the village.",
-    "text_pt": "Mestres de Salgueiral — Bram, Kael & Vesper Captura pendente · Wave 2 · Bram, Kael & Vesper SALGUEIRAL · OFÍCIOS & GUILDAS Bram, Kael, Vesper & Emissários das Guildas Origem: Vila de Salgueiral Os pilares de Salgueiral: o Vigia Bram cuida da Armaria e lembra do Vovô consertando a cerca oeste; Kael tempera ferro e aço até Armas Nv.3 / Armadura Nv.2; Vesper negocia engenhocas a vapor; Nora abastece o mercado; e a Arquimaga Lyra (Guilda Mágica) disputa com o Mestre-Ferreiro Torin (Ferreiros) a defesa da vila.",
-    "snippet_en": "Willowbrook Masters — Bram, Kael & Vesper Capture pending · Wave 2 · Bram, Kael & Vesper WILLOWBROOK HAMLET · CRAFT & GUILDS Bram, Kael, Vesper &…",
-    "snippet_pt": "Mestres de Salgueiral — Bram, Kael & Vesper Captura pendente · Wave 2 · Bram, Kael & Vesper SALGUEIRAL · OFÍCIOS & GUILDAS Bram, Kael, Vesper & E…"
+    "text_en": "▶ GIF WILLOWBROOK HAMLET · CRAFT & GUILDS Bram, Kael, Vesper & Guild Envoys Home: Willowbrook Hamlet Willowbrook's backbone: Watchman Bram runs the Armory and remembers Old-pa mending the west fence; soot-streaked Kael tempers iron and steel up to Weapons Lv.3 / Armor Lv.2; brass-goggled Vesper barters clockwork curios; Nora tends market stock; and Archmage Lyra (Magic Guild) debates Forgemaster Torin (Ironwrights) over how best to fortify the village.",
+    "text_pt": "▶ GIF SALGUEIRAL · OFÍCIOS & GUILDAS Bram, Kael, Vesper & Emissários das Guildas Origem: Vila de Salgueiral Os pilares de Salgueiral: o Vigia Bram cuida da Armaria e lembra do Vovô consertando a cerca oeste; Kael tempera ferro e aço até Armas Nv.3 / Armadura Nv.2; Vesper negocia engenhocas a vapor; Nora abastece o mercado; e a Arquimaga Lyra (Guilda Mágica) disputa com o Mestre-Ferreiro Torin (Ferreiros) a defesa da vila.",
+    "snippet_en": "▶ GIF WILLOWBROOK HAMLET · CRAFT & GUILDS Bram, Kael, Vesper & Guild Envoys Home: Willowbrook Hamlet Willowbrook's backbone: Watchman Bram runs t…",
+    "snippet_pt": "▶ GIF SALGUEIRAL · OFÍCIOS & GUILDAS Bram, Kael, Vesper & Emissários das Guildas Origem: Vila de Salgueiral Os pilares de Salgueiral: o Vigia Bra…"
   },
   {
     "section_id": "story",
@@ -387,10 +387,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "King Aldric, Princess Elowen & Elder Sylvan",
     "title_pt": "Rei Aldric, Princesa Elowen & Ancião Sylvan",
-    "text_en": "King Aldric & Princess Elowen Capture pending · Wave 2 · npc.king & npc.princess KINGSMEAD · CROWNLANDS COURT King Aldric, Princess Elowen & Elder Sylvan Home: Kingsmead & Ring-1 Druid Sanctuary In Kingsmead's crimson-bannered hall, white-bearded King Aldric and Princess Elowen weigh reports from frontier outposts; Aldric remembers Old-pa's generation and issues the Royal Writ that opens outer border gates. Closer to home in the Ring-1 forest, Elder Sylvan tends the standing stones that awaken your beast shapes.",
-    "text_pt": "Rei Aldric & Princesa Elowen Captura pendente · Wave 2 · npc.king & npc.princess COROADO · CORTE DAS TERRAS DA COROA Rei Aldric, Princesa Elowen & Ancião Sylvan Origem: Coroado & Círculo Druida do Anel 1 No salão real de Coroado, o Rei Aldric e a Princesa Elowen acompanham notícias das fronteiras; Aldric recorda a geração do Vovô e concede o Salvo-Conduto Real que abre os portões exteriores. Na floresta do Anel 1, o Ancião Sylvan guarda os menires que despertam formas animais.",
-    "snippet_en": "King Aldric & Princess Elowen Capture pending · Wave 2 · npc.king & npc.princess KINGSMEAD · CROWNLANDS COURT King Aldric, Princess Elowen & Elde…",
-    "snippet_pt": "Rei Aldric & Princesa Elowen Captura pendente · Wave 2 · npc.king & npc.princess COROADO · CORTE DAS TERRAS DA COROA Rei Aldric, Princesa Elowen …"
+    "text_en": "▶ GIF KINGSMEAD · CROWNLANDS COURT King Aldric, Princess Elowen & Elder Sylvan Home: Kingsmead & Ring-1 Druid Sanctuary In Kingsmead's crimson-bannered hall, white-bearded King Aldric and Princess Elowen weigh reports from frontier outposts; Aldric remembers Old-pa's generation and issues the Royal Writ that opens outer border gates. Closer to home in the Ring-1 forest, Elder Sylvan tends the standing stones that awaken your beast shapes.",
+    "text_pt": "▶ GIF COROADO · CORTE DAS TERRAS DA COROA Rei Aldric, Princesa Elowen & Ancião Sylvan Origem: Coroado & Círculo Druida do Anel 1 No salão real de Coroado, o Rei Aldric e a Princesa Elowen acompanham notícias das fronteiras; Aldric recorda a geração do Vovô e concede o Salvo-Conduto Real que abre os portões exteriores. Na floresta do Anel 1, o Ancião Sylvan guarda os menires que despertam formas animais.",
+    "snippet_en": "▶ GIF KINGSMEAD · CROWNLANDS COURT King Aldric, Princess Elowen & Elder Sylvan Home: Kingsmead & Ring-1 Druid Sanctuary In Kingsmead's crimson-ba…",
+    "snippet_pt": "▶ GIF COROADO · CORTE DAS TERRAS DA COROA Rei Aldric, Princesa Elowen & Ancião Sylvan Origem: Coroado & Círculo Druida do Anel 1 No salão real de…"
   },
   {
     "section_id": "story",
@@ -541,10 +541,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Planning Table Assignments",
     "title_pt": "Atribuições na Mesa de Planejamento",
-    "text_en": "Homestead & Rented Town Market Stall Capture pending · Wave 7 · building.stall_t1..t3 5 COMPANION ROLES Planning Table Assignments Assign each ally freely: Squad (fights beside you, +2 Bag slots, delves crypts), Gatherer (+2 Wood & +1 Stone / 30s to chest), Farm Hand (+1 Farm Good / 40s), Stall Keeper (+40% sale speed & +10% buyer price tolerance), or Valley Watch (+25% tower fire rate).",
-    "text_pt": "Barraca de Mercado do Sítio & Cidades Captura pendente · Wave 7 · building.stall_t1..t3 5 PAPÉIS DE COMPANHEIRO Atribuições na Mesa de Planejamento Atribua cada aliado livremente: Esquadrão (luta ao seu lado, +2 espaços na Mochila, entra em criptas), Coletor (+2 Madeira e +1 Pedra / 30s), Fazendeiro (+1 Produto / 40s), Vendedor (+40% velocidade de venda e +10% tolerância) ou Vigia do Vale (+25% cadência das torres).",
-    "snippet_en": "Homestead & Rented Town Market Stall Capture pending · Wave 7 · building.stall_t1..t3 5 COMPANION ROLES Planning Table Assignments Assign each al…",
-    "snippet_pt": "Barraca de Mercado do Sítio & Cidades Captura pendente · Wave 7 · building.stall_t1..t3 5 PAPÉIS DE COMPANHEIRO Atribuições na Mesa de Planejamen…"
+    "text_en": "▶ GIF 5 COMPANION ROLES Planning Table Assignments Assign each ally freely: Squad (fights beside you, +2 Bag slots, delves crypts), Gatherer (+2 Wood & +1 Stone / 30s to chest), Farm Hand (+1 Farm Good / 40s), Stall Keeper (+40% sale speed & +10% buyer price tolerance), or Valley Watch (+25% tower fire rate).",
+    "text_pt": "▶ GIF 5 PAPÉIS DE COMPANHEIRO Atribuições na Mesa de Planejamento Atribua cada aliado livremente: Esquadrão (luta ao seu lado, +2 espaços na Mochila, entra em criptas), Coletor (+2 Madeira e +1 Pedra / 30s), Fazendeiro (+1 Produto / 40s), Vendedor (+40% velocidade de venda e +10% tolerância) ou Vigia do Vale (+25% cadência das torres).",
+    "snippet_en": "▶ GIF 5 COMPANION ROLES Planning Table Assignments Assign each ally freely: Squad (fights beside you, +2 Bag slots, delves crypts), Gatherer (+2 …",
+    "snippet_pt": "▶ GIF 5 PAPÉIS DE COMPANHEIRO Atribuições na Mesa de Planejamento Atribua cada aliado livremente: Esquadrão (luta ao seu lado, +2 espaços na Moch…"
   },
   {
     "section_id": "economy",
@@ -1619,10 +1619,10 @@ window.CODEX_SEARCH_INDEX = [
     "spoiler": false,
     "title_en": "Valley Choke-Points, Guild Towers & Zero Loss",
     "title_pt": "Entradas do Vale, Torres de Guilda & Zero Perda Permanente",
-    "text_en": "Valley Watchtowers (Arrow, Ballista, Frost & Runic) Capture pending · Wave 8 · Defense Towers Lv.1–3 PLAYER-PACED TOWER DEFENSE Valley Choke-Points, Guild Towers & Zero Loss Fortify valley and town entrances with Wooden Fences, Arrow Watchtowers, Ironwright Ballista Towers, Magic Frost Towers, or Runic Bastions. Fight alongside your towers and upgrade mid-wave using Tactical Pause — or choose Auto-Resolve with zero permanent building destruction.",
-    "text_pt": "Torres de Defesa (Flecha, Balista, Gelo & Rúnica) Captura pendente · Wave 8 · Defense Towers Lv.1–3 DEFESA NO SEU RITMO Entradas do Vale, Torres de Guilda & Zero Perda Permanente Fortifique entradas do vale e cidades com Cercas, Torres de Flecha, Balistas dos Ferreiros, Torres de Gelo Mágicas ou Bastiões Rúnicos. Lute junto às torres melhorando-as durante a onda com Pausa Tática — ou escolha Resolução Automática sem perda permanente.",
-    "snippet_en": "Valley Watchtowers (Arrow, Ballista, Frost & Runic) Capture pending · Wave 8 · Defense Towers Lv.1–3 PLAYER-PACED TOWER DEFENSE Valley Choke-Poin…",
-    "snippet_pt": "Torres de Defesa (Flecha, Balista, Gelo & Rúnica) Captura pendente · Wave 8 · Defense Towers Lv.1–3 DEFESA NO SEU RITMO Entradas do Vale, Torres …"
+    "text_en": "▶ GIF PLAYER-PACED TOWER DEFENSE Valley Choke-Points, Guild Towers & Zero Loss Fortify valley and town entrances with Wooden Fences, Arrow Watchtowers, Ironwright Ballista Towers, Magic Frost Towers, or Runic Bastions. Fight alongside your towers and upgrade mid-wave using Tactical Pause — or choose Auto-Resolve with zero permanent building destruction.",
+    "text_pt": "▶ GIF DEFESA NO SEU RITMO Entradas do Vale, Torres de Guilda & Zero Perda Permanente Fortifique entradas do vale e cidades com Cercas, Torres de Flecha, Balistas dos Ferreiros, Torres de Gelo Mágicas ou Bastiões Rúnicos. Lute junto às torres melhorando-as durante a onda com Pausa Tática — ou escolha Resolução Automática sem perda permanente.",
+    "snippet_en": "▶ GIF PLAYER-PACED TOWER DEFENSE Valley Choke-Points, Guild Towers & Zero Loss Fortify valley and town entrances with Wooden Fences, Arrow Watcht…",
+    "snippet_pt": "▶ GIF DEFESA NO SEU RITMO Entradas do Vale, Torres de Guilda & Zero Perda Permanente Fortifique entradas do vale e cidades com Cercas, Torres de …"
   },
   {
     "section_id": "combat",

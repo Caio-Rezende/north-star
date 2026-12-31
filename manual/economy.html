@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>North Star — Homestead &amp; Trade</title>
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="economy">
+<a class="skip-link" href="#main-content" data-en="Skip to main content" data-pt="Pular para o conteúdo principal">Skip to main content</a>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <a class="brand-link" href="index.html">
+        <h1 data-en="NORTH STAR — Illustrated World Guide" data-pt="NORTH STAR — Guia Ilustrado do Mundo">NORTH STAR — Illustrated World Guide</h1>
+      </a>
+      <p data-en="Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure" data-pt="Reconstrua o sítio do Vovô no vale, reconecte reinos isolados e domine a aventura tática em esquadrão">Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure</p>
+    </div>
+    <div class="controls">
+      <input id="searchBox" type="search" aria-label="Search world guide" placeholder="Search places, people, weapons, creatures..." />
+      <button id="btnSpoilers" type="button" class="spoiler-btn" aria-pressed="false" data-en="Spoilers: Hidden" data-pt="Spoilers: Ocultos">Spoilers: Hidden</button>
+      <button id="btnEn" type="button" class="lang-btn active" aria-pressed="true">English</button>
+      <button id="btnPt" type="button" class="lang-btn" aria-pressed="false">Português (BR)</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="World guide sections">
+  <a class="tab-link" data-section="hub" href="index.html"><span data-en="Overview" data-pt="Visão Geral">Overview</span></a>
+  <a class="tab-link" data-section="world" href="world.html"><span data-en="World &amp; Places" data-pt="Mundo &amp; Lugares">World &amp; Places</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="story" href="story.html"><span data-en="Story &amp; People" data-pt="História &amp; Pessoas">Story &amp; People</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link active" data-section="economy" href="economy.html" aria-current="page"><span data-en="Homestead &amp; Trade" data-pt="Sítio &amp; Comércio">Homestead &amp; Trade</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="combat" href="combat.html"><span data-en="Combat, Gear &amp; Training" data-pt="Combate, Equip. &amp; Treino">Combat, Gear &amp; Training</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="bestiary" href="bestiary.html"><span data-en="Creatures &amp; Factions" data-pt="Criaturas &amp; Facções">Creatures &amp; Factions</span><span class="tab-hit-badge" hidden>0</span></a>
+</nav>
+
+<main id="main-content">
+  <section id="cross-search-panel" class="cross-search-panel" hidden aria-live="polite">
+    <div class="cross-search-header">
+      <strong id="cross-search-title" data-en="Matches across the World Guide" data-pt="Resultados no Guia do Mundo">Matches across the World Guide</strong>
+      <button id="btnClearSearch" type="button" class="pill-btn" data-en="Clear search" data-pt="Limpar busca">Clear search</button>
+    </div>
+    <div id="cross-search-results" class="cross-search-results"></div>
+  </section>
+
+  <section id="homestead-overview" aria-labelledby="homestead-roles-heading">
+    <h2 id="homestead-roles-heading" data-en="Rebuilding Old-pa's Homestead — Calm Planning &amp; Live Craft" data-pt="Reconstruindo o Sítio do Vovô — Planejamento Calmo &amp; Produção Viva">Rebuilding Old-pa's Homestead — Calm Planning &amp; Live Craft</h2>
+    <div class="dossier-grid">
+      <div id="gallery-cottage" class="dossier-card royal searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-en="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Cabana do Sítio North Star"><img class="card-media" loading="lazy" src="assets/360/cottage_cover.png" data-cover="assets/360/cottage_cover.png" data-gif="assets/360/cottage.gif" alt="North Star Homestead Cottage 360-degree turntable" data-alt-en="North Star Homestead Cottage 360-degree turntable" data-alt-pt="Vista 360° da Cabana do Sítio North Star" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge" data-en="360° HOMESTEAD HEART" data-pt="360° CORAÇÃO DO SÍTIO">360° HOMESTEAD HEART</span>
+            <h3 id="homestead-cottage-title" data-en="Cottage, Safe Chest &amp; Planning Table" data-pt="Cabana, Baú Seguro &amp; Mesa de Planejamento">Cottage, Safe Chest &amp; Planning Table</h3>
+            <p data-en="World time pauses while you arrange buildings, set prices, or inspect upgrade trees. Every material banked inside your Homestead Chest stays 100% safe during raids, and upgrading Cottage tiers expands housing capacity for duplicate companion gear copies." data-pt="O tempo pausa enquanto você organiza construções, ajusta preços ou estuda árvores de evolução. Tudo guardado no Baú do Sítio fica 100% seguro em incursões, e evoluir a Cabana amplia a capacidade de cópias de equipamento.">World time pauses while you arrange buildings, set prices, or inspect upgrade trees. Every material banked inside your Homestead Chest stays 100% safe during raids, and upgrading Cottage tiers expands housing capacity for duplicate companion gear copies.</p>
+          </div>
+        </div>
+      </div>
+      <div id="companion-roles-card" class="dossier-card gnomish searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-gold" role="img" aria-label="Market Stall 360-degree turntable (Capture pending · Wave 7 · building.stall_t1..t3)" data-aria-en="Market Stall 360-degree turntable (Capture pending · Wave 7 · building.stall_t1..t3)" data-aria-pt="Vista 360° da Barraca de Mercado (Captura pendente · Wave 7 · building.stall_t1..t3)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#f5c85c"><path d="M9 19h30l-3-8H12l-3 8zM12 19v19h24V19M9 38h30M17 28h14" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Homestead &amp; Rented Town Market Stall" data-pt="Barraca de Mercado do Sítio &amp; Cidades">Homestead &amp; Rented Town Market Stall</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · building.stall_t1..t3" data-pt="Captura pendente · Wave 7 · building.stall_t1..t3">Capture pending · Wave 7 · building.stall_t1..t3</span></div></div>
+          <div>
+            <span class="badge cyan" data-en="5 COMPANION ROLES" data-pt="5 PAPÉIS DE COMPANHEIRO">5 COMPANION ROLES</span>
+            <h3 id="companion-roles" data-en="Planning Table Assignments" data-pt="Atribuições na Mesa de Planejamento">Planning Table Assignments</h3>
+            <p data-en="Assign each ally freely: Squad (fights beside you, +2 Bag slots, delves crypts), Gatherer (+2 Wood &amp; +1 Stone / 30s to chest), Farm Hand (+1 Farm Good / 40s), Stall Keeper (+40% sale speed &amp; +10% buyer price tolerance), or Valley Watch (+25% tower fire rate)." data-pt="Atribua cada aliado livremente: Esquadrão (luta ao seu lado, +2 espaços na Mochila, entra em criptas), Coletor (+2 Madeira e +1 Pedra / 30s), Fazendeiro (+1 Produto / 40s), Vendedor (+40% velocidade de venda e +10% tolerância) ou Vigia do Vale (+25% cadência das torres).">Assign each ally freely: Squad (fights beside you, +2 Bag slots, delves crypts), Gatherer (+2 Wood &amp; +1 Stone / 30s to chest), Farm Hand (+1 Farm Good / 40s), Stall Keeper (+40% sale speed &amp; +10% buyer price tolerance), or Valley Watch (+25% tower fire rate).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="homestead-farms" aria-labelledby="farm-areas-heading">
+    <h2 id="farm-areas-heading" data-en="6 Placeable Farm Areas &amp; 13 Artisan Stall Products" data-pt="6 Áreas Produtivas &amp; 13 Produtos Artesanais de Barraca">6 Placeable Farm Areas &amp; 13 Artisan Stall Products</h2>
+    <p class="subtitle" data-en="Clear Old-pa's broken carts, collapsed pens, and old fences for salvage timber and stone, opening space around the yard for six specialized production chains (storing up to 3 days of raw yield)." data-pt="Limpe carroças quebradas, cercados caídos e cercas velhas para obter madeira e pedra, abrindo espaço no pátio para seis cadeias produtivas (acumulando até 3 dias de insumos).">Clear Old-pa's broken carts, collapsed pens, and old fences for salvage timber and stone, opening space around the yard for six specialized production chains (storing up to 3 days of raw yield).</p>
+    <table class="searchable">
+      <thead>
+        <tr>
+          <th scope="col" data-en="Farm Area" data-pt="Área Produtiva">Farm Area</th>
+          <th scope="col" data-en="Daily Harvest" data-pt="Produção Diária">Daily Harvest</th>
+          <th scope="col" data-en="Crafting Station" data-pt="Estação Artesanal">Crafting Station</th>
+          <th scope="col" data-en="Finished Stall Goods (13)" data-pt="Produtos Finais de Barraca (13)">Finished Stall Goods (13)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="farm-grain_field"><td><strong data-en="Grain Field" data-pt="Campo de Trigo">Grain Field</strong> <small>(5×4m)</small></td><td data-en="2 Wheat / day" data-pt="2 Trigos / dia">2 Wheat / day</td><td data-en="Brick Oven" data-pt="Forno de Tijolos">Brick Oven</td><td><span data-en="Artisan Bread ×2 (2 Wheat · Starter)" data-pt="Pão Artesanal ×2 (2 Trigos · Inicial)">Artisan Bread ×2 (2 Wheat · Starter)</span> · <span data-en="Glazed Donut ×2 (2 Wheat + 1 Wild Berries)" data-pt="Rosquinha Glaceada ×2 (2 Trigos + 1 Fruta Silvestre)">Glazed Donut ×2 (2 Wheat + 1 Wild Berries)</span></td></tr>
+        <tr id="farm-pig_pen"><td><strong data-en="Pig Pen" data-pt="Cercado de Porcos">Pig Pen</strong> <small>(5×4m)</small></td><td data-en="2 Raw Pork / day" data-pt="2 Carnes Suínas / dia">2 Raw Pork / day</td><td data-en="Curing Rack" data-pt="Varal de Cura">Curing Rack</td><td><span data-en="Cured Pork ×2 (2 Raw Pork)" data-pt="Porco Curado ×2 (2 Carnes Suínas)">Cured Pork ×2 (2 Raw Pork)</span> · <span data-en="Spiced Sausage ×2 (2 Raw Pork + 1 Sunleaf Herb)" data-pt="Linguiça Temperada ×2 (2 Carnes Suínas + 1 Erva)">Spiced Sausage ×2 (2 Raw Pork + 1 Sunleaf Herb)</span></td></tr>
+        <tr id="farm-dairy_pasture"><td><strong data-en="Dairy Pasture" data-pt="Pasto Leiteiro">Dairy Pasture</strong> <small>(5×4m)</small></td><td data-en="2 Fresh Milk / day" data-pt="2 Leites Frescos / dia">2 Fresh Milk / day</td><td data-en="Cheese Press" data-pt="Prensa de Queijo">Cheese Press</td><td><span data-en="Aged Cheese ×2 (2 Fresh Milk)" data-pt="Queijo Maturado ×2 (2 Leites Frescos)">Aged Cheese ×2 (2 Fresh Milk)</span> · <span data-en="Herbed Butter ×2 (2 Fresh Milk + 1 Sunleaf Herb)" data-pt="Manteiga de Ervas ×2 (2 Leites Frescos + 1 Erva)">Herbed Butter ×2 (2 Fresh Milk + 1 Sunleaf Herb)</span></td></tr>
+        <tr id="farm-timber_yard"><td><strong data-en="Timber Yard" data-pt="Pátio Madeireiro">Timber Yard</strong> <small>(4×4m)</small></td><td data-en="3 Wood / day" data-pt="3 Madeiras / dia">3 Wood / day</td><td data-en="Carpentry Bench" data-pt="Bancada de Marcenaria">Carpentry Bench</td><td><span data-en="Oak Chair ×1 (3 Wood)" data-pt="Cadeira de Carvalho ×1 (3 Madeiras)">Oak Chair ×1 (3 Wood)</span> · <span data-en="Oak Table ×1 (3 Seasoned Wood)" data-pt="Mesa de Carvalho ×1 (3 Madeiras Curadas)">Oak Table ×1 (3 Seasoned Wood)</span> · <span data-en="Painted Cabinet ×1 (2 Refined Plank + 1 Herb)" data-pt="Armário Pintado ×1 (2 Tábuas Refinadas + 1 Erva)">Painted Cabinet ×1 (2 Refined Plank + 1 Herb)</span></td></tr>
+        <tr id="farm-tannery_loom"><td><strong data-en="Tannery &amp; Loom" data-pt="Curtume &amp; Tear">Tannery &amp; Loom</strong> <small>(4×4m)</small></td><td data-en="2 Raw Wool / day" data-pt="2 Lãs Brutas / dia">2 Raw Wool / day</td><td data-en="Tanning Loom" data-pt="Tear de Curtimento">Tanning Loom</td><td><span data-en="Wool Cloak ×1 (2 Raw Wool)" data-pt="Manto de Lã ×1 (2 Lãs Brutas)">Wool Cloak ×1 (2 Raw Wool)</span> · <span data-en="Tempered Leather ×1 (1 Wolf Pelt + 1 Wood)" data-pt="Couro Temperado ×1 (1 Pele de Lobo + 1 Madeira)">Tempered Leather ×1 (1 Wolf Pelt + 1 Wood)</span></td></tr>
+        <tr id="farm-smokehouse"><td><strong data-en="Smokehouse" data-pt="Defumador">Smokehouse</strong> <small>(4×3m)</small></td><td data-en="Uses caught River &amp; Lake Fish" data-pt="Usa Peixes pescados em rios e lagos">Uses caught River &amp; Lake Fish</td><td data-en="Smokehouse Kiln" data-pt="Forno de Defumação">Smokehouse Kiln</td><td><span data-en="Smoked Fish ×2 (1 Rod-Lv.1 Fish + 1 Wood)" data-pt="Peixe Defumado ×2 (1 Peixe Vara Nv.1 + 1 Madeira)">Smoked Fish ×2 (1 Rod-Lv.1 Fish + 1 Wood)</span> · <span data-en="Prime Smoked Fish ×2 (1 Rod-Lv.2+ Rare Fish + 1 Wood)" data-pt="Peixe Nobre Defumado ×2 (1 Peixe Raro Vara Nv.2+ + 1 Madeira)">Prime Smoked Fish ×2 (1 Rod-Lv.2+ Rare Fish + 1 Wood)</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="economy-stalls" aria-labelledby="stalls-reputation-heading">
+    <h2 id="stalls-reputation-heading" data-en="Road Customers, Town Talk (2× Demand) &amp; Rented Town Stalls" data-pt="Clientes da Estrada, Conversas da Praça (Demanda 2×) &amp; Barracas Alugadas">Road Customers, Town Talk (2× Demand) &amp; Rented Town Stalls</h2>
+    <div class="grid">
+      <div class="card searchable">
+        <h3 id="live-stall-rules" data-en="Live Homestead Stall &amp; Morning Sales Recap" data-pt="Barraca Viva do Sítio &amp; Resumo Matinal">Live Homestead Stall &amp; Morning Sales Recap</h3>
+        <p data-en="Your Homestead stall sells stocked goods in live play whenever you or any non-Squad companion is tending the farm (within 38m), while real-time passive sales accrue strictly from stocked inventory (4h cap, expandable to 8h via Deep Cellar Ledger). Sleeping to dawn heals your squad and shows your Morning Sales Recap." data-pt="A barraca do Sítio vende produtos em tempo real enquanto você ou qualquer companheiro fora do Esquadrão estiver cuidando da fazenda, com vendas passivas estritamente ligadas ao estoque (limite de 4h, expansível para 8h). Dormir até o amanhecer cura a equipe e exibe o Resumo de Vendas.">Your Homestead stall sells stocked goods in live play whenever you or any non-Squad companion is tending the farm (within 38m), while real-time passive sales accrue strictly from stocked inventory (4h cap, expandable to 8h via Deep Cellar Ledger). Sleeping to dawn heals your squad and shows your Morning Sales Recap.</p>
+      </div>
+      <div class="card searchable">
+        <h3 id="town-talk-demand" data-en="Town Talk, Reputation &amp; 2× Daily Needs" data-pt="Conversas da Praça, Reputação &amp; Demandas 2×">Town Talk, Reputation &amp; 2× Daily Needs</h3>
+        <p data-en="Chatting with villagers reveals what artisan goods a settlement craves and highlights daily 2× high-demand needs. Helping townsfolk builds local Reputation — unlocking rented market stalls (upgradeable Lv.1–3, up to 6 display slots) that sell directly to plaza shoppers while you visit town." data-pt="Conversar com moradores revela quais produtos artesanais cada cidade procura e destaca necessidades diárias com pagamento em dobro (2×). Ajudar o povo aumenta a Reputação local — liberando o aluguel de barracas próprias (melhoráveis Nv.1–3, até 6 espaços) nas praças.">Chatting with villagers reveals what artisan goods a settlement craves and highlights daily 2× high-demand needs. Helping townsfolk builds local Reputation — unlocking rented market stalls (upgradeable Lv.1–3, up to 6 display slots) that sell directly to plaza shoppers while you visit town.</p>
+      </div>
+    </div>
+    <table class="searchable">
+      <thead>
+        <tr>
+          <th scope="col" data-en="Settlement" data-pt="Cidade / Posto">Settlement</th>
+          <th scope="col" data-en="Stall Charter" data-pt="Aluguel Inicial">Stall Charter</th>
+          <th scope="col" data-en="Requirement" data-pt="Requisito">Requirement</th>
+          <th scope="col" data-en="Capacity Upgrades" data-pt="Expansões de Espaço">Capacity Upgrades</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="stall-willowbrook"><td><strong data-en="Willowbrook Hamlet" data-pt="Vila de Salgueiral">Willowbrook Hamlet</strong></td><td><code>60g</code></td><td data-en="Reputation 4+" data-pt="Reputação 4+">Reputation 4+</td><td data-en="Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)" data-pt="Nv.1 (2 espaços) → Nv.2 (4 espaços, 80o + 3 Madeiras Curadas) → Nv.3 (6 espaços, 150o + 3 Tábuas Refinadas + 2 Ferros)">Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)</td></tr>
+        <tr id="stall-pinecrest_outpost"><td><strong data-en="Pinecrest Outpost" data-pt="Posto Pinheiral">Pinecrest Outpost</strong></td><td><code>90g</code></td><td data-en="Reputation 4+" data-pt="Reputação 4+">Reputation 4+</td><td data-en="Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)" data-pt="Nv.1 (2 espaços) → Nv.2 (4 espaços, 80o + 3 Madeiras Curadas) → Nv.3 (6 espaços, 150o + 3 Tábuas Refinadas + 2 Ferros)">Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)</td></tr>
+        <tr id="stall-kingsmead"><td><strong data-en="Kingsmead" data-pt="Coroado (Kingsmead)">Kingsmead</strong></td><td><code>140g</code></td><td data-en="Reputation 6+" data-pt="Reputação 6+">Reputation 6+</td><td data-en="Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)" data-pt="Nv.1 (2 espaços) → Nv.2 (4 espaços, 80o + 3 Madeiras Curadas) → Nv.3 (6 espaços, 150o + 3 Tábuas Refinadas + 2 Ferros)">Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)</td></tr>
+        <tr id="stall-valenhold"><td><strong data-en="Valenhold" data-pt="Valenhold">Valenhold</strong></td><td><code>140g</code></td><td data-en="Reputation 6+" data-pt="Reputação 6+">Reputation 6+</td><td data-en="Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)" data-pt="Nv.1 (2 espaços) → Nv.2 (4 espaços, 80o + 3 Madeiras Curadas) → Nv.3 (6 espaços, 150o + 3 Tábuas Refinadas + 2 Ferros)">Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)</td></tr>
+        <tr id="stall-sunspire"><td><strong data-en="Sunspire" data-pt="Soláris (Sunspire)">Sunspire</strong></td><td><code>140g</code></td><td data-en="Reputation 6+" data-pt="Reputação 6+">Reputation 6+</td><td data-en="Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)" data-pt="Nv.1 (2 espaços) → Nv.2 (4 espaços, 80o + 3 Madeiras Curadas) → Nv.3 (6 espaços, 150o + 3 Tábuas Refinadas + 2 Ferros)">Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)</td></tr>
+        <tr id="stall-frostwatch"><td><strong data-en="Frostwatch" data-pt="Geada-Forte (Frostwatch)">Frostwatch</strong></td><td><code>160g</code></td><td data-en="Reputation 6+" data-pt="Reputação 6+">Reputation 6+</td><td data-en="Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)" data-pt="Nv.1 (2 espaços) → Nv.2 (4 espaços, 80o + 3 Madeiras Curadas) → Nv.3 (6 espaços, 150o + 3 Tábuas Refinadas + 2 Ferros)">Lv.1 (2 slots) → Lv.2 (4 slots, 80g + 3 Seasoned Wood) → Lv.3 (6 slots, 150g + 3 Refined Plank + 2 Iron)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="economy-tools" aria-labelledby="tools-imbues">
+    <h2 id="tools-imbues" data-en="Shared Gathering Tools &amp; Civilization Imbues" data-pt="Ferramentas Compartilhadas &amp; Encantamentos de Civilização">Shared Gathering Tools &amp; Civilization Imbues</h2>
+    <p class="subtitle" data-en="Your Axe, Pickaxe, and Fishing Rod sit permanently on your shared Tool Belt (never taking Backpack space), upgrade from Lv.1 to Lv.4 (+30% speed and +1 yield per tier; Pickaxe Lv.2 mines Iron, Lv.3 mines Gold &amp; Moonshards), and hold one active Realm Imbue." data-pt="Machado, Picareta e Vara ficam permanentemente no Cinto compartilhado (sem ocupar a Mochila), evoluem do Nv.1 ao Nv.4 (+30% velocidade e +1 rendimento por nível; Picareta Nv.2 minera Ferro, Nv.3 Ouro e Estilhaços) e aceitam um Encantamento ativo.">Your Axe, Pickaxe, and Fishing Rod sit permanently on your shared Tool Belt (never taking Backpack space), upgrade from Lv.1 to Lv.4 (+30% speed and +1 yield per tier; Pickaxe Lv.2 mines Iron, Lv.3 mines Gold &amp; Moonshards), and hold one active Realm Imbue.</p>
+    <table class="searchable">
+      <thead>
+        <tr>
+          <th scope="col" data-en="Tool" data-pt="Ferramenta">Tool</th>
+          <th scope="col" data-en="Silverleaf Glade Imbue" data-pt="Bosque Prateado (Elfos)">Silverleaf Glade Imbue</th>
+          <th scope="col" data-en="Ironpeak Hold Imbue" data-pt="Pico-de-Ferro (Anões)">Ironpeak Hold Imbue</th>
+          <th scope="col" data-en="Gearwhistle Hollow Imbue" data-pt="Toca Engrenapito (Gnomos)">Gearwhistle Hollow Imbue</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="tool-woodcutters_axe"><td><strong data-en="Woodcutter&#x27;s Axe" data-pt="Machado de Lenhador">Woodcutter&#x27;s Axe</strong></td><td data-en="Sylvan Axe: 45% bonus Herbs/Apple/Pear on chop (55g, 3 Herbs, 1 Moonshard)" data-pt="Machado Silvano: 45% chance de Ervas/Maçã/Pera extra ao cortar (55o, 3 Ervas, 1 Estilhaço)">Sylvan Axe: 45% bonus Herbs/Apple/Pear on chop (55g, 3 Herbs, 1 Moonshard)</td><td data-en="Ironbark Axe: 35% bonus Seasoned Wood on chop (60g, 3 Iron Ore)" data-pt="Machado Casca-Férrea: 35% chance de Madeira Curada extra (60o, 3 Ferro)">Ironbark Axe: 35% bonus Seasoned Wood on chop (60g, 3 Iron Ore)</td><td data-en="Clockwork Sprocket: +25% speed &amp; overflow auto-stored in Chest (55g, 2 Iron, 1 Gold Ore)" data-pt="Engrenagem: +25% vel. e excesso vai direto pro Baú do Sítio (55o, 2 Ferro, 1 Ouro)">Clockwork Sprocket: +25% speed &amp; overflow auto-stored in Chest (55g, 2 Iron, 1 Gold Ore)</td></tr>
+        <tr id="tool-stone_pickaxe"><td><strong data-en="Stone Pickaxe" data-pt="Picareta de Pedra">Stone Pickaxe</strong></td><td data-en="Moonlight Pickaxe: 22% daytime Moonshard chance (65g, 1 Moonshard, 4 Stone)" data-pt="Picareta Lunar: 22% chance de Estilhaço Lunar de dia (65o, 1 Estilhaço, 4 Pedras)">Moonlight Pickaxe: 22% daytime Moonshard chance (65g, 1 Moonshard, 4 Stone)</td><td data-en="Deepdelver Pickaxe: +35% speed &amp; 40% bonus Iron/Gold Ore (70g, 3 Iron, 1 Gold Ore)" data-pt="Picareta Profunda: +35% vel. e 40% minério bônus (70o, 3 Ferro, 1 Ouro)">Deepdelver Pickaxe: +35% speed &amp; 40% bonus Iron/Gold Ore (70g, 3 Iron, 1 Gold Ore)</td><td data-en="Clockwork Sprocket: +25% speed &amp; overflow auto-stored in Chest (60g, 2 Iron, 1 Gold Ore)" data-pt="Engrenagem: +25% vel. e excesso vai direto pro Baú (60o, 2 Ferro, 1 Ouro)">Clockwork Sprocket: +25% speed &amp; overflow auto-stored in Chest (60g, 2 Iron, 1 Gold Ore)</td></tr>
+        <tr id="tool-fishing_rod"><td><strong data-en="Fishing Rod" data-pt="Vara de Pesca">Fishing Rod</strong></td><td data-en="Silver-Silk Rod: 35% bonus Trout &amp; +6 HP heal per catch (50g, 2 Herbs, 2 Fish)" data-pt="Vara Seda-Prata: +35% Truta extra e cura +6 Vida por pesca (50o, 2 Ervas, 2 Peixes)">Silver-Silk Rod: 35% bonus Trout &amp; +6 HP heal per catch (50g, 2 Herbs, 2 Fish)</td><td data-en="Runed Weight Rod: +25% speed &amp; 25% Stone/Iron Ore dredge (55g, 2 Iron, 3 Stone)" data-pt="Vara Rúnica: +25% vel. e 25% chance de Pedra/Ferro (55o, 2 Ferro, 3 Pedras)">Runed Weight Rod: +25% speed &amp; 25% Stone/Iron Ore dredge (55g, 2 Iron, 3 Stone)</td><td data-en="Magnetic Bobber: 35% chance for +1 Iron Ore or +8 Gold (55g, 2 Iron, 1 Gold Ore)" data-pt="Boia Magnética: 35% chance de +1 Ferro ou +8 Ouro (55o, 2 Ferro, 1 Ouro)">Magnetic Bobber: 35% chance for +1 Iron Ore or +8 Gold (55g, 2 Iron, 1 Gold Ore)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="economy-fishing-foods" aria-labelledby="healing-foods">
+    <h2 id="healing-foods" data-en="Regional Fishing Waters &amp; Edible Healing Foods" data-pt="Águas de Pesca Regional &amp; Alimentos Curativos">Regional Fishing Waters &amp; Edible Healing Foods</h2>
+    <p class="subtitle" data-en="Different kingdoms, still lakes, and moonlit nights roll rarer fish species requiring stronger rods (tinted cyan for Rod Lv.2 waters, gold for Rod Lv.3). Eat gathered or baked foods anytime with [H] to heal — boosted +50% by Starlight Satchel." data-pt="Cada reino, lago tranquilo ou noite enluarada abriga espécies raras que exigem varas mais fortes (brilho ciano para Vara Nv.2, dourado para Vara Nv.3). Consuma alimentos com [H] para curar — com +50% de bônus pela Bolsa Luz-Estelar.">Different kingdoms, still lakes, and moonlit nights roll rarer fish species requiring stronger rods (tinted cyan for Rod Lv.2 waters, gold for Rod Lv.3). Eat gathered or baked foods anytime with [H] to heal — boosted +50% by Starlight Satchel.</p>
+    <div class="dossier-grid">
+      <div class="dossier-card gnomish searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Lake and Spring 360-degree turntable" data-aria-en="Toggle animated GIF: Lake and Spring 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° de Lago e Nascente"><img class="card-media" loading="lazy" src="assets/360/lake_spring_cover.png" data-cover="assets/360/lake_spring_cover.png" data-gif="assets/360/lake_spring.gif" alt="Lake and Spring 360-degree turntable" data-alt-en="Lake and Spring 360-degree turntable" data-alt-pt="Vista 360° de Lago e Nascente" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge cyan" data-en="360° FISHING WATERS" data-pt="360° ÁGUAS DE PESCA">360° FISHING WATERS</span>
+            <h3 id="economy-lakes-title" data-en="Kingdom Rivers &amp; Moonlit Lakes" data-pt="Rios dos Reinos &amp; Lagos ao Luar">Kingdom Rivers &amp; Moonlit Lakes</h3>
+            <p data-en="Upgrade your Fishing Rod from Lv.1 to Lv.3 to land fighting Silver Carp, Royal Pike, Sun Koi, Frost Salmon, and nocturnal Moon Eels — then cure your catch in the Homestead Smokehouse for high-margin stall goods." data-pt="Aprimore a Vara do Nv.1 ao Nv.3 para fisgar Carpas Prateadas, Lúcios Reais, Carpas-Solares, Salmões-da-Geada e Enguias Lunares noturnas — defumando-os no Sítio para venda valorizada.">Upgrade your Fishing Rod from Lv.1 to Lv.3 to land fighting Silver Carp, Royal Pike, Sun Koi, Frost Salmon, and nocturnal Moon Eels — then cure your catch in the Homestead Smokehouse for high-margin stall goods.</p>
+          </div>
+        </div>
+      </div>
+      <div class="dossier-card elven searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Broadleaf Oak 360-degree turntable" data-aria-en="Toggle animated GIF: Broadleaf Oak 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Carvalho de Copa Larga"><img class="card-media" loading="lazy" src="assets/360/oak_broad_cover.png" data-cover="assets/360/oak_broad_cover.png" data-gif="assets/360/oak_broad.gif" alt="Broadleaf Oak 360-degree turntable" data-alt-en="Broadleaf Oak 360-degree turntable" data-alt-pt="Vista 360° do Carvalho de Copa Larga" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge green" data-en="360° TIMBER &amp; ORCHARDS" data-pt="360° MADEIRA &amp; POMARES">360° TIMBER &amp; ORCHARDS</span>
+            <h3 id="economy-timber-title" data-en="From Broadleaf Timber to Painted Cabinets" data-pt="Da Madeira Bruta aos Armários Pintados">From Broadleaf Timber to Painted Cabinets</h3>
+            <p data-en="Fell oaks, pines, and birches with Ironbark or Sylvan Axe imbues to feed your Carpentry Bench — turning raw timber, seasoned wood, and refined planks into furniture prized by town shoppers." data-pt="Corte carvalhos, pinheiros e bétulas com Machado Casca-Férrea ou Silvano para abastecer a Marcenaria — transformando madeira bruta, curada e tábuas refinadas em móveis cobiçados.">Fell oaks, pines, and birches with Ironbark or Sylvan Axe imbues to feed your Carpentry Bench — turning raw timber, seasoned wood, and refined planks into furniture prized by town shoppers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <table class="searchable">
+      <thead>
+        <tr>
+          <th scope="col" data-en="Fish Species" data-pt="Espécie de Peixe">Fish Species</th>
+          <th scope="col" data-en="Rod Required" data-pt="Vara Necessária">Rod Required</th>
+          <th scope="col" data-en="Habitat &amp; Kingdom Waters" data-pt="Habitat &amp; Águas do Reino">Habitat &amp; Kingdom Waters</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="fish-fish"><td><strong data-en="River Trout" data-pt="Truta do Rio">River Trout</strong></td><td data-en="Rod Lv.1" data-pt="Vara Nv.1">Rod Lv.1</td><td data-en="All valley &amp; open rivers (day or night)" data-pt="Todos os rios do vale e estradas (dia ou noite)">All valley &amp; open rivers (day or night)</td></tr>
+        <tr id="fish-silver_carp"><td><strong data-en="Silver Carp" data-pt="Carpa Prateada">Silver Carp</strong></td><td data-en="Rod Lv.2" data-pt="Vara Nv.2">Rod Lv.2</td><td data-en="Still lakes &amp; highland springs" data-pt="Lagos tranquilos e nascentes">Still lakes &amp; highland springs</td></tr>
+        <tr id="fish-royal_pike"><td><strong data-en="Royal Pike" data-pt="Lúcio Real">Royal Pike</strong></td><td data-en="Rod Lv.2" data-pt="Vara Nv.2">Rod Lv.2</td><td data-en="Kingsmead Crownlands waters (within 240m)" data-pt="Águas das Terras da Coroa em Coroado (até 240m)">Kingsmead Crownlands waters (within 240m)</td></tr>
+        <tr id="fish-highland_char"><td><strong data-en="Highland Char" data-pt="Truta-da-Serra">Highland Char</strong></td><td data-en="Rod Lv.2" data-pt="Vara Nv.2">Rod Lv.2</td><td data-en="Valenhold eastern ridge waters" data-pt="Águas serranas do leste em Valenhold">Valenhold eastern ridge waters</td></tr>
+        <tr id="fish-sun_koi"><td><strong data-en="Sun Koi" data-pt="Carpa-Solar">Sun Koi</strong></td><td data-en="Rod Lv.3" data-pt="Vara Nv.3">Rod Lv.3</td><td data-en="Sunspire meadow rivers &amp; ponds" data-pt="Rios e lagos floridos de Soláris">Sunspire meadow rivers &amp; ponds</td></tr>
+        <tr id="fish-frost_salmon"><td><strong data-en="Frost Salmon" data-pt="Salmão-da-Geada">Frost Salmon</strong></td><td data-en="Rod Lv.3" data-pt="Vara Nv.3">Rod Lv.3</td><td data-en="Frostwatch cold northern streams" data-pt="Riachos frios do norte em Geada-Forte">Frostwatch cold northern streams</td></tr>
+        <tr id="fish-moon_eel"><td><strong data-en="Moon Eel" data-pt="Enguia Lunar">Moon Eel</strong></td><td data-en="Rod Lv.3" data-pt="Vara Nv.3">Rod Lv.3</td><td data-en="Deep still lakes at night only" data-pt="Lagos profundos apenas durante a noite">Deep still lakes at night only</td></tr>
+      </tbody>
+    </table>
+    <table class="searchable">
+      <thead>
+        <tr>
+          <th scope="col" data-en="Edible Healing Food" data-pt="Alimento Curativo">Edible Healing Food</th>
+          <th scope="col" data-en="Healing" data-pt="Cura">Healing</th>
+          <th scope="col" data-en="Where to Gather or Bake" data-pt="Onde Coletar ou Preparar">Where to Gather or Bake</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="food-wild_berries"><td><strong data-en="Wild Berries" data-pt="Frutas Silvestres">Wild Berries</strong></td><td><code>+12 HP</code></td><td data-en="Meadow &amp; Forest foraging" data-pt="Coleta em prados e florestas">Meadow &amp; Forest foraging</td></tr>
+        <tr id="food-sunleaf_herbs"><td><strong data-en="Sunleaf Herbs" data-pt="Ervas Folha-Solar">Sunleaf Herbs</strong></td><td><code>+14 HP</code></td><td data-en="River meadows &amp; Sylvan Axe chops" data-pt="Prados com rio e bônus do Machado Silvano">River meadows &amp; Sylvan Axe chops</td></tr>
+        <tr id="food-river_trout"><td><strong data-en="River Trout" data-pt="Truta do Rio">River Trout</strong></td><td><code>+20 HP</code></td><td data-en="Fishing spots &amp; Silver-Silk Rod" data-pt="Pontos de pesca e Vara Seda-Prata">Fishing spots &amp; Silver-Silk Rod</td></tr>
+        <tr id="food-orchard_apple"><td><strong data-en="Orchard Apple" data-pt="Maçã do Pomar">Orchard Apple</strong></td><td><code>+22 HP</code></td><td data-en="Homestead orchard &amp; lush meadows" data-pt="Pomar do Sítio e prados férteis">Homestead orchard &amp; lush meadows</td></tr>
+        <tr id="food-hearth_loaf"><td><strong data-en="Hearth Loaf" data-pt="Pão da Lareira">Hearth Loaf</strong></td><td><code>+30 HP</code></td><td data-en="Homestead crop baking &amp; stalls" data-pt="Panificação da lavoura do Sítio e barracas">Homestead crop baking &amp; stalls</td></tr>
+        <tr id="food-golden_pear"><td><strong data-en="Golden Pear" data-pt="Pera Dourada">Golden Pear</strong></td><td><code>+32 HP</code></td><td data-en="Gnomish river meadows &amp; Sylvan chops" data-pt="Prados gnômicos e corte silvano">Gnomish river meadows &amp; Sylvan chops</td></tr>
+        <tr id="food-smoked_cuts"><td><strong data-en="Smoked Cuts" data-pt="Cortes Defumados">Smoked Cuts</strong></td><td><code>+35 HP</code></td><td data-en="Hunting &amp; Homestead livestock curing" data-pt="Caça e defumação pecuária do Sítio">Hunting &amp; Homestead livestock curing</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer>
+  <span data-en="North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))" data-pt="North Star — Guia Ilustrado do Mundo &amp; Companheiro de Campo · Sincronizado com north-star-game (beta v0.9.0 (etapa 657))">North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))</span>
+</footer>
+
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/codex.js"></script>
+</body>
+</html>

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>North Star — World &amp; Places</title>
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="world">
+<a class="skip-link" href="#main-content" data-en="Skip to main content" data-pt="Pular para o conteúdo principal">Skip to main content</a>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <a class="brand-link" href="index.html">
+        <h1 data-en="NORTH STAR — Illustrated World Guide" data-pt="NORTH STAR — Guia Ilustrado do Mundo">NORTH STAR — Illustrated World Guide</h1>
+      </a>
+      <p data-en="Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure" data-pt="Reconstrua o sítio do Vovô no vale, reconecte reinos isolados e domine a aventura tática em esquadrão">Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure</p>
+    </div>
+    <div class="controls">
+      <input id="searchBox" type="search" aria-label="Search world guide" placeholder="Search places, people, weapons, creatures..." />
+      <button id="btnSpoilers" type="button" class="spoiler-btn" aria-pressed="false" data-en="Spoilers: Hidden" data-pt="Spoilers: Ocultos">Spoilers: Hidden</button>
+      <button id="btnEn" type="button" class="lang-btn active" aria-pressed="true">English</button>
+      <button id="btnPt" type="button" class="lang-btn" aria-pressed="false">Português (BR)</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="World guide sections">
+  <a class="tab-link" data-section="hub" href="index.html"><span data-en="Overview" data-pt="Visão Geral">Overview</span></a>
+  <a class="tab-link active" data-section="world" href="world.html" aria-current="page"><span data-en="World &amp; Places" data-pt="Mundo &amp; Lugares">World &amp; Places</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="story" href="story.html"><span data-en="Story &amp; People" data-pt="História &amp; Pessoas">Story &amp; People</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="economy" href="economy.html"><span data-en="Homestead &amp; Trade" data-pt="Sítio &amp; Comércio">Homestead &amp; Trade</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="combat" href="combat.html"><span data-en="Combat, Gear &amp; Training" data-pt="Combate, Equip. &amp; Treino">Combat, Gear &amp; Training</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="bestiary" href="bestiary.html"><span data-en="Creatures &amp; Factions" data-pt="Criaturas &amp; Facções">Creatures &amp; Factions</span><span class="tab-hit-badge" hidden>0</span></a>
+</nav>
+
+<main id="main-content">
+  <section id="cross-search-panel" class="cross-search-panel" hidden aria-live="polite">
+    <div class="cross-search-header">
+      <strong id="cross-search-title" data-en="Matches across the World Guide" data-pt="Resultados no Guia do Mundo">Matches across the World Guide</strong>
+      <button id="btnClearSearch" type="button" class="pill-btn" data-en="Clear search" data-pt="Limpar busca">Clear search</button>
+    </div>
+    <div id="cross-search-results" class="cross-search-results"></div>
+  </section>
+
+  <section id="world-connectivity" aria-labelledby="connectivity-heading">
+    <h2 id="connectivity-heading" data-en="How the World Connects — From Closed Valley to Outer Realms" data-pt="Como o Mundo se Conecta — Do Vale Fechado aos Reinos Exteriores">How the World Connects — From Closed Valley to Outer Realms</h2>
+    <p class="subtitle" data-en="Every world seed weaves a continuous, walkable road and river network radiating out from Old-pa's valley clearing. Click any landmark on the diagram below to jump to its historical dossier." data-pt="Cada semente de mundo tece uma malha contínua de estradas e rios irradiando da clareira do Vovô. Clique em qualquer marco no diagrama abaixo para ir ao seu dossiê histórico.">Every world seed weaves a continuous, walkable road and river network radiating out from Old-pa's valley clearing. Click any landmark on the diagram below to jump to its historical dossier.</p>
+
+    <div class="world-map-card">
+      <svg class="world-svg" viewBox="0 0 920 420" role="img" aria-labelledby="svg-map-title">
+        <title id="svg-map-title" data-en="North Star World Connectivity Diagram showing routes from Homestead through Willowbrook and Kingsmead to outer capitals and hidden realms" data-pt="Diagrama de Conectividade do Mundo de North Star mostrando rotas do Sítio por Salgueiral e Coroado até capitais exteriores e reinos ocultos">North Star World Connectivity Diagram showing routes from Homestead through Willowbrook and Kingsmead to outer capitals and hidden realms</title>
+        <rect x="4" y="4" width="912" height="412" rx="10" fill="#101622" stroke="#334057" stroke-width="1.5" />
+        <!-- Ring & region backdrop bands -->
+        <circle cx="450" cy="210" r="185" fill="none" stroke="#233047" stroke-width="1.5" stroke-dasharray="6 5" />
+        <circle cx="450" cy="210" r="105" fill="none" stroke="#2a3a56" stroke-width="1.5" stroke-dasharray="4 4" />
+        <!-- Road polylines -->
+        <line x1="95" y1="210" x2="225" y2="210" stroke="#f5c85c" stroke-width="3" />
+        <line x1="225" y1="210" x2="335" y2="155" stroke="#f5c85c" stroke-width="2.5" />
+        <line x1="225" y1="210" x2="310" y2="285" stroke="#b68df8" stroke-width="2" stroke-dasharray="5 4" />
+        <line x1="335" y1="155" x2="450" y2="210" stroke="#f5c85c" stroke-width="3" />
+        <!-- Outer Royal Roads from Kingsmead -->
+        <line x1="450" y1="210" x2="605" y2="82" stroke="#5ae696" stroke-width="2.5" />
+        <line x1="450" y1="210" x2="655" y2="210" stroke="#f5924c" stroke-width="2.5" />
+        <line x1="450" y1="210" x2="605" y2="338" stroke="#67d4f5" stroke-width="2.5" />
+        <!-- Enclave & Far Frontier Spurs -->
+        <line x1="605" y1="82" x2="795" y2="72" stroke="#5ae696" stroke-width="1.8" stroke-dasharray="5 4" />
+        <line x1="655" y1="210" x2="795" y2="185" stroke="#f5924c" stroke-width="1.8" stroke-dasharray="5 4" />
+        <line x1="605" y1="338" x2="795" y2="295" stroke="#67d4f5" stroke-width="1.8" stroke-dasharray="5 4" />
+        <line x1="655" y1="210" x2="805" y2="372" stroke="#b68df8" stroke-width="1.8" stroke-dasharray="3 4" />
+
+        <!-- Nodes -->
+        <a href="#place-homestead">
+          <circle cx="95" cy="210" r="22" fill="#1d2535" stroke="#f5c85c" stroke-width="2.5" />
+          <text x="95" y="214" text-anchor="middle" fill="#f5c85c" font-size="11" font-weight="700" data-en="HOME" data-pt="SÍTIO">HOME</text>
+          <text x="95" y="248" text-anchor="middle" fill="#e8eef7" font-size="12" font-weight="700" data-en="Homestead" data-pt="Sítio North Star">Homestead</text>
+          <text x="95" y="263" text-anchor="middle" fill="#98a6bf" font-size="10" data-en="Closed Valley" data-pt="Vale Fechado">Closed Valley</text>
+        </a>
+
+        <a href="#place-willowbrook">
+          <circle cx="225" cy="210" r="19" fill="#1d2535" stroke="#f5c85c" stroke-width="2" />
+          <text x="225" y="214" text-anchor="middle" fill="#e8eef7" font-size="10" font-weight="700" data-en="HUB" data-pt="VILA">HUB</text>
+          <text x="225" y="245" text-anchor="middle" fill="#e8eef7" font-size="12" font-weight="700" data-en="Willowbrook" data-pt="Salgueiral">Willowbrook</text>
+          <text x="225" y="260" text-anchor="middle" fill="#98a6bf" font-size="10" data-en="East Gap · Guilds" data-pt="Passagem Leste · Guildas">East Gap · Guilds</text>
+        </a>
+
+        <a href="#place-elder-druid-circle">
+          <circle cx="310" cy="285" r="16" fill="#1d2535" stroke="#b68df8" stroke-width="2" />
+          <text x="310" y="315" text-anchor="middle" fill="#b68df8" font-size="11.5" font-weight="700" data-en="Elder Druid Circle" data-pt="Círculo Druida">Elder Druid Circle</text>
+          <text x="310" y="329" text-anchor="middle" fill="#98a6bf" font-size="10" data-en="Ring 1 Forest" data-pt="Floresta Anel 1">Ring 1 Forest</text>
+        </a>
+
+        <a href="#place-pinecrest">
+          <circle cx="335" cy="155" r="16" fill="#1d2535" stroke="#5ae696" stroke-width="2" />
+          <text x="335" y="125" text-anchor="middle" fill="#e8eef7" font-size="11.5" font-weight="700" data-en="Pinecrest Outpost" data-pt="Posto Pinheiral">Pinecrest Outpost</text>
+          <text x="335" y="138" text-anchor="middle" fill="#98a6bf" font-size="10" data-en="Sword Dojo · Waystation" data-pt="Dojo da Espada">Sword Dojo · Waystation</text>
+        </a>
+
+        <a href="#place-kingsmead">
+          <circle cx="450" cy="210" r="24" fill="#26334a" stroke="#f5c85c" stroke-width="3" />
+          <text x="450" y="214" text-anchor="middle" fill="#f5c85c" font-size="11" font-weight="800" data-en="CROWN" data-pt="COROA">CROWN</text>
+          <text x="450" y="250" text-anchor="middle" fill="#f5c85c" font-size="13" font-weight="700" data-en="Kingsmead" data-pt="Coroado">Kingsmead</text>
+          <text x="450" y="265" text-anchor="middle" fill="#98a6bf" font-size="10" data-en="Royal Writ · Road Hub" data-pt="Salvo-Conduto Real">Royal Writ · Road Hub</text>
+        </a>
+
+        <a href="#place-frostwatch">
+          <circle cx="605" cy="82" r="18" fill="#1d2535" stroke="#5ae696" stroke-width="2.2" />
+          <text x="605" y="54" text-anchor="middle" fill="#5ae696" font-size="12" font-weight="700" data-en="Frostwatch (NW)" data-pt="Geada-Forte (NO)">Frostwatch (NW)</text>
+          <text x="605" y="114" text-anchor="middle" fill="#98a6bf" font-size="10" data-en="Frostgate · Hammer Hall" data-pt="Portão-Gélido · Martelo">Frostgate · Hammer Hall</text>
+        </a>
+
+        <a href="#place-valenhold">
+          <circle cx="655" cy="210" r="18" fill="#1d2535" stroke="#f5924c" stroke-width="2.2" />
+          <text x="655" y="182" text-anchor="middle" fill="#f5924c" font-size="12" font-weight="700" data-en="Valenhold (E)" data-pt="Valenhold (L)">Valenhold (E)</text>
+          <text x="655" y="242" text-anchor="middle" fill="#98a6bf" font-size="10" data-en="Ironwatch · Archery Range" data-pt="Vigia-Férrea · Arquearia">Ironwatch · Archery Range</text>
+        </a>
+
+        <a href="#place-sunspire">
+          <circle cx="605" cy="338" r="18" fill="#1d2535" stroke="#67d4f5" stroke-width="2.2" />
+          <text x="605" y="368" text-anchor="middle" fill="#67d4f5" font-size="12" font-weight="700" data-en="Sunspire (SW)" data-pt="Soláris (SO)">Sunspire (SW)</text>
+          <text x="605" y="382" text-anchor="middle" fill="#98a6bf" font-size="10" data-en="Sunwatch · Staff Sanctum" data-pt="Vigia-Solar · Cajado">Sunwatch · Staff Sanctum</text>
+        </a>
+
+        <a href="#place-silverleaf">
+          <rect x="735" y="54" width="145" height="36" rx="8" fill="#172320" stroke="#5ae696" stroke-width="1.6" />
+          <text x="807" y="76" text-anchor="middle" fill="#5ae696" font-size="11" font-weight="700" data-en="Silverleaf Glade" data-pt="Bosque Prateado">Silverleaf Glade</text>
+        </a>
+
+        <a href="#place-ironpeak">
+          <rect x="735" y="167" width="145" height="36" rx="8" fill="#261d18" stroke="#f5924c" stroke-width="1.6" />
+          <text x="807" y="189" text-anchor="middle" fill="#f5924c" font-size="11" font-weight="700" data-en="Ironpeak Hold" data-pt="Pico-de-Ferro">Ironpeak Hold</text>
+        </a>
+
+        <a href="#place-gearwhistle">
+          <rect x="735" y="277" width="145" height="36" rx="8" fill="#16222c" stroke="#67d4f5" stroke-width="1.6" />
+          <text x="807" y="299" text-anchor="middle" fill="#67d4f5" font-size="11" font-weight="700" data-en="Gearwhistle Hollow" data-pt="Toca Engrenapito">Gearwhistle Hollow</text>
+        </a>
+
+        <a href="#place-last-hope">
+          <rect x="735" y="354" width="145" height="36" rx="8" fill="#211a2e" stroke="#b68df8" stroke-width="1.6" />
+          <text x="807" y="376" text-anchor="middle" fill="#b68df8" font-size="11" font-weight="700" data-en="Last Hope Border" data-pt="Última Esperança">Last Hope Border</text>
+        </a>
+      </svg>
+      <div class="map-legend">
+        <span data-en="Solid Gold/Colored Lines: Walkable Roads &amp; Midday Caravan Routes" data-pt="Linhas Contínuas: Estradas &amp; Rotas de Caravanas ao Meio-Dia">Solid Gold/Colored Lines: Walkable Roads &amp; Midday Caravan Routes</span>
+        <span data-en="Dashed Lines: Forest Trails, Enclave Portals &amp; Far Frontier Spurs" data-pt="Linhas Tracejadas: Trilhas Florestais, Portais de Enclave &amp; Ramais de Fronteira">Dashed Lines: Forest Trails, Enclave Portals &amp; Far Frontier Spurs</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card searchable">
+        <h3 id="auto-signposts" data-en="22m Auto-Signposts &amp; Fast Travel" data-pt="Placas Automáticas (22m) &amp; Viagem Rápida">22m Auto-Signposts &amp; Fast Travel</h3>
+        <p data-en="Every settlement, outpost, capital, Druid Circle, civilization portal, training dojo, and crypt entrance automatically registers its wooden Fast-Travel Signpost when you walk within 22m. Click any signpost to travel instantly between discovered landmarks." data-pt="Toda vila, posto, capital, Círculo Druida, portal de civilização, dojo de treino e entrada de cripta registra automaticamente sua Placa de Viagem Rápida ao chegar a 22m. Clique em qualquer placa para viajar na hora.">Every settlement, outpost, capital, Druid Circle, civilization portal, training dojo, and crypt entrance automatically registers its wooden Fast-Travel Signpost when you walk within 22m. Click any signpost to travel instantly between discovered landmarks.</p>
+      </div>
+      <div class="card searchable">
+        <h3 id="living-towns" data-en="Midday Caravans, Town Schedules &amp; (?) Rumors" data-pt="Caravanas do Meio-Dia, Rotinas &amp; Rumores (?)">Midday Caravans, Town Schedules &amp; (?) Rumors</h3>
+        <p data-en="Villagers stroll plazas by day, run market errands, and gather in taverns at dusk; shops close overnight while Inns stay open 24/7. Scheduled trade caravans depart town gates at midday along real road routes, and guards share rumors that reveal (?) pins on your map." data-pt="Moradores passeiam de dia e vão às tavernas ao anoitecer; lojas fecham à noite enquanto Estalagens ficam abertas 24h. Caravanas comerciais partem ao meio-dia pelas estradas, e guardas contam rumores que revelam pinos (?) no mapa.">Villagers stroll plazas by day, run market errands, and gather in taverns at dusk; shops close overnight while Inns stay open 24/7. Scheduled trade caravans depart town gates at midday along real road routes, and guards share rumors that reveal (?) pins on your map.</p>
+      </div>
+      <div class="card searchable">
+        <h3 id="diplomatic-gates" data-en="Diplomatic Gates &amp; Ring Progression" data-pt="Portões Diplomáticos &amp; Escala por Anel">Diplomatic Gates &amp; Ring Progression</h3>
+        <p data-en="Border guards enforce story and diplomatic entry at Homestead East, Pinecrest, Kingsmead, and the Outer Kingdoms until you earn trust or carry King Aldric's Royal Writ. Outer rings raise enemy floors naturally, tying distant expeditions to upgraded gear." data-pt="Guardas aplicam regras diplomáticas no Sítio Leste, Pinheiral, Coroado e nos Reinos Exteriores até você conquistar confiança ou portar o Salvo-Conduto do Rei Aldric. Anéis externos elevam o desafio naturalmente.">Border guards enforce story and diplomatic entry at Homestead East, Pinecrest, Kingsmead, and the Outer Kingdoms until you earn trust or carry King Aldric's Royal Writ. Outer rings raise enemy floors naturally, tying distant expeditions to upgraded gear.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="world-valley-crownlands" aria-labelledby="valley-crownlands-heading">
+    <h2 id="valley-crownlands-heading" data-en="The Quiet Valley &amp; Crownlands" data-pt="O Vale Tranquilo &amp; as Terras da Coroa">The Quiet Valley &amp; Crownlands</h2>
+    <p class="subtitle" data-en="Where your journey begins — from Old-pa's mountain-ringed farm through the East Gap to King Aldric's capital." data-pt="Onde sua jornada começa — do sítio cercado por serras do Vovô, passando pela Passagem Leste até a capital do Rei Aldric.">Where your journey begins — from Old-pa's mountain-ringed farm through the East Gap to King Aldric's capital.</p>
+    <div class="dossier-grid">
+      <div id="place-homestead" class="dossier-card royal searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-en="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Cabana do Sítio North Star"><img class="card-media" loading="lazy" src="assets/360/cottage_cover.png" data-cover="assets/360/cottage_cover.png" data-gif="assets/360/cottage.gif" alt="North Star Homestead Cottage 360-degree turntable" data-alt-en="North Star Homestead Cottage 360-degree turntable" data-alt-pt="Vista 360° da Cabana do Sítio North Star" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge" data-en="QUIET VALLEY · STARTING HOME" data-pt="VALE TRANQUILO · LAR INICIAL">QUIET VALLEY · STARTING HOME</span>
+            <h3 id="place-homestead-title" data-en="North Star Homestead" data-pt="Sítio North Star">North Star Homestead</h3>
+            <p data-en="Tucked inside a sheltered clearing behind a wolf-guarded gap, Old-pa&#x27;s farm is ringed by steep mountain ridges to the north, west, and east and closed by the valley river to the south. After Old-pa&#x27;s passing, broken carts, collapsed pens, a weathered Workbench, and the first page of his journal await your hands." data-pt="Escondido numa clareira protegida atrás de uma passagem de lobos, o sítio do Vovô é cercado por serras ao norte, oeste e leste e fechado pelo rio do vale ao sul. Após a partida do Vovô, carroças quebradas, cercados caídos, uma Bancada gasta e a primeira página de seu diário aguardam suas mãos.">Tucked inside a sheltered clearing behind a wolf-guarded gap, Old-pa&#x27;s farm is ringed by steep mountain ridges to the north, west, and east and closed by the valley river to the south. After Old-pa&#x27;s passing, broken carts, collapsed pens, a weathered Workbench, and the first page of his journal await your hands.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="East Road &amp; Stone Bridge lead 100m out to Willowbrook Hamlet. Later, you can open northern and western ridge passages and build a southern plank causeway across the river." data-pt="A Estrada Leste e a Ponte de Pedra levam a Salgueiral. Mais adiante, você pode abrir passagens nas serras norte e oeste e erguer uma passarela de tábuas sobre o rio ao sul.">East Road &amp; Stone Bridge lead 100m out to Willowbrook Hamlet. Later, you can open northern and western ridge passages and build a southern plank causeway across the river.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Your recruited companions (Mira, Borin, Sylva, and Bonds allies), road customers visiting your stall, and Old-pa&#x27;s memory." data-pt="Seus companheiros recrutados (Mira, Borin, Sylva e aliados), viajantes comprando na barraca e a memória do Vovô.">Your recruited companions (Mira, Borin, Sylva, and Bonds allies), road customers visiting your stall, and Old-pa&#x27;s memory.</span></p>
+      </div>
+      <div id="place-willowbrook" class="dossier-card royal searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-gold" role="img" aria-label="Willowbrook Hamlet overview capture (Capture pending · Wave 7 · Settlement Upgrade)" data-aria-en="Willowbrook Hamlet overview capture (Capture pending · Wave 7 · Settlement Upgrade)" data-aria-pt="Vista da Vila de Salgueiral (Captura pendente · Wave 7 · Settlement Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#f5c85c"><path d="M8 38h32M12 38V22l8-7 8 7v16M28 38V25l8-5v18M18 38v-7h4v7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Willowbrook Hamlet &amp; West-Gate Fence" data-pt="Vila de Salgueiral &amp; Cerca Oeste">Willowbrook Hamlet &amp; West-Gate Fence</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Settlement Upgrade" data-pt="Captura pendente · Wave 7 · Settlement Upgrade">Capture pending · Wave 7 · Settlement Upgrade</span></div></div>
+          <div>
+            <span class="badge" data-en="CROWNLANDS HAMLET · FIRST HUB" data-pt="VILA DA COROA · PRIMEIRO CENTRO">CROWNLANDS HAMLET · FIRST HUB</span>
+            <h3 id="place-willowbrook-title" data-en="Willowbrook Hamlet" data-pt="Vila de Salgueiral (Willowbrook)">Willowbrook Hamlet</h3>
+            <p data-en="A warm timber-and-cobble frontier village just beyond the east gap road. Right beside its west gate still stands the sturdy wooden fence Old-pa mended for free — everyone in Willowbrook remembers his honey and quiet kindness. Inside town, two rival traditions compete for Willowbrook&#x27;s future: the arcane Magic Guild and the practical Ironwrights." data-pt="Uma acolhedora vila fronteiriça logo após a estrada da passagem leste. Ao lado do portão oeste ainda está de pé a cerca que o Vovô consertou de graça — todos em Salgueiral lembram do seu mel e generosidade. Na praça, duas tradições disputam o apoio local: a Guilda Mágica e os Ferreiros (Ironwrights).">A warm timber-and-cobble frontier village just beyond the east gap road. Right beside its west gate still stands the sturdy wooden fence Old-pa mended for free — everyone in Willowbrook remembers his honey and quiet kindness. Inside town, two rival traditions compete for Willowbrook&#x27;s future: the arcane Magic Guild and the practical Ironwrights.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Connected west to North Star Homestead, north-east along the ridge trail to Pinecrest Outpost, and onward by royal road to Kingsmead." data-pt="Liga-se a oeste ao Sítio North Star, a nordeste pela trilha da serra ao Posto Pinheiral e adiante pela estrada real até Coroado.">Connected west to North Star Homestead, north-east along the ridge trail to Pinecrest Outpost, and onward by royal road to Kingsmead.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Watchman Bram (Armory), Kael (Smithy), Vesper (Clockwork Inventor), Nora (Merchant), Clara, Archmage Lyra &amp; Forgemaster Torin." data-pt="Vigia Bram (Armaria), Kael (Forja), Vesper (Inventora), Nora (Mercadora), Clara, Arquimaga Lyra &amp; Mestre-Ferreiro Torin.">Watchman Bram (Armory), Kael (Smithy), Vesper (Clockwork Inventor), Nora (Merchant), Clara, Archmage Lyra &amp; Forgemaster Torin.</span></p>
+      </div>
+      <div id="place-elder-druid-circle" class="dossier-card druid searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Elder Druid Circle 360-degree turntable" data-aria-en="Toggle animated GIF: Elder Druid Circle 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Círculo Druida Antigo"><img class="card-media" loading="lazy" src="assets/360/druid_circle_cover.png" data-cover="assets/360/druid_circle_cover.png" data-gif="assets/360/druid_circle.gif" alt="Elder Druid Circle 360-degree turntable" data-alt-en="Elder Druid Circle 360-degree turntable" data-alt-pt="Vista 360° do Círculo Druida Antigo" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge violet" data-en="RING 1 · PRIMORDIAL SANCTUARY" data-pt="ANEL 1 · SANTUÁRIO PRIMORDIAL">RING 1 · PRIMORDIAL SANCTUARY</span>
+            <h3 id="place-elder-druid-circle-title" data-en="Elder Druid Circle" data-pt="Círculo Druida Antigo">Elder Druid Circle</h3>
+            <p data-en="Standing in an untouched Ring-1 forest glade since before the old borders closed, these carved standing stones hum with moonlight and wild memory. Wanderers who earn the trust of the Circle learn to walk in beast shapes — swift wolf, iron-hide bear, and high-soaring hawk." data-pt="Erguido numa clareira intocada do Anel 1 desde antes do fechamento das antigas fronteiras, este círculo de menires pulsa com luar e memória selvagem. Viajantes dignos aprendem a assumir formas animais — lobo veloz, urso robusto e falcão planador.">Standing in an untouched Ring-1 forest glade since before the old borders closed, these carved standing stones hum with moonlight and wild memory. Wanderers who earn the trust of the Circle learn to walk in beast shapes — swift wolf, iron-hide bear, and high-soaring hawk.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Guaranteed Ring-1 Forest Sanctuary near the valley; registers an Auto-Signpost within 22m." data-pt="Santuário florestal garantido no Anel 1 próximo ao vale; ativa Placa de Viagem Rápida a 22m.">Guaranteed Ring-1 Forest Sanctuary near the valley; registers an Auto-Signpost within 22m.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Elder Sylvan, keeper of wild metamorphosis." data-pt="Ancião Sylvan, guardião da metamorfose selvagem.">Elder Sylvan, keeper of wild metamorphosis.</span></p>
+      </div>
+      <div id="place-pinecrest" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-emerald" role="img" aria-label="Pinecrest Outpost overview capture (Capture pending · Wave 7 · Outpost Upgrade)" data-aria-en="Pinecrest Outpost overview capture (Capture pending · Wave 7 · Outpost Upgrade)" data-aria-pt="Vista do Posto Pinheiral (Captura pendente · Wave 7 · Outpost Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#5ae696"><path d="M10 39V15h5v4h4v-4h10v4h4v-4h5v24H10zM20 39v-9a4 4 0 0 1 8 0v9" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Pinecrest Outpost &amp; Greyhollow Waystation" data-pt="Posto Pinheiral &amp; Estação Greyhollow">Pinecrest Outpost &amp; Greyhollow Waystation</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Outpost Upgrade" data-pt="Captura pendente · Wave 7 · Outpost Upgrade">Capture pending · Wave 7 · Outpost Upgrade</span></div></div>
+          <div>
+            <span class="badge" data-en="CROWNLANDS FRONTIER · WAYSTATION" data-pt="FRONTEIRA DA COROA · ENTREPOSTO">CROWNLANDS FRONTIER · WAYSTATION</span>
+            <h3 id="place-pinecrest-title" data-en="Pinecrest Outpost &amp; Greyhollow Waystation" data-pt="Posto Pinheiral &amp; Estação Greyhollow">Pinecrest Outpost &amp; Greyhollow Waystation</h3>
+            <p data-en="Built where pine-clad hills rise toward higher stone ridges, Pinecrest guards travelers and caravans heading toward Kingsmead. Just beyond its palisade sits the old Greyhollow waystation — and on the north-east ridge, an ominous patch of grey ash hints at why wild beasts have been fleeing toward the valley." data-pt="Construído onde colinas de pinheiros sobem rumo às serras, Pinheiral protege viajantes e caravanas a caminho de Coroado. Junto à paliçada fica a antiga estação Greyhollow — e na crista nordeste, uma mancha de cinzas revela por que as feras têm fugido para o vale.">Built where pine-clad hills rise toward higher stone ridges, Pinecrest guards travelers and caravans heading toward Kingsmead. Just beyond its palisade sits the old Greyhollow waystation — and on the north-east ridge, an ominous patch of grey ash hints at why wild beasts have been fleeing toward the valley.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Bridges Willowbrook Hamlet and Kingsmead; hosts the nearby Sword Dojo (Master Kenso) and a regional crypt." data-pt="Conecta Salgueiral a Coroado; abriga nas proximidades o Dojo da Espada (Mestre Kenso) e uma cripta regional.">Bridges Willowbrook Hamlet and Kingsmead; hosts the nearby Sword Dojo (Master Kenso) and a regional crypt.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Master Kenso (Sword Dojo), Rowan &amp; Brann, innkeepers, and midday caravan guards." data-pt="Mestre Kenso (Dojo da Espada), Rowan &amp; Brann, estalajadeiros e guardas das caravanas do meio-dia.">Master Kenso (Sword Dojo), Rowan &amp; Brann, innkeepers, and midday caravan guards.</span></p>
+      </div>
+      <div id="place-kingsmead" class="dossier-card royal searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-gold" role="img" aria-label="Kingsmead Capital overview capture (Capture pending · Wave 7 · Capital Upgrade)" data-aria-en="Kingsmead Capital overview capture (Capture pending · Wave 7 · Capital Upgrade)" data-aria-pt="Vista da Capital Coroado (Captura pendente · Wave 7 · Capital Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#f5c85c"><path d="M8 35h32l3-17-10 7-9-11-9 11-10-7 3 17zM10 39h28" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Kingsmead Royal Citadel" data-pt="Cidadela Real de Coroado (Kingsmead)">Kingsmead Royal Citadel</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Capital Upgrade" data-pt="Captura pendente · Wave 7 · Capital Upgrade">Capture pending · Wave 7 · Capital Upgrade</span></div></div>
+          <div>
+            <span class="badge" data-en="CROWNLANDS CAPITAL · ROYAL SEAT" data-pt="CAPITAL DA COROA · TRONO REAL">CROWNLANDS CAPITAL · ROYAL SEAT</span>
+            <h3 id="place-kingsmead-title" data-en="Kingsmead" data-pt="Coroado (Kingsmead)">Kingsmead</h3>
+            <p data-en="Walled heart of the Crownlands, where market banners flutter beside stone battlements and bustling inns stay lit all night. King Aldric still remembers the days before the old borders slammed shut — and his Royal Writ is the key that opens diplomatic gates into the wider macro-regions." data-pt="Coração murado das Terras da Coroa, onde estandartes tremulam junto às muralhas e estalagens ficam acesas a noite inteira. O Rei Aldric ainda recorda os tempos anteriores às antigas fronteiras — e seu Salvo-Conduto Real abre os portões diplomáticos para as macrorregiões exteriores.">Walled heart of the Crownlands, where market banners flutter beside stone battlements and bustling inns stay lit all night. King Aldric still remembers the days before the old borders slammed shut — and his Royal Writ is the key that opens diplomatic gates into the wider macro-regions.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Hub of the royal road network radiating ~1 km outward to Valenhold (east), Sunspire (south-west), and Frostwatch (north-west); near Mosskeep Crypt." data-pt="Centro da malha viária real que irradia ~1 km até Valenhold (leste), Soláris (sudoeste) e Geada-Forte (noroeste); próximo à Cripta Mosskeep.">Hub of the royal road network radiating ~1 km outward to Valenhold (east), Sunspire (south-west), and Frostwatch (north-west); near Mosskeep Crypt.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="King Aldric, Princess Elowen, royal quartermasters, quest-board heralds, and caravan masters." data-pt="Rei Aldric, Princesa Elowen, intendentes reais, arautos do mural de missões e mestres de caravana.">King Aldric, Princess Elowen, royal quartermasters, quest-board heralds, and caravan masters.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="world-outer-capitals" aria-labelledby="outer-capitals-heading">
+    <h2 id="outer-capitals-heading" data-en="The Three Outer Macro-Regions &amp; Frontier Outposts" data-pt="As Três Macrorregiões Exteriores &amp; Postos de Fronteira">The Three Outer Macro-Regions &amp; Frontier Outposts</h2>
+    <p class="subtitle" data-en="Nearly a kilometer beyond Kingsmead in three directions stand walled regional capitals, each preceded on the highway by a fortified outpost and a weapon-master's dojo." data-pt="A quase um quilômetro de Coroado em três direções erguem-se capitais muradas, cada uma precedida na estrada por um posto fortificado e um dojo de armas.">Nearly a kilometer beyond Kingsmead in three directions stand walled regional capitals, each preceded on the highway by a fortified outpost and a weapon-master's dojo.</p>
+    <div class="dossier-grid">
+      <div id="place-valenhold" class="dossier-card dwarven searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-amber" role="img" aria-label="Valenhold Capital overview capture (Capture pending · Wave 7 · Outer Capital Upgrade)" data-aria-en="Valenhold Capital overview capture (Capture pending · Wave 7 · Outer Capital Upgrade)" data-aria-pt="Vista da Capital Valenhold (Captura pendente · Wave 7 · Outer Capital Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#f5924c"><path d="M8 35h32l3-17-10 7-9-11-9 11-10-7 3 17zM10 39h28" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Valenhold (Eastern Arid Ridge Capital)" data-pt="Valenhold (Capital Leste das Serras)">Valenhold (Eastern Arid Ridge Capital)</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Outer Capital Upgrade" data-pt="Captura pendente · Wave 7 · Outer Capital Upgrade">Capture pending · Wave 7 · Outer Capital Upgrade</span></div></div>
+          <div>
+            <span class="badge amber" data-en="EASTERN MACRO-REGION · ARID RIDGE" data-pt="MACRORREGIÃO LESTE · SERRA ÁRIDA">EASTERN MACRO-REGION · ARID RIDGE</span>
+            <h3 id="place-valenhold-title" data-en="Valenhold &amp; Ironwatch Outpost" data-pt="Valenhold &amp; Posto Vigia-Férrea">Valenhold &amp; Ironwatch Outpost</h3>
+            <p data-en="Carved atop wind-scoured granite tablelands rich in iron and gold seams, Valenhold commands the eastern highland passes. Travelers approaching from the Crownlands pass Ironwatch Outpost and the cliffside Archery Range, while highland lakes below teem with Highland Char." data-pt="Erguida sobre platôs de granito varridos pelo vento e ricos em veios de ferro e ouro, Valenhold governa os passos do leste. Quem chega pela estrada passa pelo Posto Vigia-Férrea e pelo Campo de Arquearia, enquanto lagos serranos abrigam a Truta-da-Serra.">Carved atop wind-scoured granite tablelands rich in iron and gold seams, Valenhold commands the eastern highland passes. Travelers approaching from the Crownlands pass Ironwatch Outpost and the cliffside Archery Range, while highland lakes below teem with Highland Char.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Eastern royal road via Ironwatch Outpost (Archery Range · Master Lyra); its domain holds regional enclave gates and a highland crypt." data-pt="Estrada real leste via Posto Vigia-Férrea (Campo de Arquearia · Mestra Lyra); seu domínio guarda portais de enclave e cripta regional.">Eastern royal road via Ironwatch Outpost (Archery Range · Master Lyra); its domain holds regional enclave gates and a highland crypt.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Ruling Lord of Valenhold, Valenhold Quartermaster, Master Lyra (Archery Range), and ridge caravans." data-pt="Lorde Governante de Valenhold, Intendente de Valenhold, Mestra Lyra (Arquearia) e caravanas da serra.">Ruling Lord of Valenhold, Valenhold Quartermaster, Master Lyra (Archery Range), and ridge caravans.</span></p>
+      </div>
+      <div id="place-sunspire" class="dossier-card gnomish searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-cyan" role="img" aria-label="Sunspire Capital overview capture (Capture pending · Wave 7 · Outer Capital Upgrade)" data-aria-en="Sunspire Capital overview capture (Capture pending · Wave 7 · Outer Capital Upgrade)" data-aria-pt="Vista da Capital Soláris (Captura pendente · Wave 7 · Outer Capital Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#67d4f5"><path d="M8 35h32l3-17-10 7-9-11-9 11-10-7 3 17zM10 39h28" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Sunspire (South-West River Meadow Capital)" data-pt="Soláris / Sunspire (Capital Sudoeste)">Sunspire (South-West River Meadow Capital)</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Outer Capital Upgrade" data-pt="Captura pendente · Wave 7 · Outer Capital Upgrade">Capture pending · Wave 7 · Outer Capital Upgrade</span></div></div>
+          <div>
+            <span class="badge cyan" data-en="SOUTH-WEST MACRO-REGION · RIVER MEADOW" data-pt="MACRORREGIÃO SUDOESTE · PRADO FLUVIAL">SOUTH-WEST MACRO-REGION · RIVER MEADOW</span>
+            <h3 id="place-sunspire-title" data-en="Sunspire &amp; Sunwatch Outpost" data-pt="Soláris (Sunspire) &amp; Posto Vigia-Solar">Sunspire &amp; Sunwatch Outpost</h3>
+            <p data-en="Set amid golden river-meadows fragrant with Sunleaf herbs, orchard apples, and golden pears, Sunspire thrives on agriculture, waterwheels, and brisk bazaar trade. Its approaches are watched by Sunwatch Outpost and the plum-bannered Staff Sanctum, while Sun Koi flash beneath its stone bridges." data-pt="Cercada por prados dourados repletos de ervas folha-solar, maçãs e peras douradas, Soláris prospera com moinhos e comércio vibrante. Seus acessos são guardados pelo Posto Vigia-Solar e pelo Santuário do Cajado, enquanto Carpas-Solares brilham sob suas pontes.">Set amid golden river-meadows fragrant with Sunleaf herbs, orchard apples, and golden pears, Sunspire thrives on agriculture, waterwheels, and brisk bazaar trade. Its approaches are watched by Sunwatch Outpost and the plum-bannered Staff Sanctum, while Sun Koi flash beneath its stone bridges.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="South-western road via Sunwatch Outpost (Staff Sanctum · Master Veyra); domain includes enclave gates and a meadow crypt." data-pt="Estrada sudoeste via Posto Vigia-Solar (Santuário do Cajado · Mestra Veyra); domínio inclui portais de enclave e cripta.">South-western road via Sunwatch Outpost (Staff Sanctum · Master Veyra); domain includes enclave gates and a meadow crypt.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Ruling Lord of Sunspire, Sunspire Merchant, Master Veyra (Staff Sanctum), and river traders." data-pt="Lorde Governante de Soláris, Mercador de Soláris, Mestra Veyra (Santuário do Cajado) e comerciantes fluviais.">Ruling Lord of Sunspire, Sunspire Merchant, Master Veyra (Staff Sanctum), and river traders.</span></p>
+      </div>
+      <div id="place-frostwatch" class="dossier-card elven searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-emerald" role="img" aria-label="Frostwatch Capital overview capture (Capture pending · Wave 7 · Outer Capital Upgrade)" data-aria-en="Frostwatch Capital overview capture (Capture pending · Wave 7 · Outer Capital Upgrade)" data-aria-pt="Vista da Capital Geada-Forte (Captura pendente · Wave 7 · Outer Capital Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#5ae696"><path d="M8 35h32l3-17-10 7-9-11-9 11-10-7 3 17zM10 39h28" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Frostwatch (North-West Deep Forest Capital)" data-pt="Geada-Forte / Frostwatch (Capital Noroeste)">Frostwatch (North-West Deep Forest Capital)</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Outer Capital Upgrade" data-pt="Captura pendente · Wave 7 · Outer Capital Upgrade">Capture pending · Wave 7 · Outer Capital Upgrade</span></div></div>
+          <div>
+            <span class="badge green" data-en="NORTH-WEST MACRO-REGION · DEEP FOREST" data-pt="MACRORREGIÃO NOROESTE · FLORESTA PROFUNDA">NORTH-WEST MACRO-REGION · DEEP FOREST</span>
+            <h3 id="place-frostwatch-title" data-en="Frostwatch &amp; Frostgate Outpost" data-pt="Geada-Forte (Frostwatch) &amp; Portão-Gélido">Frostwatch &amp; Frostgate Outpost</h3>
+            <p data-en="Lantern-lit timber ramparts stand against crisp northern winds beneath towering old-growth pines. Frostwatch outfitters trade heavy furs and seasoned timber, Frost Salmon run in its cold rivers, and the thunderous blows of Hammer Hall echo beside Frostgate Outpost." data-pt="Muralhas iluminadas por lanternas resistem aos ventos frios sob pinheiros ancestrais. Os armadores de Geada-Forte negociam peles espessas e madeira curada, Salmões-da-Geada nadam em seus rios frios e os golpes do Salão do Martelo ecoam junto ao Portão-Gélido.">Lantern-lit timber ramparts stand against crisp northern winds beneath towering old-growth pines. Frostwatch outfitters trade heavy furs and seasoned timber, Frost Salmon run in its cold rivers, and the thunderous blows of Hammer Hall echo beside Frostgate Outpost.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="North-western road via Frostgate Outpost (Hammer Hall · Master Torin); domain includes enclave gates and a deep-wood crypt." data-pt="Estrada noroeste via Posto Portão-Gélido (Salão do Martelo · Mestre Torin); domínio inclui portais de enclave e cripta florestal.">North-western road via Frostgate Outpost (Hammer Hall · Master Torin); domain includes enclave gates and a deep-wood crypt.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Ruling Lord of Frostwatch, Frostwatch Outfitter, Master Torin (Hammer Hall), and northern rangers." data-pt="Lorde Governante de Geada-Forte, Armador de Geada-Forte, Mestre Torin (Salão do Martelo) e patrulheiros do norte.">Ruling Lord of Frostwatch, Frostwatch Outfitter, Master Torin (Hammer Hall), and northern rangers.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="world-hidden-realms" aria-labelledby="hidden-civilizations">
+    <h2 id="hidden-civilizations" data-en="Behind the Old Borders — Hidden Realms &amp; Far Frontier" data-pt="Além das Antigas Fronteiras — Reinos Ocultos &amp; Fronteira Distante">Behind the Old Borders — Hidden Realms &amp; Far Frontier</h2>
+    <p class="subtitle" data-en="Generations ago, fear drove Elves, Dwarves, and Gnomes to seal their sanctuary doors. Each outer capital's domain still hides portals into their realms." data-pt="Há gerações, o medo levou Elfos, Anões e Gnomos a selarem seus santuários. O domínio de cada capital exterior ainda esconde portais para esses reinos.">Generations ago, fear drove Elves, Dwarves, and Gnomes to seal their sanctuary doors. Each outer capital's domain still hides portals into their realms.</p>
+    <div class="dossier-grid">
+      <div id="place-silverleaf" class="dossier-card elven searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-emerald" role="img" aria-label="Silverleaf Glade sanctuary capture (Capture pending · Wave 7 · Hidden Realm Upgrade)" data-aria-en="Silverleaf Glade sanctuary capture (Capture pending · Wave 7 · Hidden Realm Upgrade)" data-aria-pt="Vista do Bosque Prateado (Captura pendente · Wave 7 · Hidden Realm Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#5ae696"><path d="M11 39V23a13 13 0 0 1 26 0v16M17 39V24a7 7 0 0 1 14 0v15M7 39h34" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Silverleaf Glade Living Tree Arch" data-pt="Arco Vivo do Bosque Prateado">Silverleaf Glade Living Tree Arch</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Hidden Realm Upgrade" data-pt="Captura pendente · Wave 7 · Hidden Realm Upgrade">Capture pending · Wave 7 · Hidden Realm Upgrade</span></div></div>
+          <div>
+            <span class="badge green" data-en="HIDDEN REALM · UNBROKEN CANOPY" data-pt="REINO OCULTO · COPA FECHADA">HIDDEN REALM · UNBROKEN CANOPY</span>
+            <h3 id="place-silverleaf-title" data-en="Silverleaf Glade (Elves)" data-pt="Bosque Prateado · Silverleaf Glade (Elfos)">Silverleaf Glade (Elves)</h3>
+            <p data-en="Hidden behind a twisted emerald-gold Living Tree Arch inside dense four-sided forest, Silverleaf Glade closed its borders out of grief generations ago. Beneath starlit boughs, ward-weavers guard ancient forest craft while younger wardens debate whether isolation can truly hold back the creeping ash." data-pt="Oculto atrás de um Arco Vivo de Árvore Esmeralda no coração da mata fechada, o Bosque Prateado trancou suas fronteiras há gerações. Sob copas estreladas, tecelões guardam encantos antigos enquanto jovens guardiões questionam se o isolamento pode deter as cinzas.">Hidden behind a twisted emerald-gold Living Tree Arch inside dense four-sided forest, Silverleaf Glade closed its borders out of grief generations ago. Beneath starlit boughs, ward-weavers guard ancient forest craft while younger wardens debate whether isolation can truly hold back the creeping ash.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Reached via Living Tree Arch portals in deep forest and outer capital domains." data-pt="Acessado por Portais de Árvore Viva na floresta densa e nos domínios das capitais.">Reached via Living Tree Arch portals in deep forest and outer capital domains.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Warden Ithriel, Elven Wayfinder, Sylvan Enchanter, and Sylva&#x27;s kin." data-pt="Guardiã Ithriel, Guia Élfico, Encantador Silvano e o povo de Sylva.">Warden Ithriel, Elven Wayfinder, Sylvan Enchanter, and Sylva&#x27;s kin.</span></p>
+      </div>
+      <div id="place-ironpeak" class="dossier-card dwarven searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-amber" role="img" aria-label="Ironpeak Hold sanctuary capture (Capture pending · Wave 7 · Hidden Realm Upgrade)" data-aria-en="Ironpeak Hold sanctuary capture (Capture pending · Wave 7 · Hidden Realm Upgrade)" data-aria-pt="Vista de Pico-de-Ferro (Captura pendente · Wave 7 · Hidden Realm Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#f5924c"><path d="M10 28h28l-3 10H13l-3-10zM18 28v-8h12v8M15 15h18" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Ironpeak Hold Runed Mountain Gate" data-pt="Portão Rúnico de Pico-de-Ferro">Ironpeak Hold Runed Mountain Gate</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Hidden Realm Upgrade" data-pt="Captura pendente · Wave 7 · Hidden Realm Upgrade">Capture pending · Wave 7 · Hidden Realm Upgrade</span></div></div>
+          <div>
+            <span class="badge amber" data-en="HIDDEN REALM · RUNED GRANITE PEAKS" data-pt="REINO OCULTO · PICOS RÚNICOS">HIDDEN REALM · RUNED GRANITE PEAKS</span>
+            <h3 id="place-ironpeak-title" data-en="Ironpeak Hold (Dwarves)" data-pt="Pico-de-Ferro · Ironpeak Hold (Anões)">Ironpeak Hold (Dwarves)</h3>
+            <p data-en="Beyond twin lava braziers and a Runed Granite Gate inside ore-veined peaks lies the great subterranean forge-city where Master Hjalm once hammered relics for the North Star company. Only Ironpeak&#x27;s Runesmiths still preserve the secrets to temper Masterwork Lv.4–5 weapons and Lv.3 armors." data-pt="Além de braseiros gêmeos e de um Portão Rúnico de Granito nas montanhas de minério fica a cidade-forja subterrânea onde Mestre Hjalm forjou relíquias para a Companhia North Star. Apenas os Forjadores Rúnicos de Pico-de-Ferro dominam armas Nv.4–5 e armaduras Nv.3.">Beyond twin lava braziers and a Runed Granite Gate inside ore-veined peaks lies the great subterranean forge-city where Master Hjalm once hammered relics for the North Star company. Only Ironpeak&#x27;s Runesmiths still preserve the secrets to temper Masterwork Lv.4–5 weapons and Lv.3 armors.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Reached via Runed Granite Gates in arid ore ridges and outer capital domains." data-pt="Acessado por Portões Rúnicos de Granito em serras de minério e nos domínios das capitais.">Reached via Runed Granite Gates in arid ore ridges and outer capital domains.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Dwarven Runesmith, Brokk, and apprentices of Master Hjalm&#x27;s lineage." data-pt="Forjador Rúnico Anão, Brokk e aprendizes da linhagem de Mestre Hjalm.">Dwarven Runesmith, Brokk, and apprentices of Master Hjalm&#x27;s lineage.</span></p>
+      </div>
+      <div id="place-gearwhistle" class="dossier-card gnomish searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-cyan" role="img" aria-label="Gearwhistle Hollow sanctuary capture (Capture pending · Wave 7 · Hidden Realm Upgrade)" data-aria-en="Gearwhistle Hollow sanctuary capture (Capture pending · Wave 7 · Hidden Realm Upgrade)" data-aria-pt="Vista da Toca Engrenapito (Captura pendente · Wave 7 · Hidden Realm Upgrade)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#67d4f5"><circle cx="24" cy="24" r="7" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M24 9v4M24 35v4M9 24h4M35 24h4M13.5 13.5l2.8 2.8M31.7 31.7l2.8 2.8M34.5 13.5l-2.8 2.8M16.3 31.7l-2.8 2.8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="placeholder-title" data-en="Gearwhistle Hollow Waterwheel Burrow" data-pt="Toca com Roda d&#x27;Água de Engrenapito">Gearwhistle Hollow Waterwheel Burrow</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 7 · Hidden Realm Upgrade" data-pt="Captura pendente · Wave 7 · Hidden Realm Upgrade">Capture pending · Wave 7 · Hidden Realm Upgrade</span></div></div>
+          <div>
+            <span class="badge cyan" data-en="HIDDEN REALM · WATERWHEEL BURROW" data-pt="REINO OCULTO · TOCA MECÂNICA">HIDDEN REALM · WATERWHEEL BURROW</span>
+            <h3 id="place-gearwhistle-title" data-en="Gearwhistle Hollow (Gnomes)" data-pt="Toca Engrenapito · Gearwhistle Hollow (Gnomos)">Gearwhistle Hollow (Gnomes)</h3>
+            <p data-en="Tucked beside a rushing meadow river where herbs and golden pears grow wild, a mossy waterwheel door opens into brass-lit workshops humming with gears, lenses, and alchemical stills. Though half of their old beacon lens-craft was lost when borders closed, their clockwork gadgets remain unmatched." data-pt="Junto a um rio de prado onde crescem ervas e peras douradas, uma porta com roda d&#x27;água abre oficinas iluminadas por latão, engrenagens, lentes e alambiques. Mesmo após o fechamento das fronteiras, suas engenhocas continuam inigualáveis.">Tucked beside a rushing meadow river where herbs and golden pears grow wild, a mossy waterwheel door opens into brass-lit workshops humming with gears, lenses, and alchemical stills. Though half of their old beacon lens-craft was lost when borders closed, their clockwork gadgets remain unmatched.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Reached via Mossy Waterwheel Burrows in river meadows and outer capital domains." data-pt="Acessado por Tocas com Roda d&#x27;Água em prados fluviais e nos domínios das capitais.">Reached via Mossy Waterwheel Burrows in river meadows and outer capital domains.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Fennick Cogsworth, Pip, Chief Tinker, and the Gadget Peddler." data-pt="Fennick Cogsworth, Pip, Mestre Engenhoqueiro e o Mercador de Engenhocas.">Fennick Cogsworth, Pip, Chief Tinker, and the Gadget Peddler.</span></p>
+      </div>
+      <div id="place-last-hope" class="dossier-card druid searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Last Hope Frontier Palisade 360-degree turntable" data-aria-en="Toggle animated GIF: Last Hope Frontier Palisade 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Paliçada de Última Esperança"><img class="card-media" loading="lazy" src="assets/360/outpost_palisade_cover.png" data-cover="assets/360/outpost_palisade_cover.png" data-gif="assets/360/outpost_palisade.gif" alt="Last Hope Frontier Palisade 360-degree turntable" data-alt-en="Last Hope Frontier Palisade 360-degree turntable" data-alt-pt="Vista 360° da Paliçada de Última Esperança" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge violet" data-en="FAR FRONTIER · ASHLANDS BORDER" data-pt="FRONTEIRA DISTANTE · BORDA DAS CINZAS">FAR FRONTIER · ASHLANDS BORDER</span>
+            <h3 id="place-last-hope-title" data-en="Last Hope Outpost" data-pt="Posto Última Esperança (Last Hope)">Last Hope Outpost</h3>
+            <p data-en="A stark timber-and-stone palisade standing watch where green grass gives way to grey volcanic dust, broken wooden bridges, and obsidian stone arches. No birds or meadow critters sing beyond its torches — only stone bridges endure over magma channels." data-pt="Uma paliçada austera de madeira e pedra erguida onde a relva verde cede lugar à poeira cinzenta, pontes destruídas e arcos de pedra sobre canais de magma. Nenhuma ave canta além de suas tochas — é a última vigília antes das Terras Cinzentas.">A stark timber-and-stone palisade standing watch where green grass gives way to grey volcanic dust, broken wooden bridges, and obsidian stone arches. No birds or meadow critters sing beyond its torches — only stone bridges endure over magma channels.</p>
+          </div>
+        </div>
+        <p class="dossier-meta"><strong data-en="Roads &amp; Connections:" data-pt="Estradas &amp; Conexões:">Roads &amp; Connections:</strong> <span data-en="Joined to the world road network by its own dedicated frontier spur at the edge of the Ashlands." data-pt="Conectado à malha de estradas por um ramal exclusivo na borda das Terras Cinzentas.">Joined to the world road network by its own dedicated frontier spur at the edge of the Ashlands.</span></p>
+        <p class="dossier-meta"><strong data-en="Notable People:" data-pt="Pessoas Notáveis:">Notable People:</strong> <span data-en="Frontier sentries and allies who answer your call." data-pt="Sentinelas da fronteira e aliados que atendem ao seu chamado.">Frontier sentries and allies who answer your call.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="world-biomes-flora" aria-labelledby="biomes-flora-heading">
+    <div class="section-toolbar">
+      <h2 id="biomes-flora-heading" data-en="Biomes, Bridges, Flora &amp; Living Waters (360° Samples)" data-pt="Biomas, Pontes, Flora &amp; Águas Vivas (Amostras 360°)">Biomes, Bridges, Flora &amp; Living Waters (360° Samples)</h2>
+      <button id="btnToggleAllGifs" type="button" class="pill-btn" aria-pressed="false" data-en="Play all GIFs" data-pt="Reproduzir todos os GIFs">Play all GIFs</button>
+    </div>
+    <p class="subtitle" data-en="Rivers, forests, and towns bustle with frogs, birds, insects, and rat-hunting town cats (while the volcanic Ashlands fall eerily silent). Wild animals forage, flee predators, and guard territory; nightfall brings Dire Wolves and glowing Moonshards." data-pt="Rios, florestas e vilas fervilham com sapos, aves, insetos e gatos caçadores (enquanto as Terras Cinzentas permanecem silenciosas). Animais selvagens forrageiam e defendem território; o luar traz Lobos Atrozes e Estilhaços Lunares.">Rivers, forests, and towns bustle with frogs, birds, insects, and rat-hunting town cats (while the volcanic Ashlands fall eerily silent). Wild animals forage, flee predators, and guard territory; nightfall brings Dire Wolves and glowing Moonshards.</p>
+    <div class="grid anim-grid">
+      <div id="gallery-stone-bridge" class="card searchable">
+        <button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Stone Bridge 360-degree turntable" data-aria-en="Toggle animated GIF: Stone Bridge 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Ponte de Pedra"><img class="gallery-media" loading="lazy" src="assets/360/stone_bridge_cover.png" data-cover="assets/360/stone_bridge_cover.png" data-gif="assets/360/stone_bridge.gif" alt="Stone Bridge 360-degree turntable" data-alt-en="Stone Bridge 360-degree turntable" data-alt-pt="Vista 360° da Ponte de Pedra" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button>
+        <h3 id="gallery-stone-bridge-title" data-en="Stone Arch Bridges" data-pt="Pontes de Pedra em Arco">Stone Arch Bridges</h3>
+        <p data-en="Arched stone masonry spans major rivers, kingdom highways, and volcanic Ashlands crossings where timber would burn." data-pt="Arcos de cantaria cruzam grandes rios, estradas reais e canais das Terras Cinzentas onde a madeira não resistiria.">Arched stone masonry spans major rivers, kingdom highways, and volcanic Ashlands crossings where timber would burn.</p>
+      </div>
+      <div id="gallery-lake-spring" class="card searchable">
+        <button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Lake and Spring 360-degree turntable" data-aria-en="Toggle animated GIF: Lake and Spring 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° de Lago e Nascente"><img class="gallery-media" loading="lazy" src="assets/360/lake_spring_cover.png" data-cover="assets/360/lake_spring_cover.png" data-gif="assets/360/lake_spring.gif" alt="Lake and Spring 360-degree turntable" data-alt-en="Lake and Spring 360-degree turntable" data-alt-pt="Vista 360° de Lago e Nascente" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button>
+        <h3 id="gallery-lake-spring-title" data-en="Lakes &amp; Highland Springs" data-pt="Lagos &amp; Nascentes">Lakes &amp; Highland Springs</h3>
+        <p data-en="Deep still waters home to Silver Carp by day and elusive Moon Eels beneath the stars." data-pt="Águas profundas onde nadam Carpas Prateadas de dia e raras Enguias Lunares sob as estrelas.">Deep still waters home to Silver Carp by day and elusive Moon Eels beneath the stars.</p>
+      </div>
+      <div id="gallery-oak-broad" class="card searchable">
+        <button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Broadleaf Oak 360-degree turntable" data-aria-en="Toggle animated GIF: Broadleaf Oak 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Carvalho de Copa Larga"><img class="gallery-media" loading="lazy" src="assets/360/oak_broad_cover.png" data-cover="assets/360/oak_broad_cover.png" data-gif="assets/360/oak_broad.gif" alt="Broadleaf Oak 360-degree turntable" data-alt-en="Broadleaf Oak 360-degree turntable" data-alt-pt="Vista 360° do Carvalho de Copa Larga" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button>
+        <h3 id="gallery-oak-broad-title" data-en="Broadleaf Oaks" data-pt="Carvalhos de Copa Larga">Broadleaf Oaks</h3>
+        <p data-en="Sunlit meadow and forest giants yielding timber and orchard fruit when chopped with a Sylvan Axe." data-pt="Árvores frondosas dos prados e bosques que rendem madeira firme e frutas extras com o Machado Silvano.">Sunlit meadow and forest giants yielding timber and orchard fruit when chopped with a Sylvan Axe.</p>
+      </div>
+      <div id="gallery-pine-old-broad" class="card searchable">
+        <button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Old Broad Pine 360-degree turntable" data-aria-en="Toggle animated GIF: Old Broad Pine 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Pinheiro Antigo Largo"><img class="gallery-media" loading="lazy" src="assets/360/pine_old_broad_cover.png" data-cover="assets/360/pine_old_broad_cover.png" data-gif="assets/360/pine_old_broad.gif" alt="Old Broad Pine 360-degree turntable" data-alt-en="Old Broad Pine 360-degree turntable" data-alt-pt="Vista 360° do Pinheiro Antigo Largo" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button>
+        <h3 id="gallery-pine-old-broad-title" data-en="Old Broad Pines" data-pt="Pinheiros Antigos">Old Broad Pines</h3>
+        <p data-en="Evergreen sentinels lining the Quiet Valley ridges, Pinecrest trails, and snowy Frostwatch woods." data-pt="Pinheiros perenes que cobrem as encostas do Vale Tranquilo, trilhas de Pinheiral e matas de Geada-Forte.">Evergreen sentinels lining the Quiet Valley ridges, Pinecrest trails, and snowy Frostwatch woods.</p>
+      </div>
+      <div id="gallery-birch-forked" class="card searchable">
+        <button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Forked Birch 360-degree turntable" data-aria-en="Toggle animated GIF: Forked Birch 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Bétula Bifurcada"><img class="gallery-media" loading="lazy" src="assets/360/birch_forked_cover.png" data-cover="assets/360/birch_forked_cover.png" data-gif="assets/360/birch_forked.gif" alt="Forked Birch 360-degree turntable" data-alt-en="Forked Birch 360-degree turntable" data-alt-pt="Vista 360° da Bétula Bifurcada" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button>
+        <h3 id="gallery-birch-forked-title" data-en="Forked River Birches" data-pt="Bétulas Bifurcadas">Forked River Birches</h3>
+        <p data-en="Pale-barked twin trunks thriving beside riverbanks, springs, and Silverleaf glades." data-pt="Troncos claros bifurcados que crescem junto às margens de rios, nascentes e clareiras élficas.">Pale-barked twin trunks thriving beside riverbanks, springs, and Silverleaf glades.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span data-en="North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))" data-pt="North Star — Guia Ilustrado do Mundo &amp; Companheiro de Campo · Sincronizado com north-star-game (beta v0.9.0 (etapa 657))">North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))</span>
+</footer>
+
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/codex.js"></script>
+</body>
+</html>

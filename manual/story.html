@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>North Star — Story &amp; People</title>
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="story">
+<a class="skip-link" href="#main-content" data-en="Skip to main content" data-pt="Pular para o conteúdo principal">Skip to main content</a>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <a class="brand-link" href="index.html">
+        <h1 data-en="NORTH STAR — Illustrated World Guide" data-pt="NORTH STAR — Guia Ilustrado do Mundo">NORTH STAR — Illustrated World Guide</h1>
+      </a>
+      <p data-en="Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure" data-pt="Reconstrua o sítio do Vovô no vale, reconecte reinos isolados e domine a aventura tática em esquadrão">Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure</p>
+    </div>
+    <div class="controls">
+      <input id="searchBox" type="search" aria-label="Search world guide" placeholder="Search places, people, weapons, creatures..." />
+      <button id="btnSpoilers" type="button" class="spoiler-btn" aria-pressed="false" data-en="Spoilers: Hidden" data-pt="Spoilers: Ocultos">Spoilers: Hidden</button>
+      <button id="btnEn" type="button" class="lang-btn active" aria-pressed="true">English</button>
+      <button id="btnPt" type="button" class="lang-btn" aria-pressed="false">Português (BR)</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="World guide sections">
+  <a class="tab-link" data-section="hub" href="index.html"><span data-en="Overview" data-pt="Visão Geral">Overview</span></a>
+  <a class="tab-link" data-section="world" href="world.html"><span data-en="World &amp; Places" data-pt="Mundo &amp; Lugares">World &amp; Places</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link active" data-section="story" href="story.html" aria-current="page"><span data-en="Story &amp; People" data-pt="História &amp; Pessoas">Story &amp; People</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="economy" href="economy.html"><span data-en="Homestead &amp; Trade" data-pt="Sítio &amp; Comércio">Homestead &amp; Trade</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="combat" href="combat.html"><span data-en="Combat, Gear &amp; Training" data-pt="Combate, Equip. &amp; Treino">Combat, Gear &amp; Training</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="bestiary" href="bestiary.html"><span data-en="Creatures &amp; Factions" data-pt="Criaturas &amp; Facções">Creatures &amp; Factions</span><span class="tab-hit-badge" hidden>0</span></a>
+</nav>
+
+<main id="main-content">
+  <section id="cross-search-panel" class="cross-search-panel" hidden aria-live="polite">
+    <div class="cross-search-header">
+      <strong id="cross-search-title" data-en="Matches across the World Guide" data-pt="Resultados no Guia do Mundo">Matches across the World Guide</strong>
+      <button id="btnClearSearch" type="button" class="pill-btn" data-en="Clear search" data-pt="Limpar busca">Clear search</button>
+    </div>
+    <div id="cross-search-results" class="cross-search-results"></div>
+  </section>
+
+  <section id="story-lore" aria-labelledby="world-history">
+    <h2 id="world-history" data-en="Background History — Old-pa &amp; the Legend of the North Star" data-pt="História de Fundo — O Vovô &amp; a Lenda da North Star">Background History — Old-pa &amp; the Legend of the North Star</h2>
+    <div class="dossier-grid">
+      <div class="dossier-card royal searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-en="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Cabana do Sítio North Star"><img class="card-media" loading="lazy" src="assets/360/cottage_cover.png" data-cover="assets/360/cottage_cover.png" data-gif="assets/360/cottage.gif" alt="North Star Homestead Cottage 360-degree turntable" data-alt-en="North Star Homestead Cottage 360-degree turntable" data-alt-pt="Vista 360° da Cabana do Sítio North Star" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge" data-en="QUIET VALLEY LEGACY" data-pt="LEGADO DO VALE TRANQUILO">QUIET VALLEY LEGACY</span>
+            <h3 id="old-pa-legacy" data-en="The Fence-Mender's Grandson" data-pt="O Neto de Quem Consertava Cercas">The Fence-Mender's Grandson</h3>
+            <p data-en="To the villagers of Willowbrook, Old-pa was simply a kind farmer from the western clearing who mended fences for free and sold sweet valley honey. When he passes away, you begin alone behind the wolf gap with a short, practical habit you learned from him: whenever someone faces a problem, your first thought is “I can make that.”" data-pt="Para os moradores de Salgueiral, o Vovô era apenas um fazendeiro bondoso da clareira oeste que consertava cercas de graça e vendia mel. Quando ele parte, você começa sozinho atrás da passagem dos lobos com um hábito prático herdado dele: diante de qualquer problema, seu pensamento é “Eu consigo construir isso.”">To the villagers of Willowbrook, Old-pa was simply a kind farmer from the western clearing who mended fences for free and sold sweet valley honey. When he passes away, you begin alone behind the wolf gap with a short, practical habit you learned from him: whenever someone faces a problem, your first thought is “I can make that.”</p>
+          </div>
+        </div>
+      </div>
+      <div class="dossier-card gnomish searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Stone Bridge 360-degree turntable" data-aria-en="Toggle animated GIF: Stone Bridge 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Ponte de Pedra"><img class="card-media" loading="lazy" src="assets/360/stone_bridge_cover.png" data-cover="assets/360/stone_bridge_cover.png" data-gif="assets/360/stone_bridge.gif" alt="Stone Bridge 360-degree turntable" data-alt-en="Stone Bridge 360-degree turntable" data-alt-pt="Vista 360° da Ponte de Pedra" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge cyan" data-en="THE OLD BORDERS" data-pt="AS ANTIGAS FRONTEIRAS">THE OLD BORDERS</span>
+            <h3 id="north-star-company" data-en="Five Friends &amp; the Unlit Beacon" data-pt="Cinco Amigos &amp; o Farol Apagado">Five Friends &amp; the Unlit Beacon</h3>
+            <p data-en="Scattered journal pages reveal a deeper past. Generations ago, when grey ash first crept across the land, five friends — a human builder, an elven warden, a dwarven runesmith, a gnomish lens-tinker, and a renowned knight — formed the North Star company and built a Hearth-beacon so the peoples could signal one another. After a bitter rift, fear closed every border and the beacon went dark." data-pt="Páginas espalhadas do diário revelam um passado maior. Há gerações, quando as cinzas avançaram pela primeira vez, cinco amigos — um construtor humano, uma guardiã élfica, um forjador anão, um engenhoqueiro gnomo e um célebre cavaleiro — formaram a Companhia North Star e ergueram um Farol-Lareira. Após uma ruptura, o medo fechou as fronteiras e o farol se apagou.">Scattered journal pages reveal a deeper past. Generations ago, when grey ash first crept across the land, five friends — a human builder, an elven warden, a dwarven runesmith, a gnomish lens-tinker, and a renowned knight — formed the North Star company and built a Hearth-beacon so the peoples could signal one another. After a bitter rift, fear closed every border and the beacon went dark.</p>
+          </div>
+        </div>
+      </div>
+      <div class="dossier-card elven searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Wolf enemy 3-phase attack animation" data-aria-en="Toggle animated GIF: Wolf enemy 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases do Lobo"><img class="card-media" loading="lazy" src="assets/anims/enemy_wolf_cover.png" data-cover="assets/anims/enemy_wolf_cover.png" data-gif="assets/anims/enemy_wolf.gif" alt="Wolf enemy 3-phase attack animation" data-alt-en="Wolf enemy 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases do Lobo" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge green" data-en="EAST ROAD ENCOUNTER" data-pt="ENCONTRO NA ESTRADA LESTE">EAST ROAD ENCOUNTER</span>
+            <h3 id="east-road-wolves" data-en="Why Beasts Flee Toward the Valley" data-pt="Por Que as Feras Fogem para o Vale">Why Beasts Flee Toward the Valley</h3>
+            <p data-en="The wolves cornering Mira on the East Road and testing your valley-mouth fences are not random monsters — creeping ash beyond the highland ridges is driving wild packs out of their old hunting grounds." data-pt="Os lobos que cercam Mira na Estrada Leste e pressionam a entrada do vale não agem por acaso — o avanço das cinzas além das serras está expulsando matilhas inteiras de seus territórios.">The wolves cornering Mira on the East Road and testing your valley-mouth fences are not random monsters — creeping ash beyond the highland ridges is driving wild packs out of their old hunting grounds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people-directory" aria-labelledby="companions-heading">
+    <h2 id="companions-heading" data-en="People of the Valley, Companions &amp; Royal Courts" data-pt="Pessoas do Vale, Companheiros &amp; Cortes Reais">People of the Valley, Companions &amp; Royal Courts</h2>
+    <p class="subtitle" data-en="Helping people is never paid in gold alone — every friend you aid is recorded in your Bonds Ledger and stands beside you when the valley is tested." data-pt="Ajudar as pessoas nunca se resume a ouro — cada aliado ajudado entra no seu Livro de Laços e retorna quando o vale mais precisa.">Helping people is never paid in gold alone — every friend you aid is recorded in your Bonds Ledger and stands beside you when the valley is tested.</p>
+    <div class="dossier-grid">
+      <div id="person-mira" class="dossier-card elven searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-emerald" role="img" aria-label="Mira Ranger 3D character portrait (Capture pending · Wave 2 · npc.mira_ranger)" data-aria-en="Mira Ranger 3D character portrait (Capture pending · Wave 2 · npc.mira_ranger)" data-aria-pt="Retrato 3D da patrulheira Mira (Captura pendente · Wave 2 · npc.mira_ranger)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#5ae696"><path d="M24 8l13 5v11c0 8.5-5.6 13.8-13 16-7.4-2.2-13-7.5-13-16V13l13-5zM24 16v14M18 22h12" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Mira — Pathfinder Ranger" data-pt="Mira — Patrulheira Desbravadora">Mira — Pathfinder Ranger</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 2 · npc.mira_ranger" data-pt="Captura pendente · Wave 2 · npc.mira_ranger">Capture pending · Wave 2 · npc.mira_ranger</span></div></div>
+          <div>
+            <span class="badge green" data-en="CORE COMPANION · WILLOWBROOK RANGER" data-pt="COMPANHEIRA · PATRULHEIRA DE SALGUEIRAL">CORE COMPANION · WILLOWBROOK RANGER</span>
+            <h3 id="person-mira-name" data-en="Mira" data-pt="Mira">Mira</h3>
+            <p class="tech-meta"><strong data-en="Home:" data-pt="Origem:">Home:</strong> <span data-en="East Forest Road / Willowbrook Hamlet" data-pt="Estrada Leste / Vila de Salgueiral">East Forest Road / Willowbrook Hamlet</span></p>
+            <p data-en="A sharp-eyed scout wearing an asymmetric forest capelet and pheasant-feather hat. Ambushed by wolves on the East Road while tracking word of her older brother Rowan, Mira becomes your first ally — equally capable of flanking beasts in your Squad, tending the Homestead stall, or keeping Valley Watch." data-pt="Batedora de olhar afiado com capa florestal assimétrica e chapéu com pena de faisão. Emboscada por lobos na Estrada Leste enquanto buscava notícias do irmão Rowan, Mira torna-se sua primeira aliada — pronta para lutar no Esquadrão, cuidar da barraca ou vigiar o vale.">A sharp-eyed scout wearing an asymmetric forest capelet and pheasant-feather hat. Ambushed by wolves on the East Road while tracking word of her older brother Rowan, Mira becomes your first ally — equally capable of flanking beasts in your Squad, tending the Homestead stall, or keeping Valley Watch.</p>
+          </div>
+        </div>
+        <details id="person-mira-spoiler" class="spoiler-vault">
+          <summary>
+            <span data-en="Companion Arc (Chapters 2–3 Spoiler)" data-pt="Arco Pessoal (Spoiler Capítulos 2–3)">Companion Arc (Chapters 2–3 Spoiler)</span>
+            <span class="spoiler-hint" data-en="Reveal" data-pt="Revelar">Reveal</span>
+          </summary>
+          <p data-en="Chapters 2–3: Reunites with her brother Rowan after his rescue near Pinecrest, shifting from trying to prove him wrong to realizing neither has to walk alone — culminating in a world-shaping choice over who leads the Pathfinders." data-pt="Capítulos 2–3: Reencontra o irmão Rowan após o resgate em Pinheiral, superando antigas rivalidades até uma decisão que define quem liderará os Desbravadores.">Chapters 2–3: Reunites with her brother Rowan after his rescue near Pinecrest, shifting from trying to prove him wrong to realizing neither has to walk alone — culminating in a world-shaping choice over who leads the Pathfinders.</p>
+        </details>
+      </div>
+      <div id="person-borin" class="dossier-card dwarven searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-amber" role="img" aria-label="Borin companion 3D character portrait (Capture pending · Wave 2 · npc.borin_companion)" data-aria-en="Borin companion 3D character portrait (Capture pending · Wave 2 · npc.borin_companion)" data-aria-pt="Retrato 3D do companheiro Borin (Captura pendente · Wave 2 · npc.borin_companion)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#f5924c"><path d="M10 28h28l-3 10H13l-3-10zM18 28v-8h12v8M15 15h18" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Borin — Heirloom Smith-Fighter" data-pt="Borin — Guerreiro-Ferreiro">Borin — Heirloom Smith-Fighter</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 2 · npc.borin_companion" data-pt="Captura pendente · Wave 2 · npc.borin_companion">Capture pending · Wave 2 · npc.borin_companion</span></div></div>
+          <div>
+            <span class="badge amber" data-en="CORE COMPANION · SMITH-FIGHTER" data-pt="COMPANHEIRO · GUERREIRO-FERREIRO">CORE COMPANION · SMITH-FIGHTER</span>
+            <h3 id="person-borin-name" data-en="Borin" data-pt="Borin">Borin</h3>
+            <p class="tech-meta"><strong data-en="Home:" data-pt="Origem:">Home:</strong> <span data-en="Willowbrook Hamlet / Ironpeak Lineage" data-pt="Vila de Salgueiral / Linhagem de Pico-de-Ferro">Willowbrook Hamlet / Ironpeak Lineage</span></p>
+            <p data-en="Broad-shouldered and practical in a fur-trimmed mantle and amber scarf, Borin carries his father&#x27;s cracked war-hammer — an heirloom originally forged in Ironpeak Hold. He hits hard on the front line, hauls heavy timber and stone effortlessly, and dreams of earning his own maker&#x27;s mark." data-pt="Robusto e prático com manto debruado de pele e cachecol âmbar, Borin carrega o martelo rachado do pai — uma relíquia originalmente forjada em Pico-de-Ferro. Domina a linha de frente, coleta madeira e pedra pesada e sonha em conquistar sua própria marca de ferreiro.">Broad-shouldered and practical in a fur-trimmed mantle and amber scarf, Borin carries his father&#x27;s cracked war-hammer — an heirloom originally forged in Ironpeak Hold. He hits hard on the front line, hauls heavy timber and stone effortlessly, and dreams of earning his own maker&#x27;s mark.</p>
+          </div>
+        </div>
+        <details id="person-borin-spoiler" class="spoiler-vault">
+          <summary>
+            <span data-en="Companion Arc (Chapters 2–3 Spoiler)" data-pt="Arco Pessoal (Spoiler Capítulos 2–3)">Companion Arc (Chapters 2–3 Spoiler)</span>
+            <span class="spoiler-hint" data-en="Reveal" data-pt="Revelar">Reveal</span>
+          </summary>
+          <p data-en="Chapters 2–3: Confronts his rival Kesk (whose crew became the renegade dwarves selling steel to the enemy), discovers Master Hjalm forged his father&#x27;s hammer, and helps forge the Starforge Lens in Act IV while choosing whose maker&#x27;s mark his masterwork bears." data-pt="Capítulos 2–3: Enfrenta o rival Kesk (ligado aos anões renegados), descobre que Mestre Hjalm forjou o martelo de seu pai e ajuda a criar a Lente Forja-Estelar no Ato IV.">Chapters 2–3: Confronts his rival Kesk (whose crew became the renegade dwarves selling steel to the enemy), discovers Master Hjalm forged his father&#x27;s hammer, and helps forge the Starforge Lens in Act IV while choosing whose maker&#x27;s mark his masterwork bears.</p>
+        </details>
+      </div>
+      <div id="person-sylva" class="dossier-card druid searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-violet" role="img" aria-label="Sylva warden 3D character portrait (Capture pending · Wave 2 · npc.druid_elder)" data-aria-en="Sylva warden 3D character portrait (Capture pending · Wave 2 · npc.druid_elder)" data-aria-pt="Retrato 3D da guardiã Sylva (Captura pendente · Wave 2 · npc.druid_elder)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#b68df8"><circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2.2" fill="none" stroke-dasharray="5 4"/><circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2.2" fill="none"/></svg><span class="placeholder-title" data-en="Sylva — Exiled Silverleaf Warden" data-pt="Sylva — Guardiã Exilada do Bosque">Sylva — Exiled Silverleaf Warden</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 2 · npc.druid_elder" data-pt="Captura pendente · Wave 2 · npc.druid_elder">Capture pending · Wave 2 · npc.druid_elder</span></div></div>
+          <div>
+            <span class="badge violet" data-en="CORE COMPANION · EXILED WARDEN" data-pt="COMPANHEIRA · GUARDIÃ EXILADA">CORE COMPANION · EXILED WARDEN</span>
+            <h3 id="person-sylva-name" data-en="Sylva" data-pt="Sylva">Sylva</h3>
+            <p class="tech-meta"><strong data-en="Home:" data-pt="Origem:">Home:</strong> <span data-en="Silverleaf Glade" data-pt="Bosque Prateado (Silverleaf Glade)">Silverleaf Glade</span></p>
+            <p data-en="Crowned with branching stag antlers woven with emerald blossoms and carrying a gnarled spore-orb staff, Sylva left Silverleaf Glade because its elders forbade the old shadow-warding lore. She believes closed borders only starve the forest while the ash creeps closer." data-pt="Coroada com galhadas entrelaçadas por flores esmeralda e portando um cajado ancestral, Sylva deixou o Bosque Prateado quando os anciãos proibiram os antigos encantos contra a sombra. Ela acredita que fronteiras fechadas apenas enfraquecem os povos diante das cinzas.">Crowned with branching stag antlers woven with emerald blossoms and carrying a gnarled spore-orb staff, Sylva left Silverleaf Glade because its elders forbade the old shadow-warding lore. She believes closed borders only starve the forest while the ash creeps closer.</p>
+          </div>
+        </div>
+        <details id="person-sylva-spoiler" class="spoiler-vault">
+          <summary>
+            <span data-en="Companion Arc (Chapters 2–3 Spoiler)" data-pt="Arco Pessoal (Spoiler Capítulos 2–3)">Companion Arc (Chapters 2–3 Spoiler)</span>
+            <span class="spoiler-hint" data-en="Reveal" data-pt="Revelar">Reveal</span>
+          </summary>
+          <p data-en="Chapters 2–3: Argues before Warden Ithriel and the Glade council during the Act III crisis to reopen the elven alliance, then binds a great shadow ward — leaving you to help decide whether shadow-warding is taught openly or kept guarded." data-pt="Capítulos 2–3: Defende a aliança diante da Guardiã Ithriel e do conselho élfico no Ato III e tece uma grande proteção contra as sombras para a marcha final.">Chapters 2–3: Argues before Warden Ithriel and the Glade council during the Act III crisis to reopen the elven alliance, then binds a great shadow ward — leaving you to help decide whether shadow-warding is taught openly or kept guarded.</p>
+        </details>
+      </div>
+      <div id="person-willowbrook-masters" class="dossier-card royal searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-gold" role="img" aria-label="Willowbrook craftmasters portrait (Capture pending · Wave 2 · Bram, Kael &amp; Vesper)" data-aria-en="Willowbrook craftmasters portrait (Capture pending · Wave 2 · Bram, Kael &amp; Vesper)" data-aria-pt="Retrato dos mestres de Salgueiral (Captura pendente · Wave 2 · Bram, Kael &amp; Vesper)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#f5c85c"><path d="M8 38h32M12 38V22l8-7 8 7v16M28 38V25l8-5v18M18 38v-7h4v7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Willowbrook Masters — Bram, Kael &amp; Vesper" data-pt="Mestres de Salgueiral — Bram, Kael &amp; Vesper">Willowbrook Masters — Bram, Kael &amp; Vesper</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 2 · Bram, Kael &amp; Vesper" data-pt="Captura pendente · Wave 2 · Bram, Kael &amp; Vesper">Capture pending · Wave 2 · Bram, Kael &amp; Vesper</span></div></div>
+          <div>
+            <span class="badge" data-en="WILLOWBROOK HAMLET · CRAFT &amp; GUILDS" data-pt="SALGUEIRAL · OFÍCIOS &amp; GUILDAS">WILLOWBROOK HAMLET · CRAFT &amp; GUILDS</span>
+            <h3 id="person-willowbrook-masters-name" data-en="Bram, Kael, Vesper &amp; Guild Envoys" data-pt="Bram, Kael, Vesper &amp; Emissários das Guildas">Bram, Kael, Vesper &amp; Guild Envoys</h3>
+            <p class="tech-meta"><strong data-en="Home:" data-pt="Origem:">Home:</strong> <span data-en="Willowbrook Hamlet" data-pt="Vila de Salgueiral">Willowbrook Hamlet</span></p>
+            <p data-en="Willowbrook&#x27;s backbone: Watchman Bram runs the Armory and remembers Old-pa mending the west fence; soot-streaked Kael tempers iron and steel up to Weapons Lv.3 / Armor Lv.2; brass-goggled Vesper barters clockwork curios; Nora tends market stock; and Archmage Lyra (Magic Guild) debates Forgemaster Torin (Ironwrights) over how best to fortify the village." data-pt="Os pilares de Salgueiral: o Vigia Bram cuida da Armaria e lembra do Vovô consertando a cerca oeste; Kael tempera ferro e aço até Armas Nv.3 / Armadura Nv.2; Vesper negocia engenhocas a vapor; Nora abastece o mercado; e a Arquimaga Lyra (Guilda Mágica) disputa com o Mestre-Ferreiro Torin (Ferreiros) a defesa da vila.">Willowbrook&#x27;s backbone: Watchman Bram runs the Armory and remembers Old-pa mending the west fence; soot-streaked Kael tempers iron and steel up to Weapons Lv.3 / Armor Lv.2; brass-goggled Vesper barters clockwork curios; Nora tends market stock; and Archmage Lyra (Magic Guild) debates Forgemaster Torin (Ironwrights) over how best to fortify the village.</p>
+          </div>
+        </div>
+      </div>
+      <div id="person-kingsmead-royals" class="dossier-card royal searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-gold" role="img" aria-label="King Aldric and Princess Elowen portrait (Capture pending · Wave 2 · npc.king &amp; npc.princess)" data-aria-en="King Aldric and Princess Elowen portrait (Capture pending · Wave 2 · npc.king &amp; npc.princess)" data-aria-pt="Retrato do Rei Aldric e Princesa Elowen (Captura pendente · Wave 2 · npc.king &amp; npc.princess)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#f5c85c"><path d="M8 35h32l3-17-10 7-9-11-9 11-10-7 3 17zM10 39h28" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="King Aldric &amp; Princess Elowen" data-pt="Rei Aldric &amp; Princesa Elowen">King Aldric &amp; Princess Elowen</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 2 · npc.king &amp; npc.princess" data-pt="Captura pendente · Wave 2 · npc.king &amp; npc.princess">Capture pending · Wave 2 · npc.king &amp; npc.princess</span></div></div>
+          <div>
+            <span class="badge" data-en="KINGSMEAD · CROWNLANDS COURT" data-pt="COROADO · CORTE DAS TERRAS DA COROA">KINGSMEAD · CROWNLANDS COURT</span>
+            <h3 id="person-kingsmead-royals-name" data-en="King Aldric, Princess Elowen &amp; Elder Sylvan" data-pt="Rei Aldric, Princesa Elowen &amp; Ancião Sylvan">King Aldric, Princess Elowen &amp; Elder Sylvan</h3>
+            <p class="tech-meta"><strong data-en="Home:" data-pt="Origem:">Home:</strong> <span data-en="Kingsmead &amp; Ring-1 Druid Sanctuary" data-pt="Coroado &amp; Círculo Druida do Anel 1">Kingsmead &amp; Ring-1 Druid Sanctuary</span></p>
+            <p data-en="In Kingsmead&#x27;s crimson-bannered hall, white-bearded King Aldric and Princess Elowen weigh reports from frontier outposts; Aldric remembers Old-pa&#x27;s generation and issues the Royal Writ that opens outer border gates. Closer to home in the Ring-1 forest, Elder Sylvan tends the standing stones that awaken your beast shapes." data-pt="No salão real de Coroado, o Rei Aldric e a Princesa Elowen acompanham notícias das fronteiras; Aldric recorda a geração do Vovô e concede o Salvo-Conduto Real que abre os portões exteriores. Na floresta do Anel 1, o Ancião Sylvan guarda os menires que despertam formas animais.">In Kingsmead&#x27;s crimson-bannered hall, white-bearded King Aldric and Princess Elowen weigh reports from frontier outposts; Aldric remembers Old-pa&#x27;s generation and issues the Royal Writ that opens outer border gates. Closer to home in the Ring-1 forest, Elder Sylvan tends the standing stones that awaken your beast shapes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card searchable">
+        <h3 id="companions-vs-mercenaries" data-en="Bonds Recruits vs. Tavern Mercenaries" data-pt="Aliados de Laços vs. Mercenários de Taverna">Bonds Recruits vs. Tavern Mercenaries</h3>
+        <p data-en="Alongside Mira, Borin, and Sylva (who grow through Ranks 1–4 via personal story chapters and return to their home towns for free re-recruitment if dismissed), five named folk join through side rescues and errands: Tilda (Willowbrook), Mira's brother Rowan and hunter Brann (Pinecrest), Brokk (Ironpeak), and young tinker Pip (Gearwhistle, grand-niece of Fennick Cogsworth). Inn mercenaries remain Rank 1 hires." data-pt="Além de Mira, Borin e Sylva (que sobem dos Ranques 1–4 em capítulos próprios e podem ser recontratados de graça em suas cidades natais), cinco aliados nomeados se juntam por resgates e missões: Tilda (Salgueiral), Rowan e Brann (Pinheiral), Brokk (Pico-de-Ferro) e Pip (Engrenapito, sobrinha-neta de Fennick Cogsworth). Mercenários de estalagem permanecem no Ranque 1.">Alongside Mira, Borin, and Sylva (who grow through Ranks 1–4 via personal story chapters and return to their home towns for free re-recruitment if dismissed), five named folk join through side rescues and errands: Tilda (Willowbrook), Mira's brother Rowan and hunter Brann (Pinecrest), Brokk (Ironpeak), and young tinker Pip (Gearwhistle, grand-niece of Fennick Cogsworth). Inn mercenaries remain Rank 1 hires.</p>
+      </div>
+      <div class="card searchable">
+        <h3 id="companion-gear-sharing" data-en="Shared Tool Belt &amp; Homestead Gear Copies" data-pt="Cinto Compartilhado &amp; Cópias de Equipamento">Shared Tool Belt &amp; Homestead Gear Copies</h3>
+        <p data-en="Your upgraded Axe, Pickaxe, and Fishing Rod are shared automatically with every companion. At the Homestead Wardrobe, craft duplicate Gear Copies (up to 1 + Housing Level, max 4) to outfit your team — and Squad companions automatically carry a Torch in dark crypts whenever you equip a Shield." data-pt="Seu Machado, Picareta e Vara aprimorados são compartilhados automaticamente com todos. No Guarda-Roupa do Sítio, crie Cópias de Equipamento (até 1 + Nível da Casa, máx. 4) para sua equipe — e companheiros no Esquadrão seguram Tocha automaticamente nas criptas se você usar Escudo.">Your upgraded Axe, Pickaxe, and Fishing Rod are shared automatically with every companion. At the Homestead Wardrobe, craft duplicate Gear Copies (up to 1 + Housing Level, max 4) to outfit your team — and Squad companions automatically carry a Torch in dark crypts whenever you equip a Shield.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="story-acts" aria-labelledby="five-act-missions">
+    <h2 id="five-act-missions" data-en="The Journey — Early Chapters (Spoiler-Free)" data-pt="A Jornada — Capítulos Iniciais (Sem Spoilers)">The Journey — Early Chapters (Spoiler-Free)</h2>
+    <div class="card searchable">
+      <span class="badge green" data-en="PREREQUISITE-DRIVEN STORY" data-pt="HISTÓRIA POR PRÉ-REQUISITOS">PREREQUISITE-DRIVEN STORY</span>
+      <span data-en="Every road ambush, gate audience, and invention unfolds naturally from what you build and whom you help — Mira's East Road rescue triggers only once your Workbench is mended and your first blade is forged." data-pt="Cada emboscada na estrada, audiência real e invenção acontece naturalmente a partir do que você constrói e de quem ajuda — o resgate de Mira na Estrada Leste só dispara após consertar a Bancada e forjar sua primeira lâmina.">Every road ambush, gate audience, and invention unfolds naturally from what you build and whom you help — Mira's East Road rescue triggers only once your Workbench is mended and your first blade is forged.</span>
+    </div>
+
+    <div class="act-flow">
+      <div id="act-1" class="act-card searchable">
+        <span class="badge" data-en="ACT I" data-pt="ATO I">ACT I</span><strong data-en="Ashes of North Star — Leaving the Clearing" data-pt="Cinzas de North Star — Saindo da Clareira">Ashes of North Star — Leaving the Clearing</strong>
+        <ol>
+          <li data-en="Gather fallen timber and field stone around Old-pa's overgrown yard and repair the Homestead Workbench." data-pt="Colete madeira e pedras ao redor do quintal do Vovô e conserte a Bancada do Sítio.">Gather fallen timber and field stone around Old-pa's overgrown yard and repair the Homestead Workbench.</li>
+          <li data-en="Forge your first tools and Longsword — uncovering Old-pa's first journal page and opening the East Road." data-pt="Forje suas primeiras ferramentas e Espada Longa — descobrindo a primeira página do diário do Vovô e abrindo a Estrada Leste.">Forge your first tools and Longsword — uncovering Old-pa's first journal page and opening the East Road.</li>
+          <li data-en="Break past the wolf gap to rescue Mira on the East Forest Road." data-pt="Atravesse a passagem dos lobos para resgatar Mira na Estrada Florestal Leste.">Break past the wolf gap to rescue Mira on the East Forest Road.</li>
+          <li data-en="Cross the Stone Bridge into Willowbrook Hamlet, where townsfolk still remember Old-pa's mended fence." data-pt="Cruze a Ponte de Pedra até Salgueiral, onde os moradores ainda lembram da cerca consertada pelo Vovô.">Cross the Stone Bridge into Willowbrook Hamlet, where townsfolk still remember Old-pa's mended fence.</li>
+        </ol>
+      </div>
+      <div id="act-2" class="act-card searchable">
+        <span class="badge green" data-en="ACT II" data-pt="ATO II">ACT II</span><strong data-en="Call of the Wild — Roots &amp; the Royal Road" data-pt="Chamado da Natureza — Raízes &amp; a Estrada Real">Call of the Wild — Roots &amp; the Royal Road</strong>
+        <ol>
+          <li data-en="Restore the Homestead Cottage and Market Stall, and repel the first wave of ash-fleeing beasts at the valley mouth." data-pt="Restaure a Cabana e a Barraca do Sítio e repila a primeira onda de feras em fuga na entrada do vale.">Restore the Homestead Cottage and Market Stall, and repel the first wave of ash-fleeing beasts at the valley mouth.</li>
+          <li data-en="Delve into Mosskeep's upper floor with Kael's guidance to open ironworking, and awaken beast metamorphosis at the Elder Druid Circle." data-pt="Explore o primeiro andar de Mosskeep com apoio de Kael para abrir a forja de ferro e desperte formas animais no Círculo Druida.">Delve into Mosskeep's upper floor with Kael's guidance to open ironworking, and awaken beast metamorphosis at the Elder Druid Circle.</li>
+          <li data-en="Follow the highland trail through Pinecrest Outpost (discovering the ash patch on the ridge) to earn an audience with King Aldric in Kingsmead and receive the Royal Writ." data-pt="Siga pela trilha de Pinheiral (descobrindo a mancha de cinzas na serra) até obter audiência com o Rei Aldric em Coroado e receber o Salvo-Conduto Real.">Follow the highland trail through Pinecrest Outpost (discovering the ash patch on the ridge) to earn an audience with King Aldric in Kingsmead and receive the Royal Writ.</li>
+        </ol>
+      </div>
+    </div>
+
+    <details id="story-late-acts-vault" class="spoiler-vault">
+      <summary>
+        <span data-en="Spoiler Vault — Acts III–VI &amp; Secret of the Fifth Member" data-pt="Cofre de Spoilers — Atos III–VI &amp; o Segredo do Quinto Membro">Spoiler Vault — Acts III–VI &amp; Secret of the Fifth Member</span>
+        <span class="spoiler-hint" data-en="Click to reveal late-game acts" data-pt="Clique para revelar os atos finais">Click to reveal late-game acts</span>
+      </summary>
+      <div class="act-flow">
+        <div id="act-3" class="act-card searchable">
+          <span class="badge cyan" data-en="ACT III" data-pt="ATO III">ACT III</span><strong data-en="The Three Hidden Realms — Reopening the Old Borders" data-pt="Os Três Reinos Ocultos — Reabrindo as Antigas Fronteiras">The Three Hidden Realms — Reopening the Old Borders</strong>
+          <ol>
+            <li data-en="Ironpeak Hold burns after renegade Reeve Varga lets enemy forces inside while Silverleaf Glade and Gearwhistle Hollow keep their doors shut." data-pt="Pico-de-Ferro arde após a traição de Varga enquanto o Bosque Prateado e a Toca Engrenapito mantêm suas portas trancadas.">Ironpeak Hold burns after renegade Reeve Varga lets enemy forces inside while Silverleaf Glade and Gearwhistle Hollow keep their doors shut.</li>
+            <li data-en="Win alliances with Warden Ithriel (elven smoke-wards) and Fennick Cogsworth (the gnomish Ash Pump) to rekindle Ironpeak and secure Master Hjalm's Forge-Seal and the three Star Tokens." data-pt="Conquiste alianças com a Guardiã Ithriel (proteções contra fumaça) e Fennick Cogsworth (Bomba de Cinzas gnômica) para reacender Pico-de-Ferro e obter os três Símbolos Estelares.">Win alliances with Warden Ithriel (elven smoke-wards) and Fennick Cogsworth (the gnomish Ash Pump) to rekindle Ironpeak and secure Master Hjalm's Forge-Seal and the three Star Tokens.</li>
+          </ol>
+        </div>
+        <div id="act-4" class="act-card searchable">
+          <span class="badge violet" data-en="ACT IV" data-pt="ATO IV">ACT IV</span><strong data-en="Masterwork &amp; Crypts — The Starforge Lens" data-pt="Obra-Prima &amp; Criptas — A Lente Forja-Estelar">Masterwork &amp; Crypts — The Starforge Lens</strong>
+          <ol>
+            <li data-en="Race enemy agents through regional crypts (Floors 1–3) to recover the North Star company's lost instruments and Shadow Mantle." data-pt="Dispute com agentes inimigos nas criptas regionais (Andares 1–3) as ferramentas perdidas da Companhia e o Manto Sombrio.">Race enemy agents through regional crypts (Floors 1–3) to recover the North Star company's lost instruments and Shadow Mantle.</li>
+            <li data-en="Combine elven, dwarven, and gnomish craft to invent the Starforge Lens — and read Journal Page 6, revealing that the company's fifth knight became the Necromancer King after Old-pa refused to turn the beacon into a weapon." data-pt="Una técnicas élficas, anãs e gnômicas para inventar a Lente Forja-Estelar — e leia a Página 6 do diário, revelando que o quinto cavaleiro da Companhia tornou-se o Rei Necromante.">Combine elven, dwarven, and gnomish craft to invent the Starforge Lens — and read Journal Page 6, revealing that the company's fifth knight became the Necromancer King after Old-pa refused to turn the beacon into a weapon.</li>
+          </ol>
+        </div>
+        <div id="act-5" class="act-card searchable">
+          <span class="badge amber" data-en="ACT V" data-pt="ATO V">ACT V</span><strong data-en="Crown of the Valley — Relighting the Hearth-Beacon" data-pt="Coroa do Vale — Reacendendo o Farol-Lareira">Crown of the Valley — Relighting the Hearth-Beacon</strong>
+          <ol>
+            <li data-en="Rebuild the Ancient Hearth-beacon through your Bonds Ledger (friends helped across towns and realms, never pure level grind), free a coerced outer kingdom, and awaken the Starfire Dragon guardian." data-pt="Reconstrua o Farol-Lareira Antigo por meio do Livro de Laços, liberte um reino exterior coagido e desperte o guardião Dragão Estelar.">Rebuild the Ancient Hearth-beacon through your Bonds Ledger (friends helped across towns and realms, never pure level grind), free a coerced outer kingdom, and awaken the Starfire Dragon guardian.</li>
+          </ol>
+        </div>
+        <div id="act-6" class="act-card searchable">
+          <span class="badge violet" data-en="ACT VI" data-pt="ATO VI">ACT VI</span><strong data-en="The Ashlands — March of Many Hands" data-pt="As Terras Cinzentas — A Marcha de Muitas Mãos">The Ashlands — March of Many Hands</strong>
+          <ol>
+            <li data-en="Rally at Last Hope Outpost and march into the Ashlands alongside every town, companion, and realm united in your Bonds Ledger to confront the Necromancer King." data-pt="Reúna aliados no Posto Última Esperança e marche pelas Terras Cinzentas junto a cada cidade, companheiro e reino unido no seu Livro de Laços para enfrentar o Rei Necromante.">Rally at Last Hope Outpost and march into the Ashlands alongside every town, companion, and realm united in your Bonds Ledger to confront the Necromancer King.</li>
+          </ol>
+        </div>
+      </div>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <span data-en="North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))" data-pt="North Star — Guia Ilustrado do Mundo &amp; Companheiro de Campo · Sincronizado com north-star-game (beta v0.9.0 (etapa 657))">North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))</span>
+</footer>
+
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/codex.js"></script>
+</body>
+</html>

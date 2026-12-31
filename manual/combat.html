@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>North Star — Combat, Gear &amp; Training</title>
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="combat">
+<a class="skip-link" href="#main-content" data-en="Skip to main content" data-pt="Pular para o conteúdo principal">Skip to main content</a>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <a class="brand-link" href="index.html">
+        <h1 data-en="NORTH STAR — Illustrated World Guide" data-pt="NORTH STAR — Guia Ilustrado do Mundo">NORTH STAR — Illustrated World Guide</h1>
+      </a>
+      <p data-en="Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure" data-pt="Reconstrua o sítio do Vovô no vale, reconecte reinos isolados e domine a aventura tática em esquadrão">Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure</p>
+    </div>
+    <div class="controls">
+      <input id="searchBox" type="search" aria-label="Search world guide" placeholder="Search places, people, weapons, creatures..." />
+      <button id="btnSpoilers" type="button" class="spoiler-btn" aria-pressed="false" data-en="Spoilers: Hidden" data-pt="Spoilers: Ocultos">Spoilers: Hidden</button>
+      <button id="btnEn" type="button" class="lang-btn active" aria-pressed="true">English</button>
+      <button id="btnPt" type="button" class="lang-btn" aria-pressed="false">Português (BR)</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="World guide sections">
+  <a class="tab-link" data-section="hub" href="index.html"><span data-en="Overview" data-pt="Visão Geral">Overview</span></a>
+  <a class="tab-link" data-section="world" href="world.html"><span data-en="World &amp; Places" data-pt="Mundo &amp; Lugares">World &amp; Places</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="story" href="story.html"><span data-en="Story &amp; People" data-pt="História &amp; Pessoas">Story &amp; People</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="economy" href="economy.html"><span data-en="Homestead &amp; Trade" data-pt="Sítio &amp; Comércio">Homestead &amp; Trade</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link active" data-section="combat" href="combat.html" aria-current="page"><span data-en="Combat, Gear &amp; Training" data-pt="Combate, Equip. &amp; Treino">Combat, Gear &amp; Training</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="bestiary" href="bestiary.html"><span data-en="Creatures &amp; Factions" data-pt="Criaturas &amp; Facções">Creatures &amp; Factions</span><span class="tab-hit-badge" hidden>0</span></a>
+</nav>
+
+<main id="main-content">
+  <section id="cross-search-panel" class="cross-search-panel" hidden aria-live="polite">
+    <div class="cross-search-header">
+      <strong id="cross-search-title" data-en="Matches across the World Guide" data-pt="Resultados no Guia do Mundo">Matches across the World Guide</strong>
+      <button id="btnClearSearch" type="button" class="pill-btn" data-en="Clear search" data-pt="Limpar busca">Clear search</button>
+    </div>
+    <div id="cross-search-results" class="cross-search-results"></div>
+  </section>
+
+  <section id="combat-showcase" aria-labelledby="core-rules">
+    <div class="section-toolbar">
+      <h2 id="core-rules" data-en="Tactical 3-Phase Combat, Controls &amp; Paper Doll" data-pt="Combate Tático em 3 Fases, Controles &amp; Paper Doll">Tactical 3-Phase Combat, Controls &amp; Paper Doll</h2>
+      <button id="btnToggleAllGifs" type="button" class="pill-btn" aria-pressed="false" data-en="Play all GIFs" data-pt="Reproduzir todos os GIFs">Play all GIFs</button>
+    </div>
+    <p class="subtitle" data-en="Every weapon swing, arrow draw, spell nova, and beast pounce follows a readable Wind-up → Strike → Recovery rhythm. Step clear during an enemy's wind-up to dodge, or press Space anytime to pause, inspect threats, and issue squad or tower orders." data-pt="Cada golpe de espada, disparo, magia ou bote animal segue um ritmo legível de Preparo → Golpe → Recuperação. Saia do alcance durante o preparo inimigo para esquivar ou pressione Espaço a qualquer momento para pausar e planejar.">Every weapon swing, arrow draw, spell nova, and beast pounce follows a readable Wind-up → Strike → Recovery rhythm. Step clear during an enemy's wind-up to dodge, or press Space anytime to pause, inspect threats, and issue squad or tower orders.</p>
+    <div class="grid anim-grid anim-grid-spaced">
+      <div id="preview-anim-hero-longsword" class="card searchable"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero Longsword 3-phase attack animation" data-aria-en="Toggle animated GIF: Hero Longsword 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases da Espada Longa do Herói"><img class="card-media" loading="lazy" src="assets/anims/hero_longsword_cover.png" data-cover="assets/anims/hero_longsword_cover.png" data-gif="assets/anims/hero_longsword.gif" alt="Hero Longsword 3-phase attack animation" data-alt-en="Hero Longsword 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases da Espada Longa do Herói" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><span class="badge cyan" data-en="Weapon" data-pt="Arma">Weapon</span><h3 id="preview-anim-hero-longsword-title" data-en="Longsword" data-pt="Espada Longa">Longsword</h3><p class="tech-meta"><span data-en="Attack cycle:" data-pt="Ciclo de ataque:">Attack cycle:</span> 0.72s</p></div>
+      <div id="preview-anim-hero-bow" class="card searchable"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero Hunter Bow 3-phase attack animation" data-aria-en="Toggle animated GIF: Hero Hunter Bow 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases do Arco de Caçador do Herói"><img class="card-media" loading="lazy" src="assets/anims/hero_bow_cover.png" data-cover="assets/anims/hero_bow_cover.png" data-gif="assets/anims/hero_bow.gif" alt="Hero Hunter Bow 3-phase attack animation" data-alt-en="Hero Hunter Bow 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases do Arco de Caçador do Herói" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><span class="badge cyan" data-en="Weapon" data-pt="Arma">Weapon</span><h3 id="preview-anim-hero-bow-title" data-en="Hunter Bow" data-pt="Arco de Caçador">Hunter Bow</h3><p class="tech-meta"><span data-en="Attack cycle:" data-pt="Ciclo de ataque:">Attack cycle:</span> 0.78s</p></div>
+      <div id="preview-anim-hero-ice-staff" class="card searchable"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero Ice Staff 3-phase attack animation" data-aria-en="Toggle animated GIF: Hero Ice Staff 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases do Cajado de Gelo do Herói"><img class="card-media" loading="lazy" src="assets/anims/hero_ice_staff_cover.png" data-cover="assets/anims/hero_ice_staff_cover.png" data-gif="assets/anims/hero_ice_staff.gif" alt="Hero Ice Staff 3-phase attack animation" data-alt-en="Hero Ice Staff 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases do Cajado de Gelo do Herói" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><span class="badge cyan" data-en="Weapon" data-pt="Arma">Weapon</span><h3 id="preview-anim-hero-ice-staff-title" data-en="Glacier Staff (Ice Staff)" data-pt="Cajado Glacial (Cajado de Gelo)">Glacier Staff (Ice Staff)</h3><p class="tech-meta"><span data-en="Attack cycle:" data-pt="Ciclo de ataque:">Attack cycle:</span> 0.86s</p></div>
+      <div id="preview-anim-hero-hammer" class="card searchable"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero War Hammer 3-phase attack animation" data-aria-en="Toggle animated GIF: Hero War Hammer 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases do Martelo de Guerra do Herói"><img class="card-media" loading="lazy" src="assets/anims/hero_hammer_cover.png" data-cover="assets/anims/hero_hammer_cover.png" data-gif="assets/anims/hero_hammer.gif" alt="Hero War Hammer 3-phase attack animation" data-alt-en="Hero War Hammer 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases do Martelo de Guerra do Herói" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><span class="badge cyan" data-en="Weapon" data-pt="Arma">Weapon</span><h3 id="preview-anim-hero-hammer-title" data-en="Forge Hammer (War Hammer)" data-pt="Martelo de Forja (Martelo de Guerra)">Forge Hammer (War Hammer)</h3><p class="tech-meta"><span data-en="Attack cycle:" data-pt="Ciclo de ataque:">Attack cycle:</span> 1.05s</p></div>
+      <div id="preview-anim-hero-form-wolf" class="card searchable"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero Wolf Form 3-phase attack animation" data-aria-en="Toggle animated GIF: Hero Wolf Form 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases da Forma de Lobo"><img class="card-media" loading="lazy" src="assets/anims/hero_form_wolf_cover.png" data-cover="assets/anims/hero_form_wolf_cover.png" data-gif="assets/anims/hero_form_wolf.gif" alt="Hero Wolf Form 3-phase attack animation" data-alt-en="Hero Wolf Form 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases da Forma de Lobo" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><span class="badge cyan" data-en="Druid Form" data-pt="Forma Druídica">Druid Form</span><h3 id="preview-anim-hero-form-wolf-title" data-en="Wolf Form" data-pt="Forma de Lobo">Wolf Form</h3><p class="tech-meta"><span data-en="Attack cycle:" data-pt="Ciclo de ataque:">Attack cycle:</span> 0.58s</p></div>
+      <div id="preview-anim-hero-form-bear" class="card searchable"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero Bear Form 3-phase attack animation" data-aria-en="Toggle animated GIF: Hero Bear Form 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases da Forma de Urso"><img class="card-media" loading="lazy" src="assets/anims/hero_form_bear_cover.png" data-cover="assets/anims/hero_form_bear_cover.png" data-gif="assets/anims/hero_form_bear.gif" alt="Hero Bear Form 3-phase attack animation" data-alt-en="Hero Bear Form 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases da Forma de Urso" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><span class="badge cyan" data-en="Druid Form" data-pt="Forma Druídica">Druid Form</span><h3 id="preview-anim-hero-form-bear-title" data-en="Bear Form" data-pt="Forma de Urso">Bear Form</h3><p class="tech-meta"><span data-en="Attack cycle:" data-pt="Ciclo de ataque:">Attack cycle:</span> 0.82s</p></div>
+      <div id="preview-anim-hero-form-hawk" class="card searchable"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero Hawk Form 3-phase attack animation" data-aria-en="Toggle animated GIF: Hero Hawk Form 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases da Forma de Falcão"><img class="card-media" loading="lazy" src="assets/anims/hero_form_hawk_cover.png" data-cover="assets/anims/hero_form_hawk_cover.png" data-gif="assets/anims/hero_form_hawk.gif" alt="Hero Hawk Form 3-phase attack animation" data-alt-en="Hero Hawk Form 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases da Forma de Falcão" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><span class="badge cyan" data-en="Druid Form" data-pt="Forma Druídica">Druid Form</span><h3 id="preview-anim-hero-form-hawk-title" data-en="Hawk Form" data-pt="Forma de Falcão">Hawk Form</h3><p class="tech-meta"><span data-en="Attack cycle:" data-pt="Ciclo de ataque:">Attack cycle:</span> 0.60s</p></div>
+      <div id="preview-anim-hero-skill-nova" class="card searchable"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero Elemental Nova skill animation" data-aria-en="Toggle animated GIF: Hero Elemental Nova skill animation" data-aria-pt="Alternar GIF animado: Animação da habilidade Nova Elemental do Herói"><img class="card-media" loading="lazy" src="assets/anims/hero_skill_nova_cover.png" data-cover="assets/anims/hero_skill_nova_cover.png" data-gif="assets/anims/hero_skill_nova.gif" alt="Hero Elemental Nova skill animation" data-alt-en="Hero Elemental Nova skill animation" data-alt-pt="Animação da habilidade Nova Elemental do Herói" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><span class="badge cyan" data-en="Weapon Skill" data-pt="Habilidade de Arma">Weapon Skill</span><h3 id="preview-anim-hero-skill-nova-title" data-en="Skill: Elemental Nova" data-pt="Habilidade: Nova Elemental">Skill: Elemental Nova</h3><p class="tech-meta"><span data-en="Attack cycle:" data-pt="Ciclo de ataque:">Attack cycle:</span> 0.85s</p></div>
+    </div>
+
+    <div class="grid">
+      <div class="card searchable">
+        <h3 id="keybinds" data-en="Controls &amp; Quick Reference" data-pt="Controles &amp; Referência Rápida">Controls &amp; Quick Reference</h3>
+        <p><kbd>LMB</kbd> / <kbd>WASD</kbd>: <span data-en="Move &amp; Hold-to-Walk (or Touch &amp; Hold)" data-pt="Mover e Segurar para Andar (ou Toque Contínuo)">Move &amp; Hold-to-Walk (or Touch &amp; Hold)</span> &nbsp;|&nbsp; <kbd>RMB</kbd> / <kbd>F</kbd>: <span data-en="Interact / Attack" data-pt="Interagir / Atacar">Interact / Attack</span></p>
+        <p><kbd>Space</kbd>: <span data-en="Tactical Pause &amp; Battlefield Inspect" data-pt="Pausa Tática &amp; Inspeção">Tactical Pause &amp; Battlefield Inspect</span> &nbsp;|&nbsp; <kbd>1</kbd>/<kbd>2</kbd>: <span data-en="Active Weapon Skills" data-pt="Habilidades Ativas da Arma">Active Weapon Skills</span> &nbsp;|&nbsp; <kbd>X</kbd>: <span data-en="Cycle Druid Form" data-pt="Alternar Forma Druídica">Cycle Druid Form</span></p>
+        <p><kbd>B</kbd>: <span data-en="Unified Bag &amp; Equipment Paper Doll" data-pt="Mochila &amp; Paper Doll de Equipamento">Unified Bag &amp; Equipment Paper Doll</span> &nbsp;|&nbsp; <kbd>G</kbd>: <span data-en="Homestead Wardrobe / Field Accessories" data-pt="Guarda-Roupa do Sítio / Acessórios">Homestead Wardrobe / Field Accessories</span></p>
+        <p><kbd>F</kbd>: <span data-en="Toggle Torch / Stow Shield" data-pt="Alternar Tocha / Guardar Escudo">Toggle Torch / Stow Shield</span> &nbsp;|&nbsp; <kbd>H</kbd>: <span data-en="Quick-Eat Food" data-pt="Comer Rápido">Quick-Eat Food</span> &nbsp;|&nbsp; <kbd>J</kbd>: <span data-en="Journal" data-pt="Diário">Journal</span> &nbsp;|&nbsp; <kbd>K</kbd>: <span data-en="Skills" data-pt="Habilidades">Skills</span> &nbsp;|&nbsp; <kbd>T</kbd>: <span data-en="Trees" data-pt="Árvores">Trees</span> &nbsp;|&nbsp; <kbd>M</kbd>: <span data-en="Map" data-pt="Mapa">Map</span></p>
+      </div>
+      <div class="card searchable">
+        <h3 id="paper-doll-progression" data-en="Unified [B] Paper Doll &amp; Cozy Knockout" data-pt="Paper Doll Unificado [B] &amp; Desmaio Acolhedor">Unified [B] Paper Doll &amp; Cozy Knockout</h3>
+        <p data-en="Open [B] to view your Hero's equipped cape, headgear, shoulders, armor, dual primary/secondary weapons, shield/torch, and permanent Tool Belt beside your Backpack slots. If you ever drop to 0 HP on an expedition, you wake safely beside your Homestead bed keeping all gold, equipped gear, banked chest items, and blueprints." data-pt="Abra [B] para ver capa, elmo, ombreiras, armadura, armas primária/secundária, escudo/tocha e Cinto de Ferramentas ao lado da Mochila. Se cair a 0 de Vida numa expedição, você acorda em segurança na cama do Sítio mantendo ouro, equipamentos, itens do baú e projetos.">Open [B] to view your Hero's equipped cape, headgear, shoulders, armor, dual primary/secondary weapons, shield/torch, and permanent Tool Belt beside your Backpack slots. If you ever drop to 0 HP on an expedition, you wake safely beside your Homestead bed keeping all gold, equipped gear, banked chest items, and blueprints.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="combat-training" aria-labelledby="training-places">
+    <h2 id="training-places" data-en="The Four Weapon Training Dojos &amp; Weapon Masters (360°)" data-pt="Os Quatro Dojos de Armas &amp; Mestres de Treino (360°)">The Four Weapon Training Dojos &amp; Weapon Masters (360°)</h2>
+    <p class="subtitle" data-en="Beside four frontier outposts stand dedicated training grounds. Bring discovered Skill Scrolls to each Weapon Master to learn cross-weapon techniques and deepen your discipline." data-pt="Ao lado de quatro postos de fronteira erguem-se centros de treinamento dedicados. Leve Pergaminhos de Habilidade a cada Mestre de Armas para aprender novas técnicas.">Beside four frontier outposts stand dedicated training grounds. Bring discovered Skill Scrolls to each Weapon Master to learn cross-weapon techniques and deepen your discipline.</p>
+    <div class="dossier-grid">
+      <div id="gallery-sword-dojo" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Sword Dojo 360-degree turntable" data-aria-en="Toggle animated GIF: Sword Dojo 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Dojo da Espada"><img class="card-media" loading="lazy" src="assets/360/sword_dojo_cover.png" data-cover="assets/360/sword_dojo_cover.png" data-gif="assets/360/sword_dojo.gif" alt="Sword Dojo 360-degree turntable" data-alt-en="Sword Dojo 360-degree turntable" data-alt-pt="Vista 360° do Dojo da Espada" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge" data-en="Beside Pinecrest Outpost" data-pt="Ao lado do Posto Pinheiral">Beside Pinecrest Outpost</span>
+            <h3 id="dojo-sword-title" data-en="Sword Dojo" data-pt="Dojo da Espada">Sword Dojo</h3>
+            <p class="tech-meta"><strong data-en="Weapon Master:" data-pt="Mestre de Armas:">Weapon Master:</strong> <span data-en="Master Kenso (Crimson Cloak)" data-pt="Mestre Kenso (Manto Carmesim)">Master Kenso (Crimson Cloak)</span></p>
+            <p data-en="Sword family mastery — refines Longsword footwork and teaches non-native blade techniques from discovered skill scrolls." data-pt="Maestria em Espadas — refina o jogo de pés da Espada Longa e ensina técnicas extras a partir de pergaminhos de habilidade.">Sword family mastery — refines Longsword footwork and teaches non-native blade techniques from discovered skill scrolls.</p>
+          </div>
+        </div>
+      </div>
+      <div id="gallery-archery-range" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Archery Range 360-degree turntable" data-aria-en="Toggle animated GIF: Archery Range 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Campo de Arquearia"><img class="card-media" loading="lazy" src="assets/360/archery_range_cover.png" data-cover="assets/360/archery_range_cover.png" data-gif="assets/360/archery_range.gif" alt="Archery Range 360-degree turntable" data-alt-en="Archery Range 360-degree turntable" data-alt-pt="Vista 360° do Campo de Arquearia" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge" data-en="Beside Ironwatch Outpost (Valenhold Road)" data-pt="Ao lado do Posto Vigia-Férrea (Estrada de Valenhold)">Beside Ironwatch Outpost (Valenhold Road)</span>
+            <h3 id="dojo-archery-title" data-en="Archery Range" data-pt="Campo de Arquearia">Archery Range</h3>
+            <p class="tech-meta"><strong data-en="Weapon Master:" data-pt="Mestre de Armas:">Weapon Master:</strong> <span data-en="Master Lyra (Forest Cloak)" data-pt="Mestra Lyra (Manto Florestal)">Master Lyra (Forest Cloak)</span></p>
+            <p data-en="Bow family mastery — sharpens long-range draw discipline and unlocks scroll-taught volley and kiting techniques." data-pt="Maestria em Arcos — aprimora disparos de longo alcance e desbloqueia técnicas de chuva de flechas e mobilidade por pergaminhos.">Bow family mastery — sharpens long-range draw discipline and unlocks scroll-taught volley and kiting techniques.</p>
+          </div>
+        </div>
+      </div>
+      <div id="gallery-hammer-hall" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hammer Hall 360-degree turntable" data-aria-en="Toggle animated GIF: Hammer Hall 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Salão do Martelo"><img class="card-media" loading="lazy" src="assets/360/hammer_hall_cover.png" data-cover="assets/360/hammer_hall_cover.png" data-gif="assets/360/hammer_hall.gif" alt="Hammer Hall 360-degree turntable" data-alt-en="Hammer Hall 360-degree turntable" data-alt-pt="Vista 360° do Salão do Martelo" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge" data-en="Beside Frostgate Outpost (Frostwatch Road)" data-pt="Ao lado do Portão-Gélido (Estrada de Geada-Forte)">Beside Frostgate Outpost (Frostwatch Road)</span>
+            <h3 id="dojo-hammer-title" data-en="Hammer Hall" data-pt="Salão do Martelo">Hammer Hall</h3>
+            <p class="tech-meta"><strong data-en="Weapon Master:" data-pt="Mestre de Armas:">Weapon Master:</strong> <span data-en="Master Torin (Amber Cloak)" data-pt="Mestre Torin (Manto Âmbar)">Master Torin (Amber Cloak)</span></p>
+            <p data-en="Hammer family mastery — harnesses heavy stagger blows, shockwaves, and scroll-taught bastion cries." data-pt="Maestria em Martelos — domina golpes pesados de atordoamento, ondas de impacto e gritos defensivos aprendidos em pergaminhos.">Hammer family mastery — harnesses heavy stagger blows, shockwaves, and scroll-taught bastion cries.</p>
+          </div>
+        </div>
+      </div>
+      <div id="gallery-staff-sanctum" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Staff Sanctum 360-degree turntable" data-aria-en="Toggle animated GIF: Staff Sanctum 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Santuário do Cajado"><img class="card-media" loading="lazy" src="assets/360/staff_sanctum_cover.png" data-cover="assets/360/staff_sanctum_cover.png" data-gif="assets/360/staff_sanctum.gif" alt="Staff Sanctum 360-degree turntable" data-alt-en="Staff Sanctum 360-degree turntable" data-alt-pt="Vista 360° do Santuário do Cajado" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <span class="badge" data-en="Beside Sunwatch Outpost (Sunspire Road)" data-pt="Ao lado do Posto Vigia-Solar (Estrada de Soláris)">Beside Sunwatch Outpost (Sunspire Road)</span>
+            <h3 id="dojo-staff-title" data-en="Staff Sanctum" data-pt="Santuário do Cajado">Staff Sanctum</h3>
+            <p class="tech-meta"><strong data-en="Weapon Master:" data-pt="Mestre de Armas:">Weapon Master:</strong> <span data-en="Master Veyra (Plum Cloak)" data-pt="Mestra Veyra (Manto Ameixa)">Master Veyra (Plum Cloak)</span></p>
+            <p data-en="Staff family mastery — channels arcane and elemental focus skills from scrolls across frost and ember staves." data-pt="Maestria em Cajados — canaliza habilidades arcanas e elementais de pergaminhos para cajados de gelo e brasas.">Staff family mastery — channels arcane and elemental focus skills from scrolls across frost and ember staves.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="combat-weapons" aria-labelledby="weapons">
+    <h2 id="weapons" data-en="Core Arsenal &amp; Gear Progression" data-pt="Arsenal Principal &amp; Progressão de Equipamento">Core Arsenal &amp; Gear Progression</h2>
+    <p class="subtitle" data-en="Weapons temper from Lv.1 up to Lv.3 at Kael's Willowbrook smithy — and up to Lv.4 Steel (+25% Armor Pierce) and Lv.5 Runic (-10% Skill Cooldown + glow) exclusively at the Dwarven Runesmith." data-pt="As armas são temperadas do Nv.1 ao Nv.3 na forja de Kael em Salgueiral — e chegam ao Nv.4 Aço (+25% Perfuração) e Nv.5 Rúnico (-10% Recarga + brilho) exclusivamente no Forjador Rúnico Anão.">Weapons temper from Lv.1 up to Lv.3 at Kael's Willowbrook smithy — and up to Lv.4 Steel (+25% Armor Pierce) and Lv.5 Runic (-10% Skill Cooldown + glow) exclusively at the Dwarven Runesmith.</p>
+    <table class="searchable">
+      <thead>
+        <tr>
+          <th scope="col" data-en="Weapon" data-pt="Arma">Weapon</th>
+          <th scope="col" data-en="Base DMG / Range" data-pt="Dano Base / Alcance">Base DMG / Range</th>
+          <th scope="col" data-en="Where Found" data-pt="Onde Obter">Where Found</th>
+          <th scope="col" data-en="Signature Skills ([1] / [2])" data-pt="Habilidades ([1] / [2])">Signature Skills ([1] / [2])</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="weapon-longsword"><td><a class="table-link" href="bestiary.html#anim-hero-longsword" data-en="Longsword" data-pt="Espada Longa">Longsword</a></td><td>18 · 2.9m</td><td data-en="Homestead Workbench (Act I Starter)" data-pt="Bancada do Sítio (Inicial Ato I)">Homestead Workbench (Act I Starter)</td><td data-en="Sweeping Cleave, Guard Dash" data-pt="Corte Amplo, Investida de Guarda">Sweeping Cleave, Guard Dash</td></tr>
+        <tr id="weapon-hunter_bow"><td><a class="table-link" href="bestiary.html#anim-hero-bow" data-en="Hunter Bow" data-pt="Arco de Caçador">Hunter Bow</a></td><td>15 · 11.5m</td><td data-en="Bram&#x27;s Armory" data-pt="Armaria do Bram">Bram&#x27;s Armory</td><td data-en="Piercing Arrow, Volley Rain (Slow)" data-pt="Flecha Perfurante, Chuva de Flechas (Lentidão)">Piercing Arrow, Volley Rain (Slow)</td></tr>
+        <tr id="weapon-glacier_staff"><td><a class="table-link" href="bestiary.html#anim-hero-ice-staff" data-en="Glacier Staff" data-pt="Cajado Glacial">Glacier Staff</a></td><td>16 · 10.5m</td><td data-en="Willowbrook Magic Guild" data-pt="Guilda Mágica de Salgueiral">Willowbrook Magic Guild</td><td data-en="Ice Nova (Slow), Arcane Bolt" data-pt="Nova de Gelo (Lentidão), Disparo Arcano">Ice Nova (Slow), Arcane Bolt</td></tr>
+        <tr id="weapon-forge_hammer"><td><a class="table-link" href="bestiary.html#anim-hero-hammer" data-en="Forge Hammer" data-pt="Martelo de Forja">Forge Hammer</a></td><td>26 · 3.0m</td><td data-en="Willowbrook Ironwrights" data-pt="Guilda dos Ferreiros de Salgueiral">Willowbrook Ironwrights</td><td data-en="Ground Slam (Stun), Fortify Cry (Heal + Repair)" data-pt="Impacto Sísmico (Atordoar), Grito Fortificante (Cura + Reparo)">Ground Slam (Stun), Fortify Cry (Heal + Repair)</td></tr>
+      </tbody>
+    </table>
+    <details id="weapons-relic-vault" class="spoiler-vault">
+      <summary>
+        <span data-en="Spoiler Vault — Elemental Crypt Floor 3 Relic Weapons (4)" data-pt="Cofre de Spoilers — Armas Relíquia Elementais de Cripta A3 (4)">Spoiler Vault — Elemental Crypt Floor 3 Relic Weapons (4)</span>
+        <span class="spoiler-hint" data-en="Reveal relics" data-pt="Revelar relíquias">Reveal relics</span>
+      </summary>
+    <table class="searchable">
+      <thead>
+        <tr>
+          <th scope="col" data-en="Weapon" data-pt="Arma">Weapon</th>
+          <th scope="col" data-en="Base DMG / Range" data-pt="Dano Base / Alcance">Base DMG / Range</th>
+          <th scope="col" data-en="Where Found" data-pt="Onde Obter">Where Found</th>
+          <th scope="col" data-en="Signature Skills ([1] / [2])" data-pt="Habilidades ([1] / [2])">Signature Skills ([1] / [2])</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr id="weapon-flamebrand"><td><span class="badge amber" data-en="FIRE" data-pt="FOGO">FIRE</span><a class="table-link" href="bestiary.html#anim-hero-fire-sword" data-en="Flamebrand" data-pt="Lâmina Flamejante (Flamebrand)">Flamebrand</a></td><td>27 · 3.1m</td><td data-en="Regional Crypt Floor 3 Boss Chest (Lv.3 Relic)" data-pt="Baú de Chefe da Cripta Regional A3 (Relíquia Nv.3)">Regional Crypt Floor 3 Boss Chest (Lv.3 Relic)</td><td data-en="Blazing Slash, Inferno Ring" data-pt="Talho Ardente, Anel Infernal">Blazing Slash, Inferno Ring</td></tr>
+        <tr id="weapon-frostfang_blade"><td><span class="badge cyan" data-en="FROST" data-pt="GELO">FROST</span><a class="table-link" href="bestiary.html#anim-hero-frost-blade" data-en="Frostfang Blade" data-pt="Lâmina Presa-Gélida (Frostfang)">Frostfang Blade</a></td><td>26 · 3.0m</td><td data-en="Regional Crypt Floor 3 Boss Chest (Lv.3 Relic)" data-pt="Baú de Chefe da Cripta Regional A3 (Relíquia Nv.3)">Regional Crypt Floor 3 Boss Chest (Lv.3 Relic)</td><td data-en="Rime Cut (Slow), Glacial Wave (Stun/Slow)" data-pt="Corte de Geada (Lentidão), Onda Glacial (Atordoar/Lentidão)">Rime Cut (Slow), Glacial Wave (Stun/Slow)</td></tr>
+        <tr id="weapon-thunderblade"><td><span class="badge" data-en="THUNDER" data-pt="TROVÃO">THUNDER</span><a class="table-link" href="bestiary.html#anim-hero-thunder-sword" data-en="Thunderblade" data-pt="Lâmina do Trovão (Thunderblade)">Thunderblade</a></td><td>28 · 3.1m</td><td data-en="Regional Crypt Floor 3 Boss Chest (Lv.3 Relic)" data-pt="Baú de Chefe da Cripta Regional A3 (Relíquia Nv.3)">Regional Crypt Floor 3 Boss Chest (Lv.3 Relic)</td><td data-en="Chain Lightning, Storm Surge (Stun)" data-pt="Raio em Cadeia, Surto Tempestuoso (Atordoar)">Chain Lightning, Storm Surge (Stun)</td></tr>
+        <tr id="weapon-ember_staff"><td><span class="badge amber" data-en="FIRE" data-pt="FOGO">FIRE</span><a class="table-link" href="bestiary.html#anim-hero-fire-staff" data-en="Ember Staff" data-pt="Cajado das Brasas (Ember Staff)">Ember Staff</a></td><td>24 · 11.0m</td><td data-en="Regional Crypt Floor 3 Boss Chest (Lv.3 Relic)" data-pt="Baú de Chefe da Cripta Regional A3 (Relíquia Nv.3)">Regional Crypt Floor 3 Boss Chest (Lv.3 Relic)</td><td data-en="Fireball Volley, Meteor Cleave" data-pt="Salva de Bolas de Fogo, Fenda Meteórica">Fireball Volley, Meteor Cleave</td></tr>
+      </tbody>
+    </table>
+    </details>
+  </section>
+
+  <section id="combat-taxonomy" aria-labelledby="item-taxonomy">
+    <h2 id="item-taxonomy" data-en="Equipment Slots, Armors &amp; Dungeon Loot Rules" data-pt="Espaços de Equipamento, Armaduras &amp; Saques de Masmorra">Equipment Slots, Armors &amp; Dungeon Loot Rules</h2>
+    <div class="grid">
+      <div class="card searchable">
+        <h3 id="rangers-jerkin"><span data-en="Ranger&#x27;s Jerkin" data-pt="Gibão de Patrulheiro">Ranger&#x27;s Jerkin</span> <span class="badge" data-en="Leather · Workbench" data-pt="Couro · Bancada">Leather · Workbench</span></h3>
+        <p data-en="+4 DEF, +15 Max HP, +0.55 Speed — crafted at Homestead Workbench; +35% stats &amp; new 3D pauldrons at Lv.2 Kael / Masterwork Lv.3 Dwarven Forge." data-pt="+4 DEF, +15 Vida Máx, +0.55 Vel. — criada na Bancada do Sítio; +35% atributos e ombreiras 3D no Nv.2 Kael / Nível 3 Obra-Prima exclusivo do Forjador Anão.">+4 DEF, +15 Max HP, +0.55 Speed — crafted at Homestead Workbench; +35% stats &amp; new 3D pauldrons at Lv.2 Kael / Masterwork Lv.3 Dwarven Forge.</p>
+      </div>
+      <div class="card searchable">
+        <h3 id="ironwright-plate"><span data-en="Ironwright Plate" data-pt="Couraça dos Ferreiros">Ironwright Plate</span> <span class="badge" data-en="Iron · Kael Blueprint" data-pt="Ferro · Projeto do Kael">Iron · Kael Blueprint</span></h3>
+        <p data-en="+8 DEF, +35 Max HP, +3 ATK — unlocked via Kael&#x27;s Iron Forge quest (iron_armor_bp); heavy armored plate with gilded gauntlets &amp; runes at Lv.3." data-pt="+8 DEF, +35 Vida Máx, +3 ATQ — desbloqueada pela missão Forja de Ferro do Kael (iron_armor_bp); placas pesadas com manoplas douradas e runas no Nv.3.">+8 DEF, +35 Max HP, +3 ATK — unlocked via Kael&#x27;s Iron Forge quest (iron_armor_bp); heavy armored plate with gilded gauntlets &amp; runes at Lv.3.</p>
+      </div>
+      <div class="card searchable">
+        <h3 id="steel-bastion"><span data-en="Steel Bastion" data-pt="Bastião de Aço">Steel Bastion</span> <span class="badge" data-en="Steel · Pinecrest Blueprint" data-pt="Aço · Projeto de Pinheiral">Steel · Pinecrest Blueprint</span></h3>
+        <p data-en="+12 DEF, +55 Max HP, +5 ATK — unlocked via steel_forging_bp (Pinecrest Inn Crypt); gunmetal steel plates, visored helm at Lv.2, and cyan runic crest at Lv.3." data-pt="+12 DEF, +55 Vida Máx, +5 ATQ — desbloqueada pelo projeto steel_forging_bp (Cripta de Pinheiral); placas de aço temperado, elmo no Nv.2 e crista rúnica no Nv.3.">+12 DEF, +55 Max HP, +5 ATK — unlocked via steel_forging_bp (Pinecrest Inn Crypt); gunmetal steel plates, visored helm at Lv.2, and cyan runic crest at Lv.3.</p>
+      </div>
+    </div>
+    <details id="armors-spoiler-vault" class="spoiler-vault">
+      <summary>
+        <span data-en="Spoiler Vault — Deep Crypt Floor 3 Armor" data-pt="Cofre de Spoilers — Armadura das Profundezas da Cripta A3">Spoiler Vault — Deep Crypt Floor 3 Armor</span>
+        <span class="spoiler-hint" data-en="Reveal" data-pt="Revelar">Reveal</span>
+      </summary>
+    <div class="grid">
+      <div class="card searchable">
+        <h3 id="shadow-mantle"><span data-en="Shadow Mantle" data-pt="Manto Sombrio">Shadow Mantle</span> <span class="badge" data-en="Magic · Crypt/Forge" data-pt="Magia · Cripta/Forja">Magic · Crypt/Forge</span></h3>
+        <p data-en="+6 DEF, +25 Max HP, +7 ATK, +0.65 Speed — spectral assassin cloak claimed from Crypt Floor 3 with horned crest at Lv.3." data-pt="+6 DEF, +25 Vida Máx, +7 ATQ, +0.65 Vel. — manto espectral obtido no Andar 3 da Cripta com elmo alado no Nv.3.">+6 DEF, +25 Max HP, +7 ATK, +0.65 Speed — spectral assassin cloak claimed from Crypt Floor 3 with horned crest at Lv.3.</p>
+      </div>
+    </div>
+    </details>
+    <table class="searchable">
+      <thead>
+        <tr>
+          <th scope="col" data-en="Category" data-pt="Categoria">Category</th>
+          <th scope="col" data-en="Storage &amp; Field Swapping" data-pt="Armazenamento &amp; Troca em Campo">Storage &amp; Field Swapping</th>
+          <th scope="col" data-en="Upgrade &amp; Squad Rules" data-pt="Regras de Melhoria &amp; Esquadrão">Upgrade &amp; Squad Rules</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-en="Tools (Axe, Pickaxe, Rod)" data-pt="Ferramentas (Machado, Picareta, Vara)">Tools (Axe, Pickaxe, Rod)</td>
+          <td data-en="Permanent shared Tool Belt; unlocked bare-handed from fallen branches at Old-pa's Workbench." data-pt="Cinto permanente compartilhado; criadas a partir de galhos caídos na Bancada do Vovô.">Permanent shared Tool Belt; unlocked bare-handed from fallen branches at Old-pa's Workbench.</td>
+          <td data-en="Lv.1 Wood → Lv.2 Stone → Lv.3 Iron (Kael) → Lv.4 Masterwork + 1 Realm Imbue." data-pt="Nv.1 Madeira → Nv.2 Pedra → Nv.3 Ferro (Kael) → Nv.4 Obra-Prima + 1 Encantamento.">Lv.1 Wood → Lv.2 Stone → Lv.3 Iron (Kael) → Lv.4 Masterwork + 1 Realm Imbue.</td>
+        </tr>
+        <tr>
+          <td data-en="Weapons, Armor, Shield &amp; Torch" data-pt="Armas, Armadura, Escudo &amp; Tocha">Weapons, Armor, Shield &amp; Torch</td>
+          <td data-en="Managed at the Homestead Wardrobe &amp; [B] Paper Doll; dual Primary/Secondary weapon swap; [F] toggles Torch." data-pt="Gerenciados no Guarda-Roupa e Paper Doll [B]; troca Primária/Secundária; [F] alterna Tocha.">Managed at the Homestead Wardrobe &amp; [B] Paper Doll; dual Primary/Secondary weapon swap; [F] toggles Torch.</td>
+          <td data-en="Craft duplicate Gear Copies (up to 1 + Housing Level, max 4) for companions; Squad auto-carries Torch when Hero holds Shield." data-pt="Crie Cópias (até 1 + Nível da Casa, máx. 4) para companheiros; Esquadrão leva Tocha automática se Herói usar Escudo.">Craft duplicate Gear Copies (up to 1 + Housing Level, max 4) for companions; Squad auto-carries Torch when Hero holds Shield.</td>
+        </tr>
+        <tr>
+          <td data-en="Accessories (Head, Shoulders, Cape, Chest)" data-pt="Acessórios (Cabeça, Ombros, Capa, Peito)">Accessories (Head, Shoulders, Cape, Chest)</td>
+          <td data-en="Stored in Backpack; swappable anytime in the field via [B] or [G]." data-pt="Guardados na Mochila; trocáveis em campo a qualquer hora por [B] ou [G].">Stored in Backpack; swappable anytime in the field via [B] or [G].</td>
+          <td data-en="Grant exploration &amp; combat perks (aquatic/flight capes, crowns, pauldrons) for Hero or Companions." data-pt="Concedem bônus de exploração e combate (capas aquáticas/voo, coroas, ombreiras).">Grant exploration &amp; combat perks (aquatic/flight capes, crowns, pauldrons) for Hero or Companions.</td>
+        </tr>
+        <tr>
+          <td data-en="Dungeon Chest Tiers" data-pt="Baús de Masmorra">Dungeon Chest Tiers</td>
+          <td data-en="Stackable supplies in Backpack &amp; safe Homestead Chest." data-pt="Suprimentos empilháveis na Mochila e no Baú seguro do Sítio.">Stackable supplies in Backpack &amp; safe Homestead Chest.</td>
+          <td data-en="Floors 1 &amp; 2 reward gold and consumables; Floor 3 boss chests grant 1 signature Relic or Blueprint per regional crypt." data-pt="Andares 1 e 2 dão ouro e consumíveis; baús de chefe no Andar 3 concedem 1 Relíquia ou Projeto exclusivo por cripta.">Floors 1 &amp; 2 reward gold and consumables; Floor 3 boss chests grant 1 signature Relic or Blueprint per regional crypt.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="combat-trees" aria-labelledby="evolution-trees">
+    <h2 id="evolution-trees" data-en="4-Path Evolution Synergies ([T]) &amp; Druid Beast Forms ([X])" data-pt="Sinergias de Evolução em 4 Caminhos ([T]) &amp; Formas Druídicas ([X])">4-Path Evolution Synergies ([T]) &amp; Druid Beast Forms ([X])</h2>
+    <p class="subtitle" data-en="Broad Wayfaring, Craft &amp; Defense, and Commerce trees are open from the start — earning a realm's friendship unlocks its capstone synergy, while Elder Sylvan's Circle teaches timed animal metamorphoses." data-pt="Os caminhos de Exploração, Forja/Defesa e Comércio estão abertos desde o início — a amizade com cada reino libera sua sinergia máxima, enquanto o Círculo Druida ensina metamorfoses animais temporárias.">Broad Wayfaring, Craft &amp; Defense, and Commerce trees are open from the start — earning a realm's friendship unlocks its capstone synergy, while Elder Sylvan's Circle teaches timed animal metamorphoses.</p>
+    <div class="grid">
+      <div id="tree-elven" class="card elven searchable">
+        <span class="badge green" data-en="ELVEN WAYFARER PATH" data-pt="CAMINHO ÉLFICO DO ANDARILHO">ELVEN WAYFARER PATH</span>
+        <ul>
+          <li><strong data-en="Swift Hands:" data-pt="Mãos Ágeis:">Swift Hands:</strong> <span data-en="+25% gather speed" data-pt="+25% velocidade de coleta">+25% gather speed</span></li>
+          <li><strong data-en="Trail Resilience:" data-pt="Resiliência da Trilha:">Trail Resilience:</strong> <span data-en="+30 Max HP" data-pt="+30 Vida Máx">+30 Max HP</span></li>
+          <li><strong data-en="Starlight Satchel:" data-pt="Bolsa Luz-Estelar:">Starlight Satchel:</strong> <span data-en="+2 Bag slots &amp; +50% Food Healing" data-pt="+2 espaços na Mochila e +50% Cura de Alimentos">+2 Bag slots &amp; +50% Food Healing</span></li>
+          <li><strong data-en="Veteran Technique:" data-pt="Técnica Veterana:">Veteran Technique:</strong> <span data-en="+20% Hero &amp; Squad DMG" data-pt="+20% Dano do Herói e Esquadrão">+20% Hero &amp; Squad DMG</span></li>
+          <li><strong data-en="Sylvan Shift (Glade Capstone):" data-pt="Troca Silvana (Ápice do Bosque):">Sylvan Shift (Glade Capstone):</strong> <span data-en="Shifting from Wolf/Hawk or landing Bow/Frost hits empowers next strike +30%!" data-pt="Alternar de Lobo/Falcão ou acertar Arco/Gelo fortalece o próximo golpe em +30%!">Shifting from Wolf/Hawk or landing Bow/Frost hits empowers next strike +30%!</span></li>
+        </ul>
+      </div>
+      <div id="tree-dwarven" class="card dwarven searchable">
+        <span class="badge amber" data-en="DWARVEN FORGE-HEART PATH" data-pt="CAMINHO ANÃO CORAÇÃO-DA-FORJA">DWARVEN FORGE-HEART PATH</span>
+        <ul>
+          <li><strong data-en="Solid Joinery:" data-pt="Carpintaria Sólida:">Solid Joinery:</strong> <span data-en="+30% Fence &amp; Tower HP" data-pt="+30% Vida de Cercas e Torres">+30% Fence &amp; Tower HP</span></li>
+          <li><strong data-en="Coordinated Chores:" data-pt="Tarefas Coordenadas:">Coordinated Chores:</strong> <span data-en="+40% passive Chore yield" data-pt="+40% rendimento passivo das Tarefas">+40% passive Chore yield</span></li>
+          <li><strong data-en="Garrison Drills:" data-pt="Treino de Guarnição:">Garrison Drills:</strong> <span data-en="+25% Tower DMG &amp; reload speed" data-pt="+25% Dano e recarga das Torres">+25% Tower DMG &amp; reload speed</span></li>
+          <li><strong data-en="Chartered Bastion:" data-pt="Bastião Fortificado:">Chartered Bastion:</strong> <span data-en="+25% wave &amp; Auto-Resolve defense" data-pt="+25% defesa em ondas e Resolução Automática">+25% wave &amp; Auto-Resolve defense</span></li>
+          <li><strong data-en="Elemental Shatter (Hold Capstone):" data-pt="Estilhaçar Elemental (Ápice da Fortaleza):">Elemental Shatter (Hold Capstone):</strong> <span data-en="Fire &amp; Thunder deal +30% Shatter DMG to Chilled/Stunned foes!" data-pt="Fogo e Trovão causam +30% de Dano Estilhaçante em inimigos Congelados/Atordoados!">Fire &amp; Thunder deal +30% Shatter DMG to Chilled/Stunned foes!</span></li>
+        </ul>
+      </div>
+      <div id="tree-gnomish" class="card gnomish searchable">
+        <span class="badge cyan" data-en="GNOMISH TINKER &amp; TRADE PATH" data-pt="CAMINHO GNÔMICO DE ENGENHO &amp; COMÉRCIO">GNOMISH TINKER &amp; TRADE PATH</span>
+        <ul>
+          <li><strong data-en="Fair Scale Sense:" data-pt="Senso de Balança Justa:">Fair Scale Sense:</strong> <span data-en="+15% Town barter leverage" data-pt="+15% vantagem de barganha nas cidades">+15% Town barter leverage</span></li>
+          <li><strong data-en="Town Criers:" data-pt="Arautos da Praça:">Town Criers:</strong> <span data-en="Higher stall Buzz &amp; margins" data-pt="Maior fama e margem nas barracas">Higher stall Buzz &amp; margins</span></li>
+          <li><strong data-en="Deep Cellar Ledger:" data-pt="Livro-Caixa da Adega:">Deep Cellar Ledger:</strong> <span data-en="8h offline stall sales window" data-pt="Janela de 8h de vendas offline na barraca">8h offline stall sales window</span></li>
+          <li><strong data-en="Guild Patronage:" data-pt="Patronato da Guilda:">Guild Patronage:</strong> <span data-en="Buyers accept +20% stall prices" data-pt="Compradores aceitam preços +20% maiores">Buyers accept +20% stall prices</span></li>
+          <li><strong data-en="Alchemical Overdrive (Hollow Capstone):" data-pt="Sobrecarga Alquímica (Ápice da Toca):">Alchemical Overdrive (Hollow Capstone):</strong> <span data-en="-15% Skill CDs + eating Food grants 20s +20% Speed &amp; +20% DMG!" data-pt="-15% Recarga de Skills + comer concede 20s de +20% Velocidade e +20% Dano!">-15% Skill CDs + eating Food grants 20s +20% Speed &amp; +20% DMG!</span></li>
+        </ul>
+      </div>
+      <div id="tree-druid" class="card druid searchable">
+        <span class="badge violet" data-en="DRUID CIRCLE SHAPESHIFTING" data-pt="METAMORFOSE DO CÍRCULO DRUIDA">DRUID CIRCLE SHAPESHIFTING</span>
+        <ul>
+          <li><strong data-en="Timber Wolf (45s · 1 Moonshard, 2 Wolf Pelt):" data-pt="Lobo Cinzento (45s · 1 Estilhaço, 2 Peles de Lobo):">Timber Wolf (45s · 1 Moonshard, 2 Wolf Pelt):</strong> <span data-en="+45% Speed, 75 Form HP, Feral Pounce &amp; Pack Howl" data-pt="+45% Velocidade, 75 Vida da Forma, Salto Feral e Uivo da Matilha">+45% Speed, 75 Form HP, Feral Pounce &amp; Pack Howl</span></li>
+          <li><strong data-en="Grizzly Bear (40s · 2 Moonshard, 2 Bear Pelt):" data-pt="Urso Pardo (40s · 2 Estilhaços, 2 Peles de Urso):">Grizzly Bear (40s · 2 Moonshard, 2 Bear Pelt):</strong> <span data-en="165 Form HP, 38% DEF, Crushing Maul &amp; Earth Slam (Stun)" data-pt="165 Vida da Forma, 38% DEF, Patada Esmagadora e Impacto Terrestre (Atordoar)">165 Form HP, 38% DEF, Crushing Maul &amp; Earth Slam (Stun)</span></li>
+          <li><strong data-en="Golden Hawk (30s · 2 Moonshard, 2 Eagle Feather):" data-pt="Falcão Dourado (30s · 2 Estilhaços, 2 Penas de Águia):">Golden Hawk (30s · 2 Moonshard, 2 Eagle Feather):</strong> <span data-en="+72% Flying over rivers &amp; walls, Sky Dive &amp; Gale Wing!" data-pt="+72% Voo sobre rios e muralhas, Mergulho Celeste e Vento de Vendaval!">+72% Flying over rivers &amp; walls, Sky Dive &amp; Gale Wing!</span></li>
+        </ul>
+      </div>
+    </div>
+    <details id="druid-dragon-vault" class="spoiler-vault">
+      <summary>
+        <span data-en="Spoiler Vault — Late-Game Dragon Metamorphoses (2)" data-pt="Cofre de Spoilers — Metamorfoses Dracônicas Avançadas (2)">Spoiler Vault — Late-Game Dragon Metamorphoses (2)</span>
+        <span class="spoiler-hint" data-en="Reveal dragon forms" data-pt="Revelar formas de dragão">Reveal dragon forms</span>
+      </summary>
+      <div class="card druid searchable">
+        <ul>
+          <li><strong data-en="Water Dragon (35s · Aquatic Late-Game Form):" data-pt="Dragão d&#x27;Água (35s · Forma Aquática Avançada):">Water Dragon (35s · Aquatic Late-Game Form):</strong> <span data-en="185 Form HP, 24% DEF, 10.5m Ice ranged strikes, Tidal Bolt &amp; Maelstrom Surge" data-pt="185 Vida da Forma, 24% DEF, ataques de Gelo a 10.5m, Disparo das Marés e Turbilhão">185 Form HP, 24% DEF, 10.5m Ice ranged strikes, Tidal Bolt &amp; Maelstrom Surge</span></li>
+          <li><strong data-en="Starfire Dragon (20s · 3 Moonshard, 2 Dragon Scale):" data-pt="Dragão Estelar (20s · 3 Estilhaços, 2 Escamas de Dragão):">Starfire Dragon (20s · 3 Moonshard, 2 Dragon Scale):</strong> <span data-en="220 Form HP, 30% DEF, Flying, Fire Breath &amp; Wing Tempest" data-pt="220 Vida da Forma, 30% DEF, Voo, Sopro de Fogo e Tempestade de Asas">220 Form HP, 30% DEF, Flying, Fire Breath &amp; Wing Tempest</span></li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <section id="combat-dungeons-defenses" aria-labelledby="dungeons-defenses-heading">
+    <h2 id="dungeons-defenses-heading" data-en="Tactical Crypts &amp; Player-Paced Valley Defense" data-pt="Criptas Táticas &amp; Defesa do Vale no Seu Ritmo">Tactical Crypts &amp; Player-Paced Valley Defense</h2>
+    <div class="dossier-grid">
+      <div class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-cyan" role="img" aria-label="Defense Towers 360-degree turntable (Capture pending · Wave 8 · Defense Towers Lv.1–3)" data-aria-en="Defense Towers 360-degree turntable (Capture pending · Wave 8 · Defense Towers Lv.1–3)" data-aria-pt="Vista 360° das Torres de Defesa (Captura pendente · Wave 8 · Defense Towers Lv.1–3)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#67d4f5"><path d="M10 39V15h5v4h4v-4h10v4h4v-4h5v24H10zM20 39v-9a4 4 0 0 1 8 0v9" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Valley Watchtowers (Arrow, Ballista, Frost &amp; Runic)" data-pt="Torres de Defesa (Flecha, Balista, Gelo &amp; Rúnica)">Valley Watchtowers (Arrow, Ballista, Frost &amp; Runic)</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 8 · Defense Towers Lv.1–3" data-pt="Captura pendente · Wave 8 · Defense Towers Lv.1–3">Capture pending · Wave 8 · Defense Towers Lv.1–3</span></div></div>
+          <div>
+            <span class="badge amber" data-en="PLAYER-PACED TOWER DEFENSE" data-pt="DEFESA NO SEU RITMO">PLAYER-PACED TOWER DEFENSE</span>
+            <h3 id="valley-defense" data-en="Valley Choke-Points, Guild Towers &amp; Zero Loss" data-pt="Entradas do Vale, Torres de Guilda &amp; Zero Perda Permanente">Valley Choke-Points, Guild Towers &amp; Zero Loss</h3>
+            <p data-en="Fortify valley and town entrances with Wooden Fences, Arrow Watchtowers, Ironwright Ballista Towers, Magic Frost Towers, or Runic Bastions. Fight alongside your towers and upgrade mid-wave using Tactical Pause — or choose Auto-Resolve with zero permanent building destruction." data-pt="Fortifique entradas do vale e cidades com Cercas, Torres de Flecha, Balistas dos Ferreiros, Torres de Gelo Mágicas ou Bastiões Rúnicos. Lute junto às torres melhorando-as durante a onda com Pausa Tática — ou escolha Resolução Automática sem perda permanente.">Fortify valley and town entrances with Wooden Fences, Arrow Watchtowers, Ironwright Ballista Towers, Magic Frost Towers, or Runic Bastions. Fight alongside your towers and upgrade mid-wave using Tactical Pause — or choose Auto-Resolve with zero permanent building destruction.</p>
+          </div>
+        </div>
+      </div>
+      <div class="card searchable">
+        <span class="badge violet" data-en="TACTICAL CRYPTS" data-pt="CRIPTAS TÁTICAS">TACTICAL CRYPTS</span>
+        <h3 id="dungeon-rooms-cover" data-en="7×7–10×10 Crypt Rooms, Line-of-Sight &amp; Destructible Cover" data-pt="Salas de Cripta 7×7–10×10, Linha de Visão &amp; Cobertura Destrutível">7×7–10×10 Crypt Rooms, Line-of-Sight &amp; Destructible Cover</h3>
+        <p data-en="Regional 3-floor crypts feature expansive stone chambers hung with chains and stalactites, where wooden crates and barricades block enemy Line-of-Sight until shattered by weapon swings or charging brutes — dropping bonus coins and supplies." data-pt="Criptas regionais de 3 andares trazem câmaras amplas com correntes e estalactites, onde caixotes e barricadas bloqueiam a Linha de Visão inimiga até serem despedaçados — soltando moedas e suprimentos.">Regional 3-floor crypts feature expansive stone chambers hung with chains and stalactites, where wooden crates and barricades block enemy Line-of-Sight until shattered by weapon swings or charging brutes — dropping bonus coins and supplies.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span data-en="North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))" data-pt="North Star — Guia Ilustrado do Mundo &amp; Companheiro de Campo · Sincronizado com north-star-game (beta v0.9.0 (etapa 657))">North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))</span>
+</footer>
+
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/codex.js"></script>
+</body>
+</html>

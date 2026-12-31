@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>North Star — Illustrated World Guide</title>
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="hub">
+<a class="skip-link" href="#main-content" data-en="Skip to main content" data-pt="Pular para o conteúdo principal">Skip to main content</a>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <a class="brand-link" href="index.html">
+        <h1 data-en="NORTH STAR — Illustrated World Guide" data-pt="NORTH STAR — Guia Ilustrado do Mundo">NORTH STAR — Illustrated World Guide</h1>
+      </a>
+      <p data-en="Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure" data-pt="Reconstrua o sítio do Vovô no vale, reconecte reinos isolados e domine a aventura tática em esquadrão">Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure</p>
+    </div>
+    <div class="controls">
+      <input id="searchBox" type="search" aria-label="Search world guide" placeholder="Search places, people, weapons, creatures..." />
+      <button id="btnSpoilers" type="button" class="spoiler-btn" aria-pressed="false" data-en="Spoilers: Hidden" data-pt="Spoilers: Ocultos">Spoilers: Hidden</button>
+      <button id="btnEn" type="button" class="lang-btn active" aria-pressed="true">English</button>
+      <button id="btnPt" type="button" class="lang-btn" aria-pressed="false">Português (BR)</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="World guide sections">
+  <a class="tab-link active" data-section="hub" href="index.html" aria-current="page"><span data-en="Overview" data-pt="Visão Geral">Overview</span></a>
+  <a class="tab-link" data-section="world" href="world.html"><span data-en="World &amp; Places" data-pt="Mundo &amp; Lugares">World &amp; Places</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="story" href="story.html"><span data-en="Story &amp; People" data-pt="História &amp; Pessoas">Story &amp; People</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="economy" href="economy.html"><span data-en="Homestead &amp; Trade" data-pt="Sítio &amp; Comércio">Homestead &amp; Trade</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="combat" href="combat.html"><span data-en="Combat, Gear &amp; Training" data-pt="Combate, Equip. &amp; Treino">Combat, Gear &amp; Training</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="bestiary" href="bestiary.html"><span data-en="Creatures &amp; Factions" data-pt="Criaturas &amp; Facções">Creatures &amp; Factions</span><span class="tab-hit-badge" hidden>0</span></a>
+</nav>
+
+<main id="main-content">
+  <section id="cross-search-panel" class="cross-search-panel" hidden aria-live="polite">
+    <div class="cross-search-header">
+      <strong id="cross-search-title" data-en="Matches across the World Guide" data-pt="Resultados no Guia do Mundo">Matches across the World Guide</strong>
+      <button id="btnClearSearch" type="button" class="pill-btn" data-en="Clear search" data-pt="Limpar busca">Clear search</button>
+    </div>
+    <div id="cross-search-results" class="cross-search-results"></div>
+  </section>
+
+  <section id="hub-hero" aria-labelledby="hero-pitch-heading">
+    <div class="hero-banner">
+      <div>
+        <span class="hero-eyebrow" data-en="ISOMETRIC FANTASY STRATEGY RPG" data-pt="RPG TÁTICO ISOMÉTRICO DE FANTASIA">ISOMETRIC FANTASY STRATEGY RPG</span>
+        <h2 id="hero-pitch-heading" data-en="A Quiet Valley Behind a Wolf Gap — and a Broader World Waiting Beyond" data-pt="Um Vale Tranquilo Atrás da Passagem dos Lobos — e um Mundo Vasto Além">A Quiet Valley Behind a Wolf Gap — and a Broader World Waiting Beyond</h2>
+        <p class="hero-lead" data-en="North Star blends real-time open-world squad adventure and tactical pause with relaxed homestead crafting, live market stalls, and player-paced valley defense. You inherit Old-pa's overgrown clearing at the western mouth of the Quiet Valley — mend what fell into ruin, step through the east gap, and reconnect peoples separated for generations by fear and closed borders." data-pt="North Star combina exploração em tempo real com esquadrão e pausa tática, reconstrução acolhedora do sítio, comércio vivo em barracas e defesa estratégica no seu ritmo. Você herda a clareira do Vovô na entrada oeste do Vale Tranquilo — restaure o que ficou em ruínas, atravesse a passagem leste e reconecte povos separados há gerações por antigas fronteiras.">North Star blends real-time open-world squad adventure and tactical pause with relaxed homestead crafting, live market stalls, and player-paced valley defense. You inherit Old-pa's overgrown clearing at the western mouth of the Quiet Valley — mend what fell into ruin, step through the east gap, and reconnect peoples separated for generations by fear and closed borders.</p>
+        <blockquote class="hero-quote" data-en="“A star is just a light someone else can see.” — Old-pa's First Journal Page" data-pt="“Uma estrela é apenas uma luz que outra pessoa consegue ver.” — Primeira Página do Diário do Vovô">“A star is just a light someone else can see.” — Old-pa's First Journal Page</blockquote>
+        <div class="chip-row">
+          <a class="chip-link" href="world.html#world-connectivity" data-en="Explore the World Map" data-pt="Explorar o Mapa do Mundo">Explore the World Map</a>
+          <a class="chip-link" href="story.html#people-directory" data-en="Meet the Companions" data-pt="Conhecer os Companheiros">Meet the Companions</a>
+          <a class="chip-link" href="economy.html#homestead-farms" data-en="Tour the Homestead" data-pt="Conhecer o Sítio">Tour the Homestead</a>
+          <a class="chip-link" href="combat.html#combat-showcase" data-en="See Tactical Combat" data-pt="Ver Combate Tático">See Tactical Combat</a>
+        </div>
+      </div>
+      <div class="hero-showcase-quad">
+        <div class="quad-tile"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-en="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Cabana do Sítio North Star"><img class="gallery-media" loading="lazy" src="assets/360/cottage_cover.png" data-cover="assets/360/cottage_cover.png" data-gif="assets/360/cottage.gif" alt="North Star Homestead Cottage 360-degree turntable" data-alt-en="North Star Homestead Cottage 360-degree turntable" data-alt-pt="Vista 360° da Cabana do Sítio North Star" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><div class="quad-caption" data-en="Old-pa&#x27;s Cottage (360°)" data-pt="Cabana do Sítio (360°)">Old-pa&#x27;s Cottage (360°)</div></div>
+        <div class="quad-tile"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Hero Longsword 3-phase attack animation" data-aria-en="Toggle animated GIF: Hero Longsword 3-phase attack animation" data-aria-pt="Alternar GIF animado: Animação de ataque em 3 fases da Espada Longa do Herói"><img class="gallery-media" loading="lazy" src="assets/anims/hero_longsword_cover.png" data-cover="assets/anims/hero_longsword_cover.png" data-gif="assets/anims/hero_longsword.gif" alt="Hero Longsword 3-phase attack animation" data-alt-en="Hero Longsword 3-phase attack animation" data-alt-pt="Animação de ataque em 3 fases da Espada Longa do Herói" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><div class="quad-caption" data-en="3-Phase Blade Combat" data-pt="Combate em 3 Fases">3-Phase Blade Combat</div></div>
+        <div class="quad-tile"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Elder Druid Circle 360-degree turntable" data-aria-en="Toggle animated GIF: Elder Druid Circle 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Círculo Druida Antigo"><img class="gallery-media" loading="lazy" src="assets/360/druid_circle_cover.png" data-cover="assets/360/druid_circle_cover.png" data-gif="assets/360/druid_circle.gif" alt="Elder Druid Circle 360-degree turntable" data-alt-en="Elder Druid Circle 360-degree turntable" data-alt-pt="Vista 360° do Círculo Druida Antigo" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><div class="quad-caption" data-en="Elder Druid Circle (360°)" data-pt="Círculo Druida (360°)">Elder Druid Circle (360°)</div></div>
+        <div class="quad-tile"><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Stone Bridge 360-degree turntable" data-aria-en="Toggle animated GIF: Stone Bridge 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Ponte de Pedra"><img class="gallery-media" loading="lazy" src="assets/360/stone_bridge_cover.png" data-cover="assets/360/stone_bridge_cover.png" data-gif="assets/360/stone_bridge.gif" alt="Stone Bridge 360-degree turntable" data-alt-en="Stone Bridge 360-degree turntable" data-alt-pt="Vista 360° da Ponte de Pedra" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button><div class="quad-caption" data-en="East Valley Bridge (360°)" data-pt="Ponte do Vale Leste (360°)">East Valley Bridge (360°)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hub-convictions" aria-labelledby="pillars-heading">
+    <h2 id="pillars-heading" data-en="What Makes North Star Different" data-pt="O Que Torna North Star Único">What Makes North Star Different</h2>
+    <div class="grid">
+      <div class="card elven searchable">
+        <span class="badge green" data-en="OPEN SQUAD ADVENTURE" data-pt="AVENTURA EM ESQUADRÃO">OPEN SQUAD ADVENTURE</span>
+        <h3 id="pillar-world" data-en="A Connected Living World" data-pt="Um Mundo Vivo e Conectado">A Connected Living World</h3>
+        <p data-en="Radiate outward from a hidden forest valley across stone bridges, frontier outposts, four walled capitals, and three hidden realms. Townsfolk keep day-and-night routines, midday caravans travel royal roads, and gate guards share rumors that pin new (?) discoveries on your map." data-pt="Expanda sua jornada de um vale isolado por pontes de pedra, postos de fronteira, quatro capitais muradas e três reinos ocultos. Moradores seguem rotinas de dia e noite, caravanas partem ao meio-dia e guardas revelam rumores (?) no seu mapa.">Radiate outward from a hidden forest valley across stone bridges, frontier outposts, four walled capitals, and three hidden realms. Townsfolk keep day-and-night routines, midday caravans travel royal roads, and gate guards share rumors that pin new (?) discoveries on your map.</p>
+      </div>
+      <div class="card dwarven searchable">
+        <span class="badge amber" data-en="HOMESTEAD &amp; LIVE TRADE" data-pt="SÍTIO &amp; COMÉRCIO VIVO">HOMESTEAD &amp; LIVE TRADE</span>
+        <h3 id="pillar-homestead" data-en="Creativity &amp; Honest Craft" data-pt="Criatividade &amp; Ofício Artesanal">Creativity &amp; Honest Craft</h3>
+        <p data-en="Clear Old-pa's yard to place 6 specialized farm areas crafting 13 artisan goods — from oven-warm bread and aged cheese to oak furniture and smoked rare fish. Tend your road stall, listen to Town Talk for 2× daily demand, and rent stalls inside six towns." data-pt="Limpe o terreno do Vovô para instalar 6 áreas produtivas criando 13 produtos artesanais — de pães e queijos maturados a móveis de carvalho e peixes nobres defumados. Venda na estrada, descubra demandas em dobro nas conversas da praça e alugue barracas em seis cidades.">Clear Old-pa's yard to place 6 specialized farm areas crafting 13 artisan goods — from oven-warm bread and aged cheese to oak furniture and smoked rare fish. Tend your road stall, listen to Town Talk for 2× daily demand, and rent stalls inside six towns.</p>
+      </div>
+      <div class="card gnomish searchable">
+        <span class="badge cyan" data-en="COZY RISK · TACTICAL DEPTH" data-pt="RISCO ACOLHEDOR · PROFUNDIDADE TÁTICA">COZY RISK · TACTICAL DEPTH</span>
+        <h3 id="pillar-tactics" data-en="Pause, Plan &amp; Never Lose Progress" data-pt="Pause, Planeje &amp; Nunca Perca Progresso">Pause, Plan &amp; Never Lose Progress</h3>
+        <p data-en="Every hero and enemy strike unfolds in 3 readable phases (wind-up, strike, recovery) so footwork dodges heavy blows, while Space pauses action anytime. If knocked out, you wake safely beside your Homestead bed keeping all coins, equipped gear, banked storage, and story progress." data-pt="Cada golpe acontece em 3 fases legíveis (preparo, impacto, recuperação) permitindo esquivar pelo posicionamento, com Pausa Tática no Espaço. Se cair, você acorda em segurança ao lado da cama do Sítio mantendo moedas, equipamentos, baú e progresso.">Every hero and enemy strike unfolds in 3 readable phases (wind-up, strike, recovery) so footwork dodges heavy blows, while Space pauses action anytime. If knocked out, you wake safely beside your Homestead bed keeping all coins, equipped gear, banked storage, and story progress.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hub-first-hour" aria-labelledby="first-hour-heading">
+    <h2 id="first-hour-heading" data-en="Your First Hour in the Quiet Valley" data-pt="Sua Primeira Hora no Vale Tranquilo">Your First Hour in the Quiet Valley</h2>
+    <p class="subtitle" data-en="How a brand-new journey begins — no spoilers beyond the opening valley road." data-pt="Como uma nova jornada começa — sem spoilers além da estrada inicial do vale.">How a brand-new journey begins — no spoilers beyond the opening valley road.</p>
+    <div class="timeline-grid">
+      <div id="step-1-clearing" class="timeline-card searchable">
+        <span class="step-num" data-en="STEP 1 · THE CLEARING" data-pt="PASSO 1 · A CLAREIRA">STEP 1 · THE CLEARING</span>
+        <h3 id="step-1-heading" data-en="Gather Bare-Handed &amp; Mend the Workbench" data-pt="Colete Galhos &amp; Conserte a Bancada">Gather Bare-Handed &amp; Mend the Workbench</h3>
+        <p data-en="Start empty-handed in Old-pa's overgrown yard. Pick up fallen branches and field stones, repair the weathered Workbench, craft your first Woodcutter's Axe, Stone Pickaxe, and Longsword, and read Old-pa's first journal page." data-pt="Comece de mãos vazias no quintal tomado pelo mato. Recolha galhos caídos e pedras, conserte a Bancada, forje seu primeiro Machado, Picareta e Espada Longa e leia a primeira página do diário do Vovô.">Start empty-handed in Old-pa's overgrown yard. Pick up fallen branches and field stones, repair the weathered Workbench, craft your first Woodcutter's Axe, Stone Pickaxe, and Longsword, and read Old-pa's first journal page.</p>
+      </div>
+      <div id="step-2-rescue" class="timeline-card searchable">
+        <span class="step-num" data-en="STEP 2 · THE EAST ROAD" data-pt="PASSO 2 · A ESTRADA LESTE">STEP 2 · THE EAST ROAD</span>
+        <h3 id="step-2-heading" data-en="Break Past the Wolf Gap &amp; Rescue Mira" data-pt="Atravesse a Passagem &amp; Resgate Mira">Break Past the Wolf Gap &amp; Rescue Mira</h3>
+        <p data-en="Venture out along the eastern forest trail where wolves corner Mira, a scout from Willowbrook. Fight side-by-side using real-time movement and tactical pause, recruiting your first companion." data-pt="Siga pela trilha florestal a leste onde lobos cercam Mira, uma patrulheira de Salgueiral. Lute lado a lado usando movimentação em tempo real e pausa tática para recrutar sua primeira companheira.">Venture out along the eastern forest trail where wolves corner Mira, a scout from Willowbrook. Fight side-by-side using real-time movement and tactical pause, recruiting your first companion.</p>
+      </div>
+      <div id="step-3-willowbrook" class="timeline-card searchable">
+        <span class="step-num" data-en="STEP 3 · FIRST SETTLEMENT" data-pt="PASSO 3 · PRIMEIRA VILA">STEP 3 · FIRST SETTLEMENT</span>
+        <h3 id="step-3-heading" data-en="Cross the Stone Bridge into Willowbrook" data-pt="Cruze a Ponte rumo a Salgueiral">Cross the Stone Bridge into Willowbrook</h3>
+        <p data-en="Pass the west-gate fence Old-pa once mended for Watchman Bram. Meet Kael at the smithy, Vesper at the workshop, and the rival Magic and Ironwright Guild envoys — unlocking fast-travel signposts and barter." data-pt="Passe pela cerca oeste que o Vovô consertou para o Vigia Bram. Conheça Kael na forja, Vesper na oficina e os emissários das Guildas Mágica e dos Ferreiros — liberando placas de viagem rápida e escambo.">Pass the west-gate fence Old-pa once mended for Watchman Bram. Meet Kael at the smithy, Vesper at the workshop, and the rival Magic and Ironwright Guild envoys — unlocking fast-travel signposts and barter.</p>
+      </div>
+      <div id="step-4-homestead" class="timeline-card searchable">
+        <span class="step-num" data-en="STEP 4 · ROOTS &amp; WATCH" data-pt="PASSO 4 · RAÍZES &amp; VIGÍLIA">STEP 4 · ROOTS &amp; WATCH</span>
+        <h3 id="step-4-heading" data-en="Restore the Cottage, Stall &amp; Valley Gate" data-pt="Restaure a Cabana, a Barraca &amp; o Portão">Restore the Cottage, Stall &amp; Valley Gate</h3>
+        <p data-en="Rebuild the Cottage roof, clear yard debris for your first Grain Field and Brick Oven, assign companion chores at the Planning Table, and fortify the valley entrance before beasts fleeing the ash test your watchtowers." data-pt="Reconstrua a Cabana, limpe o pátio para seu primeiro Campo de Trigo e Forno, distribua tarefas na Mesa de Planejamento e fortifique a entrada do vale antes da primeira incursão.">Rebuild the Cottage roof, clear yard debris for your first Grain Field and Brick Oven, assign companion chores at the Planning Table, and fortify the valley entrance before beasts fleeing the ash test your watchtowers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hub-overview" aria-labelledby="hub-heading">
+    <h2 id="hub-heading" data-en="Explore the World Guide by Topic" data-pt="Explore o Guia do Mundo por Tópico">Explore the World Guide by Topic</h2>
+    <p class="subtitle" data-en="Hover or click any preview card across the guide to spin 360° models and 3-phase animations. Late-game secrets stay tucked inside purple Spoiler Vaults unless you toggle Spoilers: Shown above." data-pt="Passe o mouse ou clique nas miniaturas pelo guia para girar modelos 360° e animações. Segredos avançados ficam guardados nos Cofres de Spoiler roxos, a menos que você ative Spoilers: Visíveis no topo.">Hover or click any preview card across the guide to spin 360° models and 3-phase animations. Late-game secrets stay tucked inside purple Spoiler Vaults unless you toggle Spoilers: Shown above.</p>
+    <div class="grid hub-grid">
+      <div id="hub-world" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Stone Bridge 360-degree turntable" data-aria-en="Toggle animated GIF: Stone Bridge 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Ponte de Pedra"><img class="card-media" loading="lazy" src="assets/360/stone_bridge_cover.png" data-cover="assets/360/stone_bridge_cover.png" data-gif="assets/360/stone_bridge.gif" alt="Stone Bridge 360-degree turntable" data-alt-en="Stone Bridge 360-degree turntable" data-alt-pt="Vista 360° da Ponte de Pedra" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <h3 id="hub-heading-world"><a class="hub-title-link" href="world.html" data-en="World &amp; Places" data-pt="Mundo &amp; Lugares">World &amp; Places</a></h3>
+            <p data-en="How the Quiet Valley connects across bridges, outposts, four royal capitals, living roads, and the old borders of three hidden realms." data-pt="Como o Vale Tranquilo se conecta por pontes, postos de fronteira, quatro capitais, estradas vivas e as antigas fronteiras de três reinos ocultos.">How the Quiet Valley connects across bridges, outposts, four royal capitals, living roads, and the old borders of three hidden realms.</p>
+          </div>
+        </div>
+        <div class="chip-row"><a class="chip-link" href="world.html#world-connectivity" data-en="World Route Map" data-pt="Mapa de Rotas">World Route Map</a><a class="chip-link" href="world.html#place-willowbrook" data-en="Willowbrook" data-pt="Salgueiral">Willowbrook</a><a class="chip-link" href="world.html#world-outer-capitals" data-en="Outer Capitals" data-pt="Capitais Exteriores">Outer Capitals</a><a class="chip-link" href="world.html#world-biomes-flora" data-en="360° Landscapes" data-pt="Paisagens 360°">360° Landscapes</a></div>
+      </div>
+      <div id="hub-story" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><div class="placeholder-frame theme-emerald" role="img" aria-label="Mira Ranger 3D character portrait (Capture pending · Wave 2 · npc.mira_ranger)" data-aria-en="Mira Ranger 3D character portrait (Capture pending · Wave 2 · npc.mira_ranger)" data-aria-pt="Retrato 3D da patrulheira Mira (Captura pendente · Wave 2 · npc.mira_ranger)"><svg class="placeholder-svg" viewBox="0 0 48 48" aria-hidden="true" color="#5ae696"><path d="M24 8l13 5v11c0 8.5-5.6 13.8-13 16-7.4-2.2-13-7.5-13-16V13l13-5zM24 16v14M18 22h12" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="placeholder-title" data-en="Mira — Pathfinder Ranger" data-pt="Mira — Patrulheira Desbravadora">Mira — Pathfinder Ranger</span><span class="placeholder-wave-tag" data-en="Capture pending · Wave 2 · npc.mira_ranger" data-pt="Captura pendente · Wave 2 · npc.mira_ranger">Capture pending · Wave 2 · npc.mira_ranger</span></div></div>
+          <div>
+            <h3 id="hub-heading-story"><a class="hub-title-link" href="story.html" data-en="Story &amp; People" data-pt="História &amp; Pessoas">Story &amp; People</a></h3>
+            <p data-en="Old-pa&#x27;s journal, the legend of the North Star company, core companions (Mira, Borin, Sylva), Willowbrook&#x27;s guilds, and the Bonds you build." data-pt="O diário do Vovô, a lenda da Companhia North Star, companheiros principais (Mira, Borin, Sylva), as guildas de Salgueiral e os Laços criados.">Old-pa&#x27;s journal, the legend of the North Star company, core companions (Mira, Borin, Sylva), Willowbrook&#x27;s guilds, and the Bonds you build.</p>
+          </div>
+        </div>
+        <div class="chip-row"><a class="chip-link" href="story.html#world-history" data-en="Old-pa &amp; Lore" data-pt="Vovô &amp; Lenda">Old-pa &amp; Lore</a><a class="chip-link" href="story.html#people-directory" data-en="Companions &amp; Cast" data-pt="Companheiros &amp; Elenco">Companions &amp; Cast</a><a class="chip-link" href="story.html#five-act-missions" data-en="Acts &amp; Progression" data-pt="Atos da Jornada">Acts &amp; Progression</a></div>
+      </div>
+      <div id="hub-economy" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-en="Toggle animated GIF: North Star Homestead Cottage 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° da Cabana do Sítio North Star"><img class="card-media" loading="lazy" src="assets/360/cottage_cover.png" data-cover="assets/360/cottage_cover.png" data-gif="assets/360/cottage.gif" alt="North Star Homestead Cottage 360-degree turntable" data-alt-en="North Star Homestead Cottage 360-degree turntable" data-alt-pt="Vista 360° da Cabana do Sítio North Star" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <h3 id="hub-heading-economy"><a class="hub-title-link" href="economy.html" data-en="Homestead &amp; Trade" data-pt="Sítio &amp; Comércio">Homestead &amp; Trade</a></h3>
+            <p data-en="Old-pa&#x27;s 6 farm areas &amp; 13 artisan goods, companion chores, live market stalls, rented town stalls, regional fishing waters, and imbued tools." data-pt="As 6 áreas produtivas e 13 produtos artesanais do Sítio, tarefas de companheiros, barracas nas cidades, águas de pesca regional e ferramentas encantadas.">Old-pa&#x27;s 6 farm areas &amp; 13 artisan goods, companion chores, live market stalls, rented town stalls, regional fishing waters, and imbued tools.</p>
+          </div>
+        </div>
+        <div class="chip-row"><a class="chip-link" href="economy.html#gallery-cottage" data-en="360° Cottage" data-pt="Cabana 360°">360° Cottage</a><a class="chip-link" href="economy.html#homestead-farms" data-en="6 Farm Chains" data-pt="6 Áreas Produtivas">6 Farm Chains</a><a class="chip-link" href="economy.html#economy-stalls" data-en="Rented Town Stalls" data-pt="Barracas nas Cidades">Rented Town Stalls</a><a class="chip-link" href="economy.html#healing-foods" data-en="7 Fish &amp; Foods" data-pt="7 Peixes &amp; Comidas">7 Fish &amp; Foods</a></div>
+      </div>
+      <div id="hub-combat" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Sword Dojo 360-degree turntable" data-aria-en="Toggle animated GIF: Sword Dojo 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Dojo da Espada"><img class="card-media" loading="lazy" src="assets/360/sword_dojo_cover.png" data-cover="assets/360/sword_dojo_cover.png" data-gif="assets/360/sword_dojo.gif" alt="Sword Dojo 360-degree turntable" data-alt-en="Sword Dojo 360-degree turntable" data-alt-pt="Vista 360° do Dojo da Espada" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <h3 id="hub-heading-combat"><a class="hub-title-link" href="combat.html" data-en="Combat, Gear &amp; Training" data-pt="Combate, Equip. &amp; Treino">Combat, Gear &amp; Training</a></h3>
+            <p data-en="Tactical 3-phase combat with pause, 4 weapon training dojos &amp; masters, Druid animal forms, 4-path synergies, dungeons, and valley raids." data-pt="Combate tático em 3 fases com pausa, 4 dojos e mestres de armas, formas animais druídicas, árvores de sinergia, masmorras e defesa do vale.">Tactical 3-phase combat with pause, 4 weapon training dojos &amp; masters, Druid animal forms, 4-path synergies, dungeons, and valley raids.</p>
+          </div>
+        </div>
+        <div class="chip-row"><a class="chip-link" href="combat.html#combat-showcase" data-en="3-Phase Combat" data-pt="Combate em 3 Fases">3-Phase Combat</a><a class="chip-link" href="combat.html#training-places" data-en="360° Weapon Dojos" data-pt="Dojos de Armas 360°">360° Weapon Dojos</a><a class="chip-link" href="combat.html#weapons" data-en="Weapons &amp; Gear" data-pt="Armas &amp; Armaduras">Weapons &amp; Gear</a><a class="chip-link" href="combat.html#evolution-trees" data-en="Synergies &amp; Druid" data-pt="Sinergias &amp; Druida">Synergies &amp; Druid</a></div>
+      </div>
+      <div id="hub-bestiary" class="dossier-card searchable">
+        <div class="dossier-header">
+          <div><button type="button" class="media-toggle" aria-pressed="false" data-pinned="false" aria-label="Toggle animated GIF: Elder Druid Circle 360-degree turntable" data-aria-en="Toggle animated GIF: Elder Druid Circle 360-degree turntable" data-aria-pt="Alternar GIF animado: Vista 360° do Círculo Druida Antigo"><img class="card-media" loading="lazy" src="assets/360/druid_circle_cover.png" data-cover="assets/360/druid_circle_cover.png" data-gif="assets/360/druid_circle.gif" alt="Elder Druid Circle 360-degree turntable" data-alt-en="Elder Druid Circle 360-degree turntable" data-alt-pt="Vista 360° do Círculo Druida Antigo" /><span class="media-badge" aria-hidden="true">▶ GIF</span></button></div>
+          <div>
+            <h3 id="hub-heading-bestiary"><a class="hub-title-link" href="bestiary.html" data-en="Creatures &amp; Factions" data-pt="Criaturas &amp; Facções">Creatures &amp; Factions</a></h3>
+            <p data-en="Wild valley beasts, displaced meadow bandits you can talk down, conlang ambush squads, elemental slimes, and ancient crypt guardians." data-pt="Feras selvagens do vale, bandidos deslocados com quem se pode dialogar, esquadrões com idiomas próprios, limos elementais e guardiões das criptas.">Wild valley beasts, displaced meadow bandits you can talk down, conlang ambush squads, elemental slimes, and ancient crypt guardians.</p>
+          </div>
+        </div>
+        <div class="chip-row"><a class="chip-link" href="bestiary.html#bandits-motive" data-en="Faction Motives" data-pt="Motivações">Faction Motives</a><a class="chip-link" href="bestiary.html#hero-animations" data-en="Hero Showcase" data-pt="Animações do Herói">Hero Showcase</a><a class="chip-link" href="bestiary.html#enemy-animations" data-en="31 Creatures" data-pt="31 Criaturas">31 Creatures</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="changelog-by-phase" aria-labelledby="changelog-heading">
+    <h2 id="changelog-heading" data-en="Appendix — Development Milestones" data-pt="Apêndice — Marcos de Desenvolvimento">Appendix — Development Milestones</h2>
+    <div class="grid">
+      <div id="phase-1-4" class="card searchable">
+        <span class="badge" data-en="PHASES 1–4 · FOUNDATION" data-pt="FASES 1–4 · FUNDAÇÃO">PHASES 1–4 · FOUNDATION</span>
+        <h3 id="phase-1-4-heading" data-en="Quiet Valley, Hidden Realms &amp; Shapeshifting" data-pt="Vale Tranquilo, Reinos Ocultos &amp; Metamorfose">Quiet Valley, Hidden Realms &amp; Shapeshifting</h3>
+        <p data-en="Homestead rebuilding, prerequisite-gated story acts, three hidden civilizations (Silverleaf Glade, Ironpeak Hold, Gearwhistle Hollow), Elder Druid Circle beast forms, civilization tool imbues, 4-path synergy trees, and valley raid defenses." data-pt="Reconstrução do Sítio, campanha guiada por pré-requisitos, três civilizações ocultas (Bosque Prateado, Pico-de-Ferro, Toca Engrenapito), formas animais druídicas, encantamentos de ferramentas, árvores em 4 caminhos e defesa do vale.">Homestead rebuilding, prerequisite-gated story acts, three hidden civilizations (Silverleaf Glade, Ironpeak Hold, Gearwhistle Hollow), Elder Druid Circle beast forms, civilization tool imbues, 4-path synergy trees, and valley raid defenses.</p>
+      </div>
+      <div id="phase-5-12" class="card searchable">
+        <span class="badge cyan" data-en="PHASES 5–12 · LIVING WORLD" data-pt="FASES 5–12 · MUNDO VIVO">PHASES 5–12 · LIVING WORLD</span>
+        <h3 id="phase-5-12-heading" data-en="Outer Capitals, Caravans, Squad AI &amp; Tactical Crypts" data-pt="Capitais Exteriores, Caravanas, IA de Esquadrão &amp; Criptas">Outer Capitals, Caravans, Squad AI &amp; Tactical Crypts</h3>
+        <p data-en="Outer macro-regions (Valenhold, Sunspire, Frostwatch), day/night schedules, midday road caravans &amp; rumored (?) POIs, ambient wildlife ecosystems, conlang squad ambushes, destructible dungeon cover, unified [B] Paper Doll, and 3-phase attack animations." data-pt="Macrorregiões exteriores (Valenhold, Soláris, Geada-Forte), rotinas dia/noite, caravanas do meio-dia e rumores (?) no mapa, ecossistemas selvagens, emboscadas com conlangs, cobertura destrutível em masmorras, Paper Doll em [B] e animações em 3 fases.">Outer macro-regions (Valenhold, Sunspire, Frostwatch), day/night schedules, midday road caravans &amp; rumored (?) POIs, ambient wildlife ecosystems, conlang squad ambushes, destructible dungeon cover, unified [B] Paper Doll, and 3-phase attack animations.</p>
+      </div>
+      <div id="phase-13" class="card searchable">
+        <span class="badge violet" data-en="PHASE 13 &amp; STORY SPINE" data-pt="FASE 13 &amp; ESPINHA NARRATIVA">PHASE 13 &amp; STORY SPINE</span>
+        <h3 id="phase-13-heading" data-en="6 Farm Chains, Rented Stalls, Weapon Dojos &amp; Bonds Ledger" data-pt="6 Cadeias do Sítio, Barracas Alugadas, Dojos &amp; Livro de Laços">6 Farm Chains, Rented Stalls, Weapon Dojos &amp; Bonds Ledger</h3>
+        <p data-en="6 placeable Homestead farm areas &amp; 13 products, regional fish species, rented town stalls &amp; Town Talk 2× demand, 4 Weapon Training Dojos &amp; Masters, 360° world models, and Old-pa's North Star company narrative spine." data-pt="6 áreas produtivas e 13 produtos no Sítio, espécies regionais de pesca, aluguel de barracas e demandas 2× nas cidades, 4 Dojos e Mestres de Armas, modelos 360° e a narrativa da Companhia North Star.">6 placeable Homestead farm areas &amp; 13 products, regional fish species, rented town stalls &amp; Town Talk 2× demand, 4 Weapon Training Dojos &amp; Masters, 360° world models, and Old-pa's North Star company narrative spine.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span data-en="North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))" data-pt="North Star — Guia Ilustrado do Mundo &amp; Companheiro de Campo · Sincronizado com north-star-game (beta v0.9.0 (etapa 657))">North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (v0.9.0 beta (step 657))</span>
+</footer>
+
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/codex.js"></script>
+</body>
+</html>

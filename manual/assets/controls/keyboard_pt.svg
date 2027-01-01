@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1448" viewBox="0 0 1600 1448" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>North Star — Teclado &amp; mouse</title>
+<rect x="0" y="0" width="1600" height="1448" fill="#0f131b"/>
+<text x="60" y="88" font-size="30" fill="#98a6bf" font-weight="700" letter-spacing="4">NORTH STAR</text>
+<text x="60" y="148" font-size="56" fill="#f5c85c" font-weight="700">Teclado &amp; mouse</text>
+<text x="60" y="230" font-size="30" fill="#67d4f5" font-weight="700">Movimento &amp; câmera</text>
+<rect x="60" y="252" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="280" font-size="21" fill="#98a6bf">Andar</text>
+<text x="360" y="280" font-size="21" fill="#e8eef7" font-weight="600">W / A / S / D · Clique no chão;</text>
+<text x="360" y="307" font-size="21" fill="#e8eef7" font-weight="600">segure para continuar andando</text>
+<rect x="60" y="322" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="350" font-size="21" fill="#98a6bf">Andar automático</text>
+<text x="76" y="377" font-size="21" fill="#98a6bf">(estrada)</text>
+<text x="360" y="350" font-size="21" fill="#e8eef7" font-weight="600">Z</text>
+<rect x="60" y="392" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="420" font-size="21" fill="#98a6bf">Girar a câmera</text>
+<text x="360" y="420" font-size="21" fill="#e8eef7" font-weight="600">Q / E / ← / → · Arraste com o</text>
+<text x="360" y="447" font-size="21" fill="#e8eef7" font-weight="600">botão direito ou do meio</text>
+<rect x="60" y="462" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="490" font-size="21" fill="#98a6bf">Zoom</text>
+<text x="360" y="490" font-size="21" fill="#e8eef7" font-weight="600">Roda do mouse</text>
+<rect x="60" y="505" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="533" font-size="21" fill="#98a6bf">Deslocar a visão</text>
+<text x="360" y="533" font-size="21" fill="#e8eef7" font-weight="600">Shift + arrastar com o botão</text>
+<text x="360" y="560" font-size="21" fill="#e8eef7" font-weight="600">esquerdo</text>
+<rect x="60" y="575" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="603" font-size="21" fill="#98a6bf">Subir / descer voando</text>
+<text x="360" y="603" font-size="21" fill="#e8eef7" font-weight="600">Espaço / Shift</text>
+<text x="60" y="670" font-size="30" fill="#67d4f5" font-weight="700">Ação &amp; combate</text>
+<rect x="60" y="692" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="720" font-size="21" fill="#98a6bf">Usar / falar / coletar</text>
+<text x="360" y="720" font-size="21" fill="#e8eef7" font-weight="600">F · Clique ou botão direito no</text>
+<text x="360" y="747" font-size="21" fill="#e8eef7" font-weight="600">alvo</text>
+<rect x="60" y="762" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="790" font-size="21" fill="#98a6bf">Atacar</text>
+<text x="360" y="790" font-size="21" fill="#e8eef7" font-weight="600">Clique no inimigo</text>
+<rect x="60" y="805" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="833" font-size="21" fill="#98a6bf">Próximo alvo</text>
+<text x="360" y="833" font-size="21" fill="#e8eef7" font-weight="600">Clique em outro inimigo</text>
+<rect x="60" y="848" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="876" font-size="21" fill="#98a6bf">Habilidade de arma 1</text>
+<text x="360" y="876" font-size="21" fill="#e8eef7" font-weight="600">1</text>
+<rect x="60" y="891" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="919" font-size="21" fill="#98a6bf">Habilidade de arma 2</text>
+<text x="360" y="919" font-size="21" fill="#e8eef7" font-weight="600">2</text>
+<rect x="60" y="934" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="962" font-size="21" fill="#98a6bf">Trocar arma (segurar:</text>
+<text x="76" y="989" font-size="21" fill="#98a6bf">lista)</text>
+<text x="360" y="962" font-size="21" fill="#e8eef7" font-weight="600">Botão da arma; botão direito</text>
+<text x="360" y="989" font-size="21" fill="#e8eef7" font-weight="600">abre a lista</text>
+<rect x="60" y="1004" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="1032" font-size="21" fill="#98a6bf">Trocar flechas</text>
+<text x="360" y="1032" font-size="21" fill="#e8eef7" font-weight="600">Botão da aljava; botão direito</text>
+<text x="360" y="1059" font-size="21" fill="#e8eef7" font-weight="600">abre a lista</text>
+<rect x="60" y="1074" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="1102" font-size="21" fill="#98a6bf">Forma druídica</text>
+<text x="360" y="1102" font-size="21" fill="#e8eef7" font-weight="600">X · Botão da forma; botão</text>
+<text x="360" y="1129" font-size="21" fill="#e8eef7" font-weight="600">direito abre a lista</text>
+<rect x="60" y="1144" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1172" font-size="21" fill="#98a6bf">Comer rápido</text>
+<text x="360" y="1172" font-size="21" fill="#e8eef7" font-weight="600">H</text>
+<rect x="60" y="1187" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1215" font-size="21" fill="#98a6bf">Tocha</text>
+<text x="360" y="1215" font-size="21" fill="#e8eef7" font-weight="600">L</text>
+<rect x="60" y="1230" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="1258" font-size="21" fill="#98a6bf">Chamar companheiros de</text>
+<text x="76" y="1285" font-size="21" fill="#98a6bf">volta</text>
+<text x="360" y="1258" font-size="21" fill="#e8eef7" font-weight="600">V</text>
+<rect x="60" y="1300" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1328" font-size="21" fill="#98a6bf">Chamar próxima onda</text>
+<text x="360" y="1328" font-size="21" fill="#e8eef7" font-weight="600">N</text>
+<rect x="60" y="1343" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1371" font-size="21" fill="#98a6bf">Pausa tática e inspeção</text>
+<text x="360" y="1371" font-size="21" fill="#e8eef7" font-weight="600">Espaço</text>
+<text x="830" y="230" font-size="30" fill="#67d4f5" font-weight="700">Janelas &amp; menus</text>
+<rect x="830" y="252" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="280" font-size="21" fill="#98a6bf">Mochila</text>
+<text x="1130" y="280" font-size="21" fill="#e8eef7" font-weight="600">B / I</text>
+<rect x="830" y="295" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="323" font-size="21" fill="#98a6bf">Mapa</text>
+<text x="1130" y="323" font-size="21" fill="#e8eef7" font-weight="600">M</text>
+<rect x="830" y="338" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="366" font-size="21" fill="#98a6bf">Ficha do herói</text>
+<text x="1130" y="366" font-size="21" fill="#e8eef7" font-weight="600">C</text>
+<rect x="830" y="381" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="409" font-size="21" fill="#98a6bf">Equipamento</text>
+<text x="1130" y="409" font-size="21" fill="#e8eef7" font-weight="600">G</text>
+<rect x="830" y="424" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="452" font-size="21" fill="#98a6bf">Diário</text>
+<text x="1130" y="452" font-size="21" fill="#e8eef7" font-weight="600">J</text>
+<rect x="830" y="467" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="495" font-size="21" fill="#98a6bf">Habilidades de arma</text>
+<text x="1130" y="495" font-size="21" fill="#e8eef7" font-weight="600">K</text>
+<rect x="830" y="510" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="538" font-size="21" fill="#98a6bf">Árvores de evolução</text>
+<text x="1130" y="538" font-size="21" fill="#e8eef7" font-weight="600">T</text>
+<rect x="830" y="553" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="581" font-size="21" fill="#98a6bf">Carruagem real</text>
+<text x="1130" y="581" font-size="21" fill="#e8eef7" font-weight="600">R</text>
+<rect x="830" y="596" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="624" font-size="21" fill="#98a6bf">Menu de pausa</text>
+<text x="1130" y="624" font-size="21" fill="#e8eef7" font-weight="600">P</text>
+<rect x="830" y="639" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="667" font-size="21" fill="#98a6bf">Fechar / voltar</text>
+<text x="1130" y="667" font-size="21" fill="#e8eef7" font-weight="600">Esc</text>
+<rect x="830" y="682" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="710" font-size="21" fill="#98a6bf">Avançar cena</text>
+<text x="1130" y="710" font-size="21" fill="#e8eef7" font-weight="600">Espaço / Enter / F</text>
+</svg>

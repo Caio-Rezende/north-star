@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>North Star — Controls</title>
+<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="stylesheet" href="assets/css/places.css" />
+</head>
+<body data-page="controls">
+<a class="skip-link" href="#main-content" data-en="Skip to main content" data-pt="Pular para o conteúdo principal">Skip to main content</a>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <a class="brand-link" href="index.html">
+        <h1 data-en="NORTH STAR — Illustrated World Guide" data-pt="NORTH STAR — Guia Ilustrado do Mundo">NORTH STAR — Illustrated World Guide</h1>
+      </a>
+      <p data-en="Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure" data-pt="Reconstrua o sítio do Vovô no vale, reconecte reinos isolados e domine a aventura tática em esquadrão">Rebuild Old-pa&#x27;s valley homestead, reconnect closed realms, and master tactical squad adventure</p>
+    </div>
+    <div class="controls">
+      <input id="searchBox" type="search" aria-label="Search world guide" placeholder="Search places, people, weapons, creatures..." />
+      <button id="btnSpoilers" type="button" class="spoiler-btn" aria-pressed="false" data-en="Spoilers: Hidden" data-pt="Spoilers: Ocultos">Spoilers: Hidden</button>
+      <button id="btnEn" type="button" class="lang-btn active" aria-pressed="true">English</button>
+      <button id="btnPt" type="button" class="lang-btn" aria-pressed="false">Português (BR)</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="World guide sections">
+  <a class="tab-link" data-section="hub" href="index.html"><span data-en="Overview" data-pt="Visão Geral">Overview</span></a>
+  <a class="tab-link" data-section="world" href="world.html"><span data-en="World &amp; Places" data-pt="Mundo &amp; Lugares">World &amp; Places</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="story" href="story.html"><span data-en="Story &amp; People" data-pt="História &amp; Pessoas">Story &amp; People</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="economy" href="economy.html"><span data-en="Homestead &amp; Trade" data-pt="Sítio &amp; Comércio">Homestead &amp; Trade</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="combat" href="combat.html"><span data-en="Combat, Gear &amp; Training" data-pt="Combate, Equip. &amp; Treino">Combat, Gear &amp; Training</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="bestiary" href="bestiary.html"><span data-en="Creatures &amp; Factions" data-pt="Criaturas &amp; Facções">Creatures &amp; Factions</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link" data-section="maps" href="maps.html"><span data-en="City Maps" data-pt="Mapas das Cidades">City Maps</span><span class="tab-hit-badge" hidden>0</span></a>
+  <a class="tab-link active" data-section="controls" href="controls.html" aria-current="page"><span data-en="Controls" data-pt="Controles">Controls</span><span class="tab-hit-badge" hidden>0</span></a>
+</nav>
+
+<main id="main-content">
+  <section id="cross-search-panel" class="cross-search-panel" hidden aria-live="polite">
+    <div class="cross-search-header">
+      <strong id="cross-search-title" data-en="Matches across the World Guide" data-pt="Resultados no Guia do Mundo">Matches across the World Guide</strong>
+      <button id="btnClearSearch" type="button" class="pill-btn" data-en="Clear search" data-pt="Limpar busca">Clear search</button>
+    </div>
+    <div id="cross-search-results" class="cross-search-results"></div>
+  </section>
+
+  <section id="control-cards" aria-labelledby="control-cards-heading">
+    <h2 id="control-cards-heading" data-en="Control Cards by Platform" data-pt="Cartões de Controles por Plataforma">Control Cards by Platform</h2>
+    <p class="subtitle" data-en="At the desk, on your phone or from the sofa: the game fits the way you are sitting. One shareable card per device, with keys and buttons taken from the game's own input map." data-pt="Na mesa, no celular ou no sofá: o jogo se ajusta ao jeito que você está sentado. Um cartão para compartilhar por aparelho, com teclas e botões tirados do próprio jogo.">At the desk, on your phone or from the sofa: the game fits the way you are sitting. One shareable card per device, with keys and buttons taken from the game's own input map.</p>
+    <div class="grid map-grid">
+      <div id="card-keyboard" class="card searchable">
+        <img class="share-image" loading="lazy" src="assets/controls/keyboard_en.svg" data-src-en="assets/controls/keyboard_en.svg" data-src-pt="assets/controls/keyboard_pt.svg" alt="Control card: Keyboard &amp; mouse" data-alt-en="Control card: Keyboard &amp; mouse" data-alt-pt="Cartão de controles: Teclado &amp; mouse" />
+        <h3 id="controls-keyboard" data-en="Keyboard &amp; mouse" data-pt="Teclado &amp; mouse">Keyboard &amp; mouse</h3>
+        <div class="chip-row"><a class="chip-link" href="assets/controls/keyboard_en.png" download aria-label="Control card: Keyboard &amp; mouse — PNG EN" data-en="PNG EN" data-pt="PNG EN">PNG EN</a><a class="chip-link" href="assets/controls/keyboard_en.svg" download aria-label="Control card: Keyboard &amp; mouse — SVG EN" data-en="SVG EN" data-pt="SVG EN">SVG EN</a><a class="chip-link" href="assets/controls/keyboard_pt.png" download aria-label="Control card: Keyboard &amp; mouse — PNG PT" data-en="PNG PT" data-pt="PNG PT">PNG PT</a><a class="chip-link" href="assets/controls/keyboard_pt.svg" download aria-label="Control card: Keyboard &amp; mouse — SVG PT" data-en="SVG PT" data-pt="SVG PT">SVG PT</a></div>
+      </div>
+      <div id="card-touch" class="card searchable">
+        <img class="share-image" loading="lazy" src="assets/controls/touch_en.svg" data-src-en="assets/controls/touch_en.svg" data-src-pt="assets/controls/touch_pt.svg" alt="Control card: Phone (touch)" data-alt-en="Control card: Phone (touch)" data-alt-pt="Cartão de controles: Celular (toque)" />
+        <h3 id="controls-touch" data-en="Phone (touch)" data-pt="Celular (toque)">Phone (touch)</h3>
+        <div class="chip-row"><a class="chip-link" href="assets/controls/touch_en.png" download aria-label="Control card: Phone (touch) — PNG EN" data-en="PNG EN" data-pt="PNG EN">PNG EN</a><a class="chip-link" href="assets/controls/touch_en.svg" download aria-label="Control card: Phone (touch) — SVG EN" data-en="SVG EN" data-pt="SVG EN">SVG EN</a><a class="chip-link" href="assets/controls/touch_pt.png" download aria-label="Control card: Phone (touch) — PNG PT" data-en="PNG PT" data-pt="PNG PT">PNG PT</a><a class="chip-link" href="assets/controls/touch_pt.svg" download aria-label="Control card: Phone (touch) — SVG PT" data-en="SVG PT" data-pt="SVG PT">SVG PT</a></div>
+      </div>
+      <div id="card-xbox" class="card searchable">
+        <img class="share-image" loading="lazy" src="assets/controls/xbox_en.svg" data-src-en="assets/controls/xbox_en.svg" data-src-pt="assets/controls/xbox_pt.svg" alt="Control card: Xbox controller" data-alt-en="Control card: Xbox controller" data-alt-pt="Cartão de controles: Controle Xbox" />
+        <h3 id="controls-xbox" data-en="Xbox controller" data-pt="Controle Xbox">Xbox controller</h3>
+        <div class="chip-row"><a class="chip-link" href="assets/controls/xbox_en.png" download aria-label="Control card: Xbox controller — PNG EN" data-en="PNG EN" data-pt="PNG EN">PNG EN</a><a class="chip-link" href="assets/controls/xbox_en.svg" download aria-label="Control card: Xbox controller — SVG EN" data-en="SVG EN" data-pt="SVG EN">SVG EN</a><a class="chip-link" href="assets/controls/xbox_pt.png" download aria-label="Control card: Xbox controller — PNG PT" data-en="PNG PT" data-pt="PNG PT">PNG PT</a><a class="chip-link" href="assets/controls/xbox_pt.svg" download aria-label="Control card: Xbox controller — SVG PT" data-en="SVG PT" data-pt="SVG PT">SVG PT</a></div>
+      </div>
+      <div id="card-playstation" class="card searchable">
+        <img class="share-image" loading="lazy" src="assets/controls/playstation_en.svg" data-src-en="assets/controls/playstation_en.svg" data-src-pt="assets/controls/playstation_pt.svg" alt="Control card: PlayStation controller" data-alt-en="Control card: PlayStation controller" data-alt-pt="Cartão de controles: Controle PlayStation" />
+        <h3 id="controls-playstation" data-en="PlayStation controller" data-pt="Controle PlayStation">PlayStation controller</h3>
+        <div class="chip-row"><a class="chip-link" href="assets/controls/playstation_en.png" download aria-label="Control card: PlayStation controller — PNG EN" data-en="PNG EN" data-pt="PNG EN">PNG EN</a><a class="chip-link" href="assets/controls/playstation_en.svg" download aria-label="Control card: PlayStation controller — SVG EN" data-en="SVG EN" data-pt="SVG EN">SVG EN</a><a class="chip-link" href="assets/controls/playstation_pt.png" download aria-label="Control card: PlayStation controller — PNG PT" data-en="PNG PT" data-pt="PNG PT">PNG PT</a><a class="chip-link" href="assets/controls/playstation_pt.svg" download aria-label="Control card: PlayStation controller — SVG PT" data-en="SVG PT" data-pt="SVG PT">SVG PT</a></div>
+      </div>
+      <div id="card-switch" class="card searchable">
+        <img class="share-image" loading="lazy" src="assets/controls/switch_en.svg" data-src-en="assets/controls/switch_en.svg" data-src-pt="assets/controls/switch_pt.svg" alt="Control card: Switch controller" data-alt-en="Control card: Switch controller" data-alt-pt="Cartão de controles: Controle Switch" />
+        <h3 id="controls-switch" data-en="Switch controller" data-pt="Controle Switch">Switch controller</h3>
+        <div class="chip-row"><a class="chip-link" href="assets/controls/switch_en.png" download aria-label="Control card: Switch controller — PNG EN" data-en="PNG EN" data-pt="PNG EN">PNG EN</a><a class="chip-link" href="assets/controls/switch_en.svg" download aria-label="Control card: Switch controller — SVG EN" data-en="SVG EN" data-pt="SVG EN">SVG EN</a><a class="chip-link" href="assets/controls/switch_pt.png" download aria-label="Control card: Switch controller — PNG PT" data-en="PNG PT" data-pt="PNG PT">PNG PT</a><a class="chip-link" href="assets/controls/switch_pt.svg" download aria-label="Control card: Switch controller — SVG PT" data-en="SVG PT" data-pt="SVG PT">SVG PT</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="device-support" aria-labelledby="device-support-heading">
+    <h2 id="device-support-heading" data-en="Phone &amp; Controller Support" data-pt="Suporte a Celular &amp; Controle">Phone &amp; Controller Support</h2>
+    <div class="card searchable">
+      <p data-en="The phone has its own layout, with gestures, larger buttons and safe screen edges. Xbox, PlayStation and Switch controllers get matching button icons, a virtual pointer, vibration and radial wheels; on-screen texts follow the device in your hand." data-pt="O celular tem layout próprio, com gestos, botões maiores e bordas seguras. Controles Xbox, PlayStation e Switch têm ícones correspondentes, ponteiro virtual, vibração e menus radiais; os textos na tela acompanham o dispositivo em uso.">The phone has its own layout, with gestures, larger buttons and safe screen edges. Xbox, PlayStation and Switch controllers get matching button icons, a virtual pointer, vibration and radial wheels; on-screen texts follow the device in your hand.</p>
+    </div>
+  </section>
+
+  <section id="input-map" aria-labelledby="input-map-heading">
+    <h2 id="input-map-heading" data-en="Full Input Map" data-pt="Mapa Completo de Comandos">Full Input Map</h2>
+    <p class="subtitle" data-en="On a controller, a short press of the tactical pause trigger pauses; holding it turns the D-pad to its second set. Holding a D-pad switch opens its radial wheel. Menus are used with the virtual pointer." data-pt="No controle, um toque curto no gatilho da pausa tática pausa; segurá-lo troca o D-pad para o segundo conjunto. Segurar uma direção de troca abre o menu radial. Menus são usados com o ponteiro virtual.">On a controller, a short press of the tactical pause trigger pauses; holding it turns the D-pad to its second set. Holding a D-pad switch opens its radial wheel. Menus are used with the virtual pointer.</p>
+    <h3 id="inputs-move" data-en="Move &amp; camera" data-pt="Movimento &amp; câmera">Move &amp; camera</h3>
+    <div class="table-scroll">
+      <table class="searchable">
+        <thead><tr><th scope="col" data-en="Action" data-pt="Ação">Action</th><th scope="col" data-en="Keyboard &amp; mouse" data-pt="Teclado &amp; mouse">Keyboard &amp; mouse</th><th scope="col" data-en="Phone (touch)" data-pt="Celular (toque)">Phone (touch)</th><th scope="col" data-en="Xbox controller" data-pt="Controle Xbox">Xbox controller</th><th scope="col" data-en="PlayStation controller" data-pt="Controle PlayStation">PlayStation controller</th><th scope="col" data-en="Switch controller" data-pt="Controle Switch">Switch controller</th></tr></thead>
+        <tbody>
+          <tr><td><strong data-en="Walk" data-pt="Andar">Walk</strong></td><td data-en="W / A / S / D · Click the ground; hold to keep walking" data-pt="W / A / S / D · Clique no chão; segure para continuar andando">W / A / S / D · Click the ground; hold to keep walking</td><td data-en="Tap the ground; hold and drag to steer" data-pt="Toque no chão; segure e arraste para guiar">Tap the ground; hold and drag to steer</td><td data-en="L stick" data-pt="L stick">L stick</td><td data-en="L stick" data-pt="L stick">L stick</td><td data-en="L stick" data-pt="L stick">L stick</td></tr>
+          <tr><td><strong data-en="Auto-run (open road)" data-pt="Andar automático (estrada)">Auto-run (open road)</strong></td><td data-en="Z" data-pt="Z">Z</td><td data-en="Automatic run after walking a couple of seconds" data-pt="Corre sozinho após andar alguns segundos">Automatic run after walking a couple of seconds</td><td data-en="LS click" data-pt="LS click">LS click</td><td data-en="L3" data-pt="L3">L3</td><td data-en="LS click" data-pt="LS click">LS click</td></tr>
+          <tr><td><strong data-en="Turn the camera" data-pt="Girar a câmera">Turn the camera</strong></td><td data-en="Q / E / ← / → · Drag with the right or middle button" data-pt="Q / E / ← / → · Arraste com o botão direito ou do meio">Q / E / ← / → · Drag with the right or middle button</td><td data-en="Twist with two fingers" data-pt="Gire com dois dedos">Twist with two fingers</td><td data-en="R stick ↔" data-pt="R stick ↔">R stick ↔</td><td data-en="R stick ↔" data-pt="R stick ↔">R stick ↔</td><td data-en="R stick ↔" data-pt="R stick ↔">R stick ↔</td></tr>
+          <tr><td><strong data-en="Zoom" data-pt="Zoom">Zoom</strong></td><td data-en="Wheel" data-pt="Roda do mouse">Wheel</td><td data-en="Pinch" data-pt="Pinça">Pinch</td><td data-en="R stick ↕" data-pt="R stick ↕">R stick ↕</td><td data-en="R stick ↕" data-pt="R stick ↕">R stick ↕</td><td data-en="R stick ↕" data-pt="R stick ↕">R stick ↕</td></tr>
+          <tr><td><strong data-en="Pan the view" data-pt="Deslocar a visão">Pan the view</strong></td><td data-en="Shift + left drag" data-pt="Shift + arrastar com o botão esquerdo">Shift + left drag</td><td data-en="Drag with one or two fingers" data-pt="Arraste com um ou dois dedos">Drag with one or two fingers</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td></tr>
+          <tr><td><strong data-en="Climb / dive while flying" data-pt="Subir / descer voando">Climb / dive while flying</strong></td><td data-en="Space / Shift" data-pt="Espaço / Shift">Space / Shift</td><td data-en="—" data-pt="—">—</td><td data-en="A / B" data-pt="A / B">A / B</td><td data-en="✕ / ○" data-pt="✕ / ○">✕ / ○</td><td data-en="A / B" data-pt="A / B">A / B</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 id="inputs-act" data-en="Act &amp; fight" data-pt="Ação &amp; combate">Act &amp; fight</h3>
+    <div class="table-scroll">
+      <table class="searchable">
+        <thead><tr><th scope="col" data-en="Action" data-pt="Ação">Action</th><th scope="col" data-en="Keyboard &amp; mouse" data-pt="Teclado &amp; mouse">Keyboard &amp; mouse</th><th scope="col" data-en="Phone (touch)" data-pt="Celular (toque)">Phone (touch)</th><th scope="col" data-en="Xbox controller" data-pt="Controle Xbox">Xbox controller</th><th scope="col" data-en="PlayStation controller" data-pt="Controle PlayStation">PlayStation controller</th><th scope="col" data-en="Switch controller" data-pt="Controle Switch">Switch controller</th></tr></thead>
+        <tbody>
+          <tr><td><strong data-en="Use / talk / gather" data-pt="Usar / falar / coletar">Use / talk / gather</strong></td><td data-en="F · Click or right-click the target" data-pt="F · Clique ou botão direito no alvo">F · Click or right-click the target</td><td data-en="Tap the target, or the prompt button" data-pt="Toque no alvo ou no botão de ação">Tap the target, or the prompt button</td><td data-en="A" data-pt="A">A</td><td data-en="✕" data-pt="✕">✕</td><td data-en="A" data-pt="A">A</td></tr>
+          <tr><td><strong data-en="Attack" data-pt="Atacar">Attack</strong></td><td data-en="Click the enemy" data-pt="Clique no inimigo">Click the enemy</td><td data-en="Tap the enemy" data-pt="Toque no inimigo">Tap the enemy</td><td data-en="X" data-pt="X">X</td><td data-en="□" data-pt="□">□</td><td data-en="Y" data-pt="Y">Y</td></tr>
+          <tr><td><strong data-en="Next target" data-pt="Próximo alvo">Next target</strong></td><td data-en="Click another enemy" data-pt="Clique em outro inimigo">Click another enemy</td><td data-en="Tap another enemy" data-pt="Toque em outro inimigo">Tap another enemy</td><td data-en="Y" data-pt="Y">Y</td><td data-en="△" data-pt="△">△</td><td data-en="X" data-pt="X">X</td></tr>
+          <tr><td><strong data-en="Weapon skill 1" data-pt="Habilidade de arma 1">Weapon skill 1</strong></td><td data-en="1" data-pt="1">1</td><td data-en="Skill 1 button" data-pt="Botão da habilidade 1">Skill 1 button</td><td data-en="RB" data-pt="RB">RB</td><td data-en="R1" data-pt="R1">R1</td><td data-en="R" data-pt="R">R</td></tr>
+          <tr><td><strong data-en="Weapon skill 2" data-pt="Habilidade de arma 2">Weapon skill 2</strong></td><td data-en="2" data-pt="2">2</td><td data-en="Skill 2 button" data-pt="Botão da habilidade 2">Skill 2 button</td><td data-en="RT" data-pt="RT">RT</td><td data-en="R2" data-pt="R2">R2</td><td data-en="ZR" data-pt="ZR">ZR</td></tr>
+          <tr><td><strong data-en="Switch weapon (hold: list)" data-pt="Trocar arma (segurar: lista)">Switch weapon (hold: list)</strong></td><td data-en="Weapon button; right-click for the list" data-pt="Botão da arma; botão direito abre a lista">Weapon button; right-click for the list</td><td data-en="Tap the weapon button; hold for the list" data-pt="Toque no botão da arma; segure para a lista">Tap the weapon button; hold for the list</td><td data-en="D-pad →" data-pt="D-pad →">D-pad →</td><td data-en="D-pad →" data-pt="D-pad →">D-pad →</td><td data-en="D-pad →" data-pt="D-pad →">D-pad →</td></tr>
+          <tr><td><strong data-en="Switch arrows" data-pt="Trocar flechas">Switch arrows</strong></td><td data-en="Quiver button; right-click for the list" data-pt="Botão da aljava; botão direito abre a lista">Quiver button; right-click for the list</td><td data-en="Tap the quiver button; hold for the list" data-pt="Toque na aljava; segure para a lista">Tap the quiver button; hold for the list</td><td data-en="LT + D-pad →" data-pt="LT + D-pad →">LT + D-pad →</td><td data-en="L2 + D-pad →" data-pt="L2 + D-pad →">L2 + D-pad →</td><td data-en="ZL + D-pad →" data-pt="ZL + D-pad →">ZL + D-pad →</td></tr>
+          <tr><td><strong data-en="Druid form" data-pt="Forma druídica">Druid form</strong></td><td data-en="X · Form button; right-click for the list" data-pt="X · Botão da forma; botão direito abre a lista">X · Form button; right-click for the list</td><td data-en="Tap the form button; hold for the list" data-pt="Toque no botão da forma; segure para a lista">Tap the form button; hold for the list</td><td data-en="D-pad ←" data-pt="D-pad ←">D-pad ←</td><td data-en="D-pad ←" data-pt="D-pad ←">D-pad ←</td><td data-en="D-pad ←" data-pt="D-pad ←">D-pad ←</td></tr>
+          <tr><td><strong data-en="Quick eat" data-pt="Comer rápido">Quick eat</strong></td><td data-en="H" data-pt="H">H</td><td data-en="Food button" data-pt="Botão de comida">Food button</td><td data-en="D-pad ↑" data-pt="D-pad ↑">D-pad ↑</td><td data-en="D-pad ↑" data-pt="D-pad ↑">D-pad ↑</td><td data-en="D-pad ↑" data-pt="D-pad ↑">D-pad ↑</td></tr>
+          <tr><td><strong data-en="Torch" data-pt="Tocha">Torch</strong></td><td data-en="L" data-pt="L">L</td><td data-en="—" data-pt="—">—</td><td data-en="LT + D-pad ↓" data-pt="LT + D-pad ↓">LT + D-pad ↓</td><td data-en="L2 + D-pad ↓" data-pt="L2 + D-pad ↓">L2 + D-pad ↓</td><td data-en="ZL + D-pad ↓" data-pt="ZL + D-pad ↓">ZL + D-pad ↓</td></tr>
+          <tr><td><strong data-en="Call companions back" data-pt="Chamar companheiros de volta">Call companions back</strong></td><td data-en="V" data-pt="V">V</td><td data-en="Call-back button" data-pt="Botão de chamar de volta">Call-back button</td><td data-en="LT + D-pad ←" data-pt="LT + D-pad ←">LT + D-pad ←</td><td data-en="L2 + D-pad ←" data-pt="L2 + D-pad ←">L2 + D-pad ←</td><td data-en="ZL + D-pad ←" data-pt="ZL + D-pad ←">ZL + D-pad ←</td></tr>
+          <tr><td><strong data-en="Call next raid wave" data-pt="Chamar próxima onda">Call next raid wave</strong></td><td data-en="N" data-pt="N">N</td><td data-en="Send-wave button" data-pt="Botão de enviar onda">Send-wave button</td><td data-en="LT + D-pad ↑" data-pt="LT + D-pad ↑">LT + D-pad ↑</td><td data-en="L2 + D-pad ↑" data-pt="L2 + D-pad ↑">L2 + D-pad ↑</td><td data-en="ZL + D-pad ↑" data-pt="ZL + D-pad ↑">ZL + D-pad ↑</td></tr>
+          <tr><td><strong data-en="Tactical pause &amp; inspect" data-pt="Pausa tática e inspeção">Tactical pause &amp; inspect</strong></td><td data-en="Space" data-pt="Espaço">Space</td><td data-en="Tactical pause button beside the cog" data-pt="Botão de pausa tática ao lado da engrenagem">Tactical pause button beside the cog</td><td data-en="LT" data-pt="LT">LT</td><td data-en="L2" data-pt="L2">L2</td><td data-en="ZL" data-pt="ZL">ZL</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 id="inputs-windows" data-en="Windows &amp; menus" data-pt="Janelas &amp; menus">Windows &amp; menus</h3>
+    <div class="table-scroll">
+      <table class="searchable">
+        <thead><tr><th scope="col" data-en="Action" data-pt="Ação">Action</th><th scope="col" data-en="Keyboard &amp; mouse" data-pt="Teclado &amp; mouse">Keyboard &amp; mouse</th><th scope="col" data-en="Phone (touch)" data-pt="Celular (toque)">Phone (touch)</th><th scope="col" data-en="Xbox controller" data-pt="Controle Xbox">Xbox controller</th><th scope="col" data-en="PlayStation controller" data-pt="Controle PlayStation">PlayStation controller</th><th scope="col" data-en="Switch controller" data-pt="Controle Switch">Switch controller</th></tr></thead>
+        <tbody>
+          <tr><td><strong data-en="Bag" data-pt="Mochila">Bag</strong></td><td data-en="B / I" data-pt="B / I">B / I</td><td data-en="Backpack button" data-pt="Botão da mochila">Backpack button</td><td data-en="D-pad ↓" data-pt="D-pad ↓">D-pad ↓</td><td data-en="D-pad ↓" data-pt="D-pad ↓">D-pad ↓</td><td data-en="D-pad ↓" data-pt="D-pad ↓">D-pad ↓</td></tr>
+          <tr><td><strong data-en="Map" data-pt="Mapa">Map</strong></td><td data-en="M" data-pt="M">M</td><td data-en="Tap the minimap" data-pt="Toque no minimapa">Tap the minimap</td><td data-en="View" data-pt="View">View</td><td data-en="Create" data-pt="Create">Create</td><td data-en="−" data-pt="−">−</td></tr>
+          <tr><td><strong data-en="Hero sheet" data-pt="Ficha do herói">Hero sheet</strong></td><td data-en="C" data-pt="C">C</td><td data-en="Menu tabs" data-pt="Abas do menu">Menu tabs</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td></tr>
+          <tr><td><strong data-en="Equipment" data-pt="Equipamento">Equipment</strong></td><td data-en="G" data-pt="G">G</td><td data-en="Menu tabs" data-pt="Abas do menu">Menu tabs</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td></tr>
+          <tr><td><strong data-en="Journal" data-pt="Diário">Journal</strong></td><td data-en="J" data-pt="J">J</td><td data-en="Menu tabs" data-pt="Abas do menu">Menu tabs</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td></tr>
+          <tr><td><strong data-en="Weapon skills" data-pt="Habilidades de arma">Weapon skills</strong></td><td data-en="K" data-pt="K">K</td><td data-en="Menu tabs" data-pt="Abas do menu">Menu tabs</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td></tr>
+          <tr><td><strong data-en="Upgrade trees" data-pt="Árvores de evolução">Upgrade trees</strong></td><td data-en="T" data-pt="T">T</td><td data-en="Menu tabs" data-pt="Abas do menu">Menu tabs</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td></tr>
+          <tr><td><strong data-en="Royal coach" data-pt="Carruagem real">Royal coach</strong></td><td data-en="R" data-pt="R">R</td><td data-en="Coach button on the map" data-pt="Botão da carruagem no mapa">Coach button on the map</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td></tr>
+          <tr><td><strong data-en="Pause menu" data-pt="Menu de pausa">Pause menu</strong></td><td data-en="P" data-pt="P">P</td><td data-en="Cog button" data-pt="Botão da engrenagem">Cog button</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td></tr>
+          <tr><td><strong data-en="Close / back" data-pt="Fechar / voltar">Close / back</strong></td><td data-en="Esc" data-pt="Esc">Esc</td><td data-en="Close button" data-pt="Botão fechar">Close button</td><td data-en="B / Menu" data-pt="B / Menu">B / Menu</td><td data-en="○ / Options" data-pt="○ / Options">○ / Options</td><td data-en="B / +" data-pt="B / +">B / +</td></tr>
+          <tr><td><strong data-en="Advance cutscene" data-pt="Avançar cena">Advance cutscene</strong></td><td data-en="Space / Enter / F" data-pt="Espaço / Enter / F">Space / Enter / F</td><td data-en="Tap" data-pt="Toque">Tap</td><td data-en="A" data-pt="A">A</td><td data-en="✕" data-pt="✕">✕</td><td data-en="A" data-pt="A">A</td></tr>
+          <tr><td><strong data-en="Controller pointer on/off" data-pt="Ponteiro do controle">Controller pointer on/off</strong></td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="RS click / A" data-pt="RS click / A">RS click / A</td><td data-en="R3 / ✕" data-pt="R3 / ✕">R3 / ✕</td><td data-en="RS click / A" data-pt="RS click / A">RS click / A</td></tr>
+          <tr><td><strong data-en="Previous / next tab" data-pt="Aba anterior / próxima">Previous / next tab</strong></td><td data-en="—" data-pt="—">—</td><td data-en="—" data-pt="—">—</td><td data-en="LB / RB" data-pt="LB / RB">LB / RB</td><td data-en="L1 / R1" data-pt="L1 / R1">L1 / R1</td><td data-en="L / R" data-pt="L / R">L / R</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span data-en="North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (game b2f84953 (step 700))" data-pt="North Star — Guia Ilustrado do Mundo &amp; Companheiro de Campo · Sincronizado com north-star-game (jogo b2f84953 (etapa 700))">North Star — Illustrated World Guide &amp; Field Companion · Synced with north-star-game (game b2f84953 (step 700))</span>
+</footer>
+
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/codex.js"></script>
+</body>
+</html>

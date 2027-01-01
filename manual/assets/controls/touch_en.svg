@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1308" viewBox="0 0 1600 1308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>North Star — Phone (touch)</title>
+<rect x="0" y="0" width="1600" height="1308" fill="#0f131b"/>
+<text x="60" y="88" font-size="30" fill="#98a6bf" font-weight="700" letter-spacing="4">NORTH STAR</text>
+<text x="60" y="148" font-size="56" fill="#f5c85c" font-weight="700">Phone (touch)</text>
+<text x="60" y="230" font-size="30" fill="#67d4f5" font-weight="700">Move &amp; camera</text>
+<rect x="60" y="252" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="280" font-size="21" fill="#98a6bf">Walk</text>
+<text x="360" y="280" font-size="21" fill="#e8eef7" font-weight="600">Tap the ground; hold and drag to</text>
+<text x="360" y="307" font-size="21" fill="#e8eef7" font-weight="600">steer</text>
+<rect x="60" y="322" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="350" font-size="21" fill="#98a6bf">Auto-run (open road)</text>
+<text x="360" y="350" font-size="21" fill="#e8eef7" font-weight="600">Automatic run after walking a</text>
+<text x="360" y="377" font-size="21" fill="#e8eef7" font-weight="600">couple of seconds</text>
+<rect x="60" y="392" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="420" font-size="21" fill="#98a6bf">Turn the camera</text>
+<text x="360" y="420" font-size="21" fill="#e8eef7" font-weight="600">Twist with two fingers</text>
+<rect x="60" y="435" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="463" font-size="21" fill="#98a6bf">Zoom</text>
+<text x="360" y="463" font-size="21" fill="#e8eef7" font-weight="600">Pinch</text>
+<rect x="60" y="478" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="506" font-size="21" fill="#98a6bf">Pan the view</text>
+<text x="360" y="506" font-size="21" fill="#e8eef7" font-weight="600">Drag with one or two fingers</text>
+<text x="60" y="573" font-size="30" fill="#67d4f5" font-weight="700">Act &amp; fight</text>
+<rect x="60" y="595" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="623" font-size="21" fill="#98a6bf">Use / talk / gather</text>
+<text x="360" y="623" font-size="21" fill="#e8eef7" font-weight="600">Tap the target, or the prompt</text>
+<text x="360" y="650" font-size="21" fill="#e8eef7" font-weight="600">button</text>
+<rect x="60" y="665" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="693" font-size="21" fill="#98a6bf">Attack</text>
+<text x="360" y="693" font-size="21" fill="#e8eef7" font-weight="600">Tap the enemy</text>
+<rect x="60" y="708" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="736" font-size="21" fill="#98a6bf">Next target</text>
+<text x="360" y="736" font-size="21" fill="#e8eef7" font-weight="600">Tap another enemy</text>
+<rect x="60" y="751" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="779" font-size="21" fill="#98a6bf">Weapon skill 1</text>
+<text x="360" y="779" font-size="21" fill="#e8eef7" font-weight="600">Skill 1 button</text>
+<rect x="60" y="794" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="822" font-size="21" fill="#98a6bf">Weapon skill 2</text>
+<text x="360" y="822" font-size="21" fill="#e8eef7" font-weight="600">Skill 2 button</text>
+<rect x="60" y="837" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="865" font-size="21" fill="#98a6bf">Switch weapon (hold:</text>
+<text x="76" y="892" font-size="21" fill="#98a6bf">list)</text>
+<text x="360" y="865" font-size="21" fill="#e8eef7" font-weight="600">Tap the weapon button; hold for</text>
+<text x="360" y="892" font-size="21" fill="#e8eef7" font-weight="600">the list</text>
+<rect x="60" y="907" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="935" font-size="21" fill="#98a6bf">Switch arrows</text>
+<text x="360" y="935" font-size="21" fill="#e8eef7" font-weight="600">Tap the quiver button; hold for</text>
+<text x="360" y="962" font-size="21" fill="#e8eef7" font-weight="600">the list</text>
+<rect x="60" y="977" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="1005" font-size="21" fill="#98a6bf">Druid form</text>
+<text x="360" y="1005" font-size="21" fill="#e8eef7" font-weight="600">Tap the form button; hold for</text>
+<text x="360" y="1032" font-size="21" fill="#e8eef7" font-weight="600">the list</text>
+<rect x="60" y="1047" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1075" font-size="21" fill="#98a6bf">Quick eat</text>
+<text x="360" y="1075" font-size="21" fill="#e8eef7" font-weight="600">Food button</text>
+<rect x="60" y="1090" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1118" font-size="21" fill="#98a6bf">Call companions back</text>
+<text x="360" y="1118" font-size="21" fill="#e8eef7" font-weight="600">Call-back button</text>
+<rect x="60" y="1133" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1161" font-size="21" fill="#98a6bf">Call next raid wave</text>
+<text x="360" y="1161" font-size="21" fill="#e8eef7" font-weight="600">Send-wave button</text>
+<rect x="60" y="1176" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="1204" font-size="21" fill="#98a6bf">Tactical pause &amp; inspect</text>
+<text x="360" y="1204" font-size="21" fill="#e8eef7" font-weight="600">Tactical pause button beside the</text>
+<text x="360" y="1231" font-size="21" fill="#e8eef7" font-weight="600">cog</text>
+<text x="830" y="230" font-size="30" fill="#67d4f5" font-weight="700">Windows &amp; menus</text>
+<rect x="830" y="252" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="280" font-size="21" fill="#98a6bf">Bag</text>
+<text x="1130" y="280" font-size="21" fill="#e8eef7" font-weight="600">Backpack button</text>
+<rect x="830" y="295" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="323" font-size="21" fill="#98a6bf">Map</text>
+<text x="1130" y="323" font-size="21" fill="#e8eef7" font-weight="600">Tap the minimap</text>
+<rect x="830" y="338" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="366" font-size="21" fill="#98a6bf">Hero sheet</text>
+<text x="1130" y="366" font-size="21" fill="#e8eef7" font-weight="600">Menu tabs</text>
+<rect x="830" y="381" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="409" font-size="21" fill="#98a6bf">Equipment</text>
+<text x="1130" y="409" font-size="21" fill="#e8eef7" font-weight="600">Menu tabs</text>
+<rect x="830" y="424" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="452" font-size="21" fill="#98a6bf">Journal</text>
+<text x="1130" y="452" font-size="21" fill="#e8eef7" font-weight="600">Menu tabs</text>
+<rect x="830" y="467" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="495" font-size="21" fill="#98a6bf">Weapon skills</text>
+<text x="1130" y="495" font-size="21" fill="#e8eef7" font-weight="600">Menu tabs</text>
+<rect x="830" y="510" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="538" font-size="21" fill="#98a6bf">Upgrade trees</text>
+<text x="1130" y="538" font-size="21" fill="#e8eef7" font-weight="600">Menu tabs</text>
+<rect x="830" y="553" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="581" font-size="21" fill="#98a6bf">Royal coach</text>
+<text x="1130" y="581" font-size="21" fill="#e8eef7" font-weight="600">Coach button on the map</text>
+<rect x="830" y="596" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="624" font-size="21" fill="#98a6bf">Pause menu</text>
+<text x="1130" y="624" font-size="21" fill="#e8eef7" font-weight="600">Cog button</text>
+<rect x="830" y="639" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="667" font-size="21" fill="#98a6bf">Close / back</text>
+<text x="1130" y="667" font-size="21" fill="#e8eef7" font-weight="600">Close button</text>
+<rect x="830" y="682" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="710" font-size="21" fill="#98a6bf">Advance cutscene</text>
+<text x="1130" y="710" font-size="21" fill="#e8eef7" font-weight="600">Tap</text>
+</svg>

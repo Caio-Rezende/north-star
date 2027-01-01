@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1189" viewBox="0 0 1600 1189" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>North Star — Xbox controller</title>
+<rect x="0" y="0" width="1600" height="1189" fill="#0f131b"/>
+<text x="60" y="88" font-size="30" fill="#98a6bf" font-weight="700" letter-spacing="4">NORTH STAR</text>
+<text x="60" y="148" font-size="56" fill="#f5c85c" font-weight="700">Xbox controller</text>
+<text x="60" y="230" font-size="30" fill="#67d4f5" font-weight="700">Move &amp; camera</text>
+<rect x="60" y="252" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="280" font-size="21" fill="#98a6bf">Walk</text>
+<text x="360" y="280" font-size="21" fill="#e8eef7" font-weight="600">L stick</text>
+<rect x="60" y="295" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="323" font-size="21" fill="#98a6bf">Auto-run (open road)</text>
+<text x="360" y="323" font-size="21" fill="#e8eef7" font-weight="600">LS click</text>
+<rect x="60" y="338" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="366" font-size="21" fill="#98a6bf">Turn the camera</text>
+<text x="360" y="366" font-size="21" fill="#e8eef7" font-weight="600">R stick ↔</text>
+<rect x="60" y="381" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="409" font-size="21" fill="#98a6bf">Zoom</text>
+<text x="360" y="409" font-size="21" fill="#e8eef7" font-weight="600">R stick ↕</text>
+<rect x="60" y="424" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="452" font-size="21" fill="#98a6bf">Climb / dive while flying</text>
+<text x="360" y="452" font-size="21" fill="#e8eef7" font-weight="600">A / B</text>
+<text x="60" y="519" font-size="30" fill="#67d4f5" font-weight="700">Act &amp; fight</text>
+<rect x="60" y="541" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="569" font-size="21" fill="#98a6bf">Use / talk / gather</text>
+<text x="360" y="569" font-size="21" fill="#e8eef7" font-weight="600">A</text>
+<rect x="60" y="584" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="612" font-size="21" fill="#98a6bf">Attack</text>
+<text x="360" y="612" font-size="21" fill="#e8eef7" font-weight="600">X</text>
+<rect x="60" y="627" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="655" font-size="21" fill="#98a6bf">Next target</text>
+<text x="360" y="655" font-size="21" fill="#e8eef7" font-weight="600">Y</text>
+<rect x="60" y="670" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="698" font-size="21" fill="#98a6bf">Weapon skill 1</text>
+<text x="360" y="698" font-size="21" fill="#e8eef7" font-weight="600">RB</text>
+<rect x="60" y="713" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="741" font-size="21" fill="#98a6bf">Weapon skill 2</text>
+<text x="360" y="741" font-size="21" fill="#e8eef7" font-weight="600">RT</text>
+<rect x="60" y="756" width="710" height="65" fill="#171d29" rx="8"/>
+<text x="76" y="784" font-size="21" fill="#98a6bf">Switch weapon (hold:</text>
+<text x="76" y="811" font-size="21" fill="#98a6bf">list)</text>
+<text x="360" y="784" font-size="21" fill="#e8eef7" font-weight="600">D-pad →</text>
+<rect x="60" y="826" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="854" font-size="21" fill="#98a6bf">Switch arrows</text>
+<text x="360" y="854" font-size="21" fill="#e8eef7" font-weight="600">LT + D-pad →</text>
+<rect x="60" y="869" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="897" font-size="21" fill="#98a6bf">Druid form</text>
+<text x="360" y="897" font-size="21" fill="#e8eef7" font-weight="600">D-pad ←</text>
+<rect x="60" y="912" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="940" font-size="21" fill="#98a6bf">Quick eat</text>
+<text x="360" y="940" font-size="21" fill="#e8eef7" font-weight="600">D-pad ↑</text>
+<rect x="60" y="955" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="983" font-size="21" fill="#98a6bf">Torch</text>
+<text x="360" y="983" font-size="21" fill="#e8eef7" font-weight="600">LT + D-pad ↓</text>
+<rect x="60" y="998" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1026" font-size="21" fill="#98a6bf">Call companions back</text>
+<text x="360" y="1026" font-size="21" fill="#e8eef7" font-weight="600">LT + D-pad ←</text>
+<rect x="60" y="1041" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1069" font-size="21" fill="#98a6bf">Call next raid wave</text>
+<text x="360" y="1069" font-size="21" fill="#e8eef7" font-weight="600">LT + D-pad ↑</text>
+<rect x="60" y="1084" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="76" y="1112" font-size="21" fill="#98a6bf">Tactical pause &amp; inspect</text>
+<text x="360" y="1112" font-size="21" fill="#e8eef7" font-weight="600">LT</text>
+<text x="830" y="230" font-size="30" fill="#67d4f5" font-weight="700">Windows &amp; menus</text>
+<rect x="830" y="252" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="280" font-size="21" fill="#98a6bf">Bag</text>
+<text x="1130" y="280" font-size="21" fill="#e8eef7" font-weight="600">D-pad ↓</text>
+<rect x="830" y="295" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="323" font-size="21" fill="#98a6bf">Map</text>
+<text x="1130" y="323" font-size="21" fill="#e8eef7" font-weight="600">View</text>
+<rect x="830" y="338" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="366" font-size="21" fill="#98a6bf">Close / back</text>
+<text x="1130" y="366" font-size="21" fill="#e8eef7" font-weight="600">B / Menu</text>
+<rect x="830" y="381" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="409" font-size="21" fill="#98a6bf">Advance cutscene</text>
+<text x="1130" y="409" font-size="21" fill="#e8eef7" font-weight="600">A</text>
+<rect x="830" y="424" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="452" font-size="21" fill="#98a6bf">Controller pointer on/off</text>
+<text x="1130" y="452" font-size="21" fill="#e8eef7" font-weight="600">RS click / A</text>
+<rect x="830" y="467" width="710" height="38" fill="#171d29" rx="8"/>
+<text x="846" y="495" font-size="21" fill="#98a6bf">Previous / next tab</text>
+<text x="1130" y="495" font-size="21" fill="#e8eef7" font-weight="600">LB / RB</text>
+</svg>

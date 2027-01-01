@@ -41,6 +41,7 @@
     if (persist) {
       writeStorage(SPOILER_KEY, spoilersUnlocked ? "1" : "0");
     }
+    document.documentElement.classList.toggle("spoilers-on", spoilersUnlocked);
     document.querySelectorAll("details.spoiler-vault").forEach(d => {
       d.open = spoilersUnlocked;
     });
@@ -207,8 +208,9 @@
     const crossMatches = [];
 
     if (lowerQ) {
-      index.forEach(entry => {
-        if (!spoilersUnlocked && entry.spoiler) return;
+      index.forEach(base => {
+        if (!spoilersUnlocked && base.spoiler) return;
+        const entry = spoilersUnlocked && base.full ? { ...base, ...base.full } : base;
         const hay = ((curLang === "pt" ? entry.text_pt : entry.text_en) || "") + " " + (entry.code || "");
         if (hay.toLowerCase().includes(lowerQ)) {
           countsBySection[entry.section_id] = (countsBySection[entry.section_id] || 0) + 1;
@@ -298,6 +300,9 @@
 
     updateSpoilerButtonLabel();
 
+    document.querySelectorAll("img[data-src-en]").forEach(img => {
+      img.setAttribute("src", img.getAttribute(curLang === "pt" ? "data-src-pt" : "data-src-en"));
+    });
     document.querySelectorAll("[data-en]").forEach(el => {
       const val = el.getAttribute("data-" + curLang);
       if (val !== null) el.textContent = val;
@@ -339,7 +344,9 @@
     if (!raw) return;
     const direct = document.getElementById(raw);
     if (direct) {
+      const wasHidden = Boolean(direct.closest("details.spoiler-vault:not([open])"));
       revealTargetIfInSpoiler(direct);
+      if (wasHidden) direct.scrollIntoView({ behavior: "auto", block: "start" });
       return;
     }
 
@@ -409,3 +416,21 @@
     init();
   }
 })();
+
+// City cards: one view at a time, the flight or the plan.
+document.querySelectorAll(".town-card .view-switch").forEach(group => {
+  const card = group.closest(".town-card");
+  const show = view => {
+    group.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
+    card.querySelectorAll(".view-pane").forEach(pane => {
+      pane.hidden = pane.dataset.pane !== view;
+    });
+    const video = card.querySelector("video");
+    if (video) {
+      if (view === "3d") video.play().catch(() => {});
+      else video.pause();
+    }
+  };
+  group.querySelectorAll("button").forEach(b => b.addEventListener("click", () => show(b.dataset.view)));
+  show("3d");
+});
